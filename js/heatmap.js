@@ -49,6 +49,8 @@ const HEAT_STYLE_BY_SOURCE = {
 };
 
 const MIN_OPACITY = 0.15;
+// Opacidad maxima de las manchas por comuna (CSN): color vivo pero dejando ver el mapa base debajo.
+const LAYER_MAX_OPACITY = 0.85;
 
 // Paleta de 256 colores (indexable por 0-255) que reproduce INTENSITY_GRADIENT
 // -- se arma una sola vez dibujando los stops en un canvas de 1x256 y
@@ -119,8 +121,14 @@ const ComunaIntensityLayer = L.Layer.extend({
     const topLeft = this._map.containerPointToLayerPoint([0, 0]);
     L.DomUtil.setPosition(this._canvas, topLeft);
     const size = this._map.getSize();
-    this._canvas.width = size.x;
-    this._canvas.height = size.y;
+    // Resolucion real de pantalla (retina / celulares): el canvas tiene devicePixelRatio veces mas pixeles
+    // que su tamano en pantalla, asi los bordes salen nitidos en vez de estirados y borrosos.
+    const dpr = Math.min(window.devicePixelRatio || 1, 3);
+    this._dpr = dpr;
+    this._canvas.width = Math.round(size.x * dpr);
+    this._canvas.height = Math.round(size.y * dpr);
+    this._canvas.style.width = size.x + "px";
+    this._canvas.style.height = size.y + "px";
     this._canvas.style.visibility = "";
     this._redraw();
   },
@@ -143,41 +151,55 @@ const ComunaIntensityLayer = L.Layer.extend({
     ctx.clearRect(0, 0, width, height);
     if (width === 0 || height === 0 || this._points.length === 0) return;
 
-    const radius = this.options.radius;
-    const blur = this.options.blur;
+    const dpr = this._dpr || 1;
+    const radius = this.options.radius * dpr;
+    const blur = this.options.blur * dpr;
     const outer = radius + blur;
-    const maxGrid = new Float32Array(width * height);
+    // Por pixel se guarda el punto "ganador" (mayor intensidad ponderada por cercania, el mismo blend de
+    // maximo de siempre): su intensidad REAL define el color y su cercania define la opacidad. Antes la
+    // intensidad se multiplicaba por la cercania y esa mezcla se usaba para el color y la opacidad a la
+    // vez: un nivel III (25%) quedaba con 25% de opacidad (lavado) y el borde de cada mancha viraba
+    // hacia el azul de las intensidades bajas.
+    const bestScore = new Float32Array(width * height);
+    const bestValue = new Float32Array(width * height);
+    const bestCover = new Float32Array(width * height);
 
     this._points.forEach((point) => {
       const pt = this._map.latLngToContainerPoint([point.lat, point.lon]);
-      const x0 = Math.max(0, Math.floor(pt.x - outer));
-      const x1 = Math.min(width - 1, Math.ceil(pt.x + outer));
-      const y0 = Math.max(0, Math.floor(pt.y - outer));
-      const y1 = Math.min(height - 1, Math.ceil(pt.y + outer));
+      const px = pt.x * dpr;
+      const py = pt.y * dpr;
+      const x0 = Math.max(0, Math.floor(px - outer));
+      const x1 = Math.min(width - 1, Math.ceil(px + outer));
+      const y0 = Math.max(0, Math.floor(py - outer));
+      const y1 = Math.min(height - 1, Math.ceil(py + outer));
       for (let yy = y0; yy <= y1; yy++) {
         for (let xx = x0; xx <= x1; xx++) {
-          const dx = xx - pt.x;
-          const dy = yy - pt.y;
+          const dx = xx - px;
+          const dy = yy - py;
           const dist = Math.sqrt(dx * dx + dy * dy);
           if (dist >= outer) continue;
-          const value = point.value * this._falloff(dist, radius, blur);
+          const cover = this._falloff(dist, radius, blur);
+          const score = point.value * cover;
           const idx = yy * width + xx;
-          if (value > maxGrid[idx]) maxGrid[idx] = value;
+          if (score > bestScore[idx]) {
+            bestScore[idx] = score;
+            bestValue[idx] = point.value;
+            bestCover[idx] = cover;
+          }
         }
       }
     });
 
     const palette = this.options.palette;
     const imgData = ctx.createImageData(width, height);
-    for (let i = 0; i < maxGrid.length; i++) {
-      const v = maxGrid[i];
-      if (v <= 0) continue;
-      const p = Math.min(255, Math.floor(v * 255)) * 4;
+    for (let i = 0; i < bestScore.length; i++) {
+      if (bestScore[i] <= 0) continue;
+      const p = Math.min(255, Math.floor(bestValue[i] * 255)) * 4;
       const o = i * 4;
       imgData.data[o] = palette[p];
       imgData.data[o + 1] = palette[p + 1];
       imgData.data[o + 2] = palette[p + 2];
-      imgData.data[o + 3] = Math.round(Math.max(v, MIN_OPACITY) * 255);
+      imgData.data[o + 3] = Math.round(bestCover[i] * LAYER_MAX_OPACITY * 255);
     }
     ctx.putImageData(imgData, 0, 0);
   },
