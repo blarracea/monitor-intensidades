@@ -63333,19 +63333,110 @@
     "id": "ci41581936",
     "source": "usgs",
     "time": "2026-11-28T23:15:58.190000+00:00",
-    "updated": "2026-11-28T23:26:52.630000+00:00",
+    "updated": "2026-11-29T01:43:34.942000+00:00",
     "lat": 33.84467,
     "lon": -118.4735,
     "depth_km": 13.02,
     "magnitude": 2.6,
     "mag_type": "ml",
     "place": "7 km WSW of Hermosa Beach, CA",
-    "cdi": null,
+    "cdi": 3.1,
     "mmi": null,
-    "felt_reports": 0,
+    "felt_reports": 30,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 33.8247475,
+        "lon": -118.31294,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 34.0488275,
+        "lon": -118.4355525,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 34.058705,
+        "lon": -118.35987499999999,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 34.2266975,
+        "lon": -118.6339725,
+        "intensity": 2.9,
+        "responses": 2
+      },
+      {
+        "lat": 33.8149,
+        "lon": -118.388415,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 34.02823,
+        "lon": -117.6878325,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 34.16714,
+        "lon": -118.33991499999999,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 33.806245,
+        "lon": -118.35587,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.806712499999996,
+        "lon": -118.31266,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.8780175,
+        "lon": -118.38944000000001,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.83737,
+        "lon": -117.9132625,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.78809,
+        "lon": -118.36637999999999,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.8156125,
+        "lon": -118.3236,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.87826,
+        "lon": -118.3678175,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.8958025,
+        "lon": -118.4113575,
+        "intensity": 2,
+        "responses": 2
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
