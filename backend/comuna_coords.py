@@ -89,6 +89,9 @@ SEED_COORDS = {
     "vicuna": (-30.0319, -70.7081),
     "punitaqui": (-30.7833, -71.2500),
     "alto del carmen": (-28.9667, -70.5333),
+    # SENAPRED escribe "Pocon Chile" (con espacio) y Nominatim solo conoce "Poconchile": sin esta entrada el punto se descartaba.
+    "pocon chile": (-18.4519, -70.0668),
+    "poconchile": (-18.4519, -70.0668),
 }
 
 
