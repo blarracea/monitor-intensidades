@@ -40074,26 +40074,249 @@
     "id": "ci41581144",
     "source": "usgs",
     "time": "2026-11-28T17:33:20.960000+00:00",
-    "updated": "2026-11-28T19:46:10.641000+00:00",
+    "updated": "2026-11-29T01:23:16.893000+00:00",
     "lat": 33.83983,
     "lon": -118.47583,
     "depth_km": 14.4,
     "magnitude": 2.63,
     "mag_type": "ml",
     "place": "7 km WSW of Hermosa Beach, CA",
-    "cdi": null,
+    "cdi": 3.1,
     "mmi": 2.321,
-    "felt_reports": 0,
+    "felt_reports": 140,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 33.887032500000004,
+        "lon": -118.389585,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 34.05073,
+        "lon": -118.2622425,
+        "intensity": 2.8,
+        "responses": 2
+      },
+      {
+        "lat": 34.175675,
+        "lon": -118.38345,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 33.734805,
+        "lon": -118.28998,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 33.869,
+        "lon": -118.3892925,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 34.261955,
+        "lon": -119.253665,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.604240000000004,
+        "lon": -117.706005,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 34.09003,
+        "lon": -117.89428749999999,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.594415,
+        "lon": -117.83525499999999,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 34.278822500000004,
+        "lon": -118.776195,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 34.191897499999996,
+        "lon": -118.53564,
+        "intensity": 2,
+        "responses": 2
+      },
+      {
+        "lat": 33.6689525,
+        "lon": -117.3289975,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 34.424355,
+        "lon": -119.69319,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 34.27485,
+        "lon": -118.385075,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.9667375,
+        "lon": -117.2651925,
+        "intensity": 2,
+        "responses": 2
+      },
+      {
+        "lat": 34.000925,
+        "lon": -117.7309275,
+        "intensity": 2,
+        "responses": 2
+      },
+      {
+        "lat": 34.3371225,
+        "lon": -119.08177,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 34.6711575,
+        "lon": -118.42438,
+        "intensity": 2,
+        "responses": 2
+      },
+      {
+        "lat": 34.104025,
+        "lon": -118.33892,
+        "intensity": 2,
+        "responses": 2
+      },
+      {
+        "lat": 34.0394275,
+        "lon": -118.46789,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.64974,
+        "lon": -117.6308875,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.92164,
+        "lon": -117.265055,
+        "intensity": 2,
+        "responses": 2
+      },
+      {
+        "lat": 34.400315000000006,
+        "lon": -118.45241,
+        "intensity": 2,
+        "responses": 2
+      },
+      {
+        "lat": 33.6841425,
+        "lon": -117.90084999999999,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.5592625,
+        "lon": -117.6840925,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.5773,
+        "lon": -117.684235,
+        "intensity": 2,
+        "responses": 2
+      },
+      {
+        "lat": 34.2713325,
+        "lon": -118.66741999999999,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 34.4184725,
+        "lon": -118.4418425,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.9651,
+        "lon": -117.687325,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 34.109955,
+        "lon": -117.58007,
+        "intensity": 2,
+        "responses": 2
+      },
+      {
+        "lat": 34.143209999999996,
+        "lon": -118.01415750000001,
+        "intensity": 2,
+        "responses": 2
+      },
+      {
+        "lat": 34.4447325,
+        "lon": -118.5076,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.8183075,
+        "lon": -118.04272,
+        "intensity": 1,
+        "responses": 1
+      },
+      {
+        "lat": 33.72022,
+        "lon": -117.9012275,
+        "intensity": 1,
+        "responses": 1
+      },
+      {
+        "lat": 33.9526075,
+        "lon": -118.1525725,
+        "intensity": 1,
+        "responses": 1
+      },
+      {
+        "lat": 34.039555,
+        "lon": -118.45706,
+        "intensity": 1,
+        "responses": 1
+      },
+      {
+        "lat": 33.806005,
+        "lon": -118.37747,
+        "intensity": 1,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
     "gfz_url": null,
     "ptwc_url": "https://www.tsunami.gov/events/PAAQ/2026/11/28/tp83au/1/WEAK53/WEAK53.txt",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581144",
-    "relevant": false,
+    "relevant": true,
     "keywords_matched": []
   },
   {
