@@ -24,7 +24,7 @@
 <link rel="icon" type="image/svg+xml" href="img/logo-icon.svg?v=1" />
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-<link rel="stylesheet" href="css/style.css?v=p53" />
+<link rel="stylesheet" href="css/style.css?v=p54" />
 </head>
 <body>
   <header class="app-header">
@@ -66,36 +66,37 @@
         <div id="map"></div>
 
         <p id="last-updated" class="last-updated" aria-live="polite"></p>
+      </div>
 
-        <div class="map-legend-overlay">
-          <!-- El toggle de menciones en redes sigue en el DOM (app.js lo
-               necesita, con este ID) pero oculto: ocupaba demasiado espacio
-               y la idea ahora es que la caja sea solo la paleta de colores.
-               El de intensidad (CSN/SENAPRED) se saco del todo: el heatmap
-               general ya no depende de un checkbox que nadie puede tocar
-               (ver el comentario en js/app.js sobre el bug que eso causaba). -->
-          <label class="layer-toggle hidden" title="RSS de medios, no es intensidad Mercalli verificada">
-            <input type="checkbox" id="toggle-social" />
-            Menciones en redes (no verificado)
-          </label>
-
-          <span class="legend-label-strong">Fuerte</span>
-          <div class="legend-scale">
-            <span style="background:#14328c">I</span>
-            <span style="background:#1f6fe0">II</span>
-            <span style="background:#1fb5e0">III</span>
-            <span style="background:#22c7a0">IV</span>
-            <span style="background:#6fcf3e">V</span>
-            <span style="background:#c6d823">VI</span>
-            <span style="background:#f7b500">VII</span>
-            <span style="background:#f2701f">VIII</span>
-            <span style="background:#e8382a">IX</span>
-            <span style="background:#ff2fb0">X</span>
-            <span style="background:#b0006e">XI</span>
-            <span style="background:#4d0030">XII</span>
-          </div>
-          <span class="legend-label-weak">Leve</span>
+      <!-- Escala de Mercalli horizontal, en una franja debajo del mapa (fuera de .map-canvas: ahi
+           el mapa mide su alto sin la franja y no se tapa nada). Leve a la izquierda, Fuerte a la derecha. -->
+      <div class="map-legend-bar" role="img" aria-label="Escala de intensidad de Mercalli, de I (leve) a XII (fuerte)">
+        <!-- El toggle de menciones en redes sigue en el DOM (app.js lo
+             necesita, con este ID) pero oculto: ocupaba demasiado espacio
+             y la idea ahora es que la caja sea solo la paleta de colores.
+             El de intensidad (CSN/SENAPRED) se saco del todo: el heatmap
+             general ya no depende de un checkbox que nadie puede tocar
+             (ver el comentario en js/app.js sobre el bug que eso causaba). -->
+        <label class="layer-toggle hidden" title="RSS de medios, no es intensidad Mercalli verificada">
+          <input type="checkbox" id="toggle-social" />
+          Menciones en redes (no verificado)
+        </label>
+        <span class="legend-label-weak">Leve</span>
+        <div class="legend-scale">
+          <span style="--c:#14328c">I</span>
+          <span style="--c:#1f6fe0">II</span>
+          <span style="--c:#1fb5e0">III</span>
+          <span style="--c:#22c7a0">IV</span>
+          <span style="--c:#6fcf3e">V</span>
+          <span style="--c:#c6d823">VI</span>
+          <span style="--c:#f7b500">VII</span>
+          <span style="--c:#f2701f">VIII</span>
+          <span style="--c:#e8382a">IX</span>
+          <span style="--c:#ff2fb0">X</span>
+          <span style="--c:#b0006e">XI</span>
+          <span style="--c:#4d0030">XII</span>
         </div>
+        <span class="legend-label-strong">Fuerte</span>
       </div>
     </div>
 

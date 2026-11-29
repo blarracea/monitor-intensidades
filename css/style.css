@@ -357,33 +357,17 @@ body {
   height: 100%;
 }
 
-/* Caja de la paleta, pegada justo debajo del control de zoom (+/-) de
-   Leaflet y con su mismo ancho/borde/radio -- es HTML/CSS comun, no un
-   control de Leaflet, asi que no interfiere con el arrastre del mapa: al
-   ser un hermano de #map (no un hijo), un click aca nunca llega a los
-   manejadores de eventos de Leaflet. Los toggles de capas (heatmap/redes)
-   siguen en el DOM pero ocultos (ver .hidden en index.html) -- ya no hay
-   espacio ni necesidad de mostrarlos, la caja ahora es solo la paleta. */
-.map-legend-overlay {
-  position: absolute;
-  /* El control de zoom mide ~33px de ancho y ~63px de alto, con 10px de
-     margen desde el borde del mapa -- este cuadro repite ese mismo ancho
-     y ese mismo margen izquierdo, y arranca 10px debajo de donde termina
-     el zoom (63 + 10 + 10 = 83). */
-  /* A pedido: abajo a la izquierda (antes bajo el zoom, top:83px). */
-  top: auto;
-  bottom: 10px;
-  left: 10px;
-  z-index: 500;
-  width: 33px;
+/* Escala de Mercalli horizontal en una franja debajo del mapa (ver .map-legend-bar en index.html): Leve a la
+   izquierda, Fuerte a la derecha; cada grado es una barra de color con su numero romano debajo. Los toggles de
+   capas siguen en el DOM pero ocultos (.hidden). */
+.map-legend-bar {
+  flex: 0 0 auto;
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.3rem;
-  background: #fff;
-  border: 2px solid rgba(0, 0, 0, 0.2);
-  border-radius: 4px;
-  padding: 0.4rem 0.2rem;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.5rem 0.9rem 0.45rem;
+  background: var(--color-panel);
+  border-top: 1px solid var(--color-border);
 }
 
 .live-feed.panel,
@@ -823,38 +807,45 @@ h2.live-feed-title {
    sombra oscura para que se lea igual sobre cualquiera de los 10 colores. */
 .legend-label-strong,
 .legend-label-weak {
-  /* Horizontal (no vertical-rl como antes). "Fuerte" (la palabra mas
-     larga) se encoge lo justo para entrar en los ~23px de ancho
-     disponible dentro de la caja, sin desbordar el borde. */
-  font-size: 0.52rem;
+  flex: 0 0 auto;
+  font-size: 0.68rem;
   font-weight: 600;
+  line-height: 1;
+  padding-top: 0.05rem;
   color: var(--color-text-muted);
-  letter-spacing: -0.04em;
   white-space: nowrap;
 }
 
 .legend-scale {
+  flex: 1 1 auto;
+  min-width: 0;
   display: flex;
-  flex-direction: column-reverse;
-  width: 22px;
-  /* 200px / 12 grados (antes 170px / 10) mantiene mas o menos la misma
-     altura por franja al sumar XI y XII. */
-  height: 200px;
-  border-radius: 3px;
-  overflow: hidden;
+  gap: 2px;
 }
 
 .legend-scale span {
-  flex: 1;
+  flex: 1 1 0;
+  min-width: 0;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: 0.5rem;
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  color: #fff;
-  text-shadow: 0 0 2px rgba(0, 0, 0, 0.9), 0 0 2px rgba(0, 0, 0, 0.9);
+  gap: 0.2rem;
+  font-size: 0.62rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--color-text);
 }
+
+.legend-scale span::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 7px;
+  background: var(--c);
+}
+
+.legend-scale span:first-child::before { border-radius: 4px 0 0 4px; }
+.legend-scale span:last-child::before { border-radius: 0 4px 4px 0; }
 
 .event-detail dl {
   margin: 0;
@@ -936,18 +927,20 @@ h2.live-feed-title {
     height: 320px;
   }
 
-  /* La leyenda de colores esta calibrada para el alto del mapa de
-     escritorio (top:83px + ~248px de caja completa, ver .map-legend-overlay/
-     .legend-scale mas arriba) -- con el mapa fijo a 320px de alto en mobile
-     (menos la barra de titulo, quedan ~280px para el mapa mismo) esa caja
-     se pasaba casi 50px por debajo del mapa y tapaba el titulo de "Detalle
-     del evento" que viene justo despues (.map-canvas no recorta su
-     contenido, un position:absolute que se pasa de alto queda pintado
-     encima de lo que sigue en la pagina). Se achica la franja de colores
-     para que la caja completa entre en el alto disponible.
-  */
-  .legend-scale {
-    height: 130px;
+  /* La escala de Mercalli es ahora una franja horizontal bajo el mapa: se ajusta sola al ancho; en celular
+     se compacta un poco para que quepan los 12 grados. */
+  .map-legend-bar {
+    padding: 0.4rem 0.6rem 0.35rem;
+    gap: 0.4rem;
+  }
+
+  .legend-label-strong,
+  .legend-label-weak {
+    font-size: 0.6rem;
+  }
+
+  .legend-scale span {
+    font-size: 0.52rem;
   }
 
   .event-detail { order: 2; }
