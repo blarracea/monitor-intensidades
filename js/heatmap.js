@@ -45,14 +45,14 @@ const INTENSITY_GRADIENT = {
 // todavia se veian demasiado grandes/amplias sobre el mapa.
 const HEAT_STYLE_BY_SOURCE = {
   usgs_dyfi: { radius: 32, blur: 24 },
-  csn: { sigma: 17 }, // px de pantalla; zonas suaves tipo mapa de calor clasico
+  csn: { sigma: 7 }, // px de pantalla: la mancha visible mide ~17 px de radio, como en la version 1.1 (13 + 5)
 };
 
 const MIN_OPACITY = 0.15;
 // Opacidad maxima de las manchas por comuna (CSN): color vivo pero dejando ver el mapa base debajo.
 const LAYER_MAX_OPACITY = 0.85;
-// Que tan rapido se satura la opacidad al sumar nucleos (1 comuna sola llega a ~80 % de la opacidad maxima en su centro).
-const LAYER_DENSITY_GAIN = 1.6;
+// Que tan rapido se satura la opacidad al sumar nucleos (1 comuna sola llega a ~93 % de la opacidad maxima en su centro).
+const LAYER_DENSITY_GAIN = 2.6;
 
 // Paleta de 256 colores (indexable por 0-255) que reproduce INTENSITY_GRADIENT
 // -- se arma una sola vez dibujando los stops en un canvas de 1x256 y
