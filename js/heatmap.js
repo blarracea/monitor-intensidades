@@ -45,12 +45,14 @@ const INTENSITY_GRADIENT = {
 // todavia se veian demasiado grandes/amplias sobre el mapa.
 const HEAT_STYLE_BY_SOURCE = {
   usgs_dyfi: { radius: 32, blur: 24 },
-  csn: { radius: 13, blur: 5 },
+  csn: { sigma: 17 }, // px de pantalla; zonas suaves tipo mapa de calor clasico
 };
 
 const MIN_OPACITY = 0.15;
 // Opacidad maxima de las manchas por comuna (CSN): color vivo pero dejando ver el mapa base debajo.
 const LAYER_MAX_OPACITY = 0.85;
+// Que tan rapido se satura la opacidad al sumar nucleos (1 comuna sola llega a ~80 % de la opacidad maxima en su centro).
+const LAYER_DENSITY_GAIN = 1.6;
 
 // Paleta de 256 colores (indexable por 0-255) que reproduce INTENSITY_GRADIENT
 // -- se arma una sola vez dibujando los stops en un canvas de 1x256 y
@@ -133,17 +135,11 @@ const ComunaIntensityLayer = L.Layer.extend({
     this._redraw();
   },
 
-  // Suaviza el borde de cada mancha (1 en el centro, 0 en el borde exterior)
-  // en vez de un corte lineal -- mismo efecto de nube difuminada que el
-  // gradiente radial que usaba Leaflet.heat.
-  _falloff: function (dist, radius, blur) {
-    if (dist <= radius) return 1;
-    const outer = radius + blur;
-    if (dist >= outer) return 0;
-    const t = (dist - radius) / blur;
-    return 1 - t * t * (3 - 2 * t); // smoothstep
-  },
-
+  // Dibujo estilo "mapa de calor clasico" (nubes suaves que se funden entre si): cada comuna aporta un nucleo
+  // gaussiano (sigma en px de pantalla) y la suma de nucleos define la OPACIDAD (se satura sin pasarse de
+  // LAYER_MAX_OPACITY); el COLOR sale de la intensidad real promediada con mas peso para los valores altos, asi
+  // dos comunas vecinas forman una sola zona continua en vez de circulos separados. En el centro el color es
+  // la intensidad reportada; hacia afuera baja suavemente por la paleta (la intensidad cae con la distancia).
   _redraw: function () {
     const ctx = this._canvas.getContext("2d");
     const width = this._canvas.width;
@@ -152,54 +148,55 @@ const ComunaIntensityLayer = L.Layer.extend({
     if (width === 0 || height === 0 || this._points.length === 0) return;
 
     const dpr = this._dpr || 1;
-    const radius = this.options.radius * dpr;
-    const blur = this.options.blur * dpr;
-    const outer = radius + blur;
-    // Por pixel se guarda el punto "ganador" (mayor intensidad ponderada por cercania, el mismo blend de
-    // maximo de siempre): su intensidad REAL define el color y su cercania define la opacidad. Antes la
-    // intensidad se multiplicaba por la cercania y esa mezcla se usaba para el color y la opacidad a la
-    // vez: un nivel III (25%) quedaba con 25% de opacidad (lavado) y el borde de cada mancha viraba
-    // hacia el azul de las intensidades bajas.
-    const bestScore = new Float32Array(width * height);
-    const bestValue = new Float32Array(width * height);
-    const bestCover = new Float32Array(width * height);
+    const sigma = this.options.sigma * dpr;
+    const reach = sigma * 3; // mas alla de 3 sigmas el aporte es despreciable
+    const twoSigmaSq = 2 * sigma * sigma;
+    const sumW = new Float32Array(width * height); // suma de nucleos (densidad)
+    const sumWV2 = new Float32Array(width * height);
+    const sumWV3 = new Float32Array(width * height);
 
     this._points.forEach((point) => {
       const pt = this._map.latLngToContainerPoint([point.lat, point.lon]);
       const px = pt.x * dpr;
       const py = pt.y * dpr;
-      const x0 = Math.max(0, Math.floor(px - outer));
-      const x1 = Math.min(width - 1, Math.ceil(px + outer));
-      const y0 = Math.max(0, Math.floor(py - outer));
-      const y1 = Math.min(height - 1, Math.ceil(py + outer));
+      const x0 = Math.max(0, Math.floor(px - reach));
+      const x1 = Math.min(width - 1, Math.ceil(px + reach));
+      const y0 = Math.max(0, Math.floor(py - reach));
+      const y1 = Math.min(height - 1, Math.ceil(py + reach));
+      const v2 = point.value * point.value;
+      const v3 = v2 * point.value;
       for (let yy = y0; yy <= y1; yy++) {
         for (let xx = x0; xx <= x1; xx++) {
           const dx = xx - px;
           const dy = yy - py;
-          const dist = Math.sqrt(dx * dx + dy * dy);
-          if (dist >= outer) continue;
-          const cover = this._falloff(dist, radius, blur);
-          const score = point.value * cover;
+          const d2 = dx * dx + dy * dy;
+          if (d2 >= reach * reach) continue;
+          const w = Math.exp(-d2 / twoSigmaSq);
           const idx = yy * width + xx;
-          if (score > bestScore[idx]) {
-            bestScore[idx] = score;
-            bestValue[idx] = point.value;
-            bestCover[idx] = cover;
-          }
+          sumW[idx] += w;
+          sumWV2[idx] += w * v2;
+          sumWV3[idx] += w * v3;
         }
       }
     });
 
     const palette = this.options.palette;
     const imgData = ctx.createImageData(width, height);
-    for (let i = 0; i < bestScore.length; i++) {
-      if (bestScore[i] <= 0) continue;
-      const p = Math.min(255, Math.floor(bestValue[i] * 255)) * 4;
+    for (let i = 0; i < sumW.length; i++) {
+      const w = sumW[i];
+      if (w < 0.004) continue;
+      const density = 1 - Math.exp(-LAYER_DENSITY_GAIN * w); // 0..1, se satura al juntarse varias comunas
+      const alpha = density * LAYER_MAX_OPACITY;
+      if (alpha < 0.01) continue;
+      const value = sumWV3[i] / sumWV2[i]; // intensidad (0-1) con mas peso a los valores altos
+      const core = Math.min(1, density / 0.8);
+      const shade = Math.min(1, value * (0.45 + 0.55 * core));
+      const p = Math.min(255, Math.floor(shade * 255)) * 4;
       const o = i * 4;
       imgData.data[o] = palette[p];
       imgData.data[o + 1] = palette[p + 1];
       imgData.data[o + 2] = palette[p + 2];
-      imgData.data[o + 3] = Math.round(bestCover[i] * LAYER_MAX_OPACITY * 255);
+      imgData.data[o + 3] = Math.round(alpha * 255);
     }
     ctx.putImageData(imgData, 0, 0);
   },
