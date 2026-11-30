@@ -2836,7 +2836,7 @@
     "id": "us6000uee5",
     "source": "usgs",
     "time": "2026-11-30T03:07:41.480000+00:00",
-    "updated": "2026-11-30T15:21:23.092000+00:00",
+    "updated": "2026-11-30T17:05:28.878000+00:00",
     "lat": 51.7693,
     "lon": 177.1494,
     "depth_km": 10,
@@ -2845,7 +2845,7 @@
     "place": "295 km ESE of Attu Station, Alaska",
     "cdi": 3.8,
     "mmi": 7.875,
-    "felt_reports": 13,
+    "felt_reports": 14,
     "tsunami_flag": true,
     "dyfi_points": [
       {
@@ -2861,20 +2861,26 @@
         "responses": 1
       },
       {
-        "lat": 61.2088975,
-        "lon": -149.8947425,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
         "lat": 60.473375,
         "lon": -151.190055,
         "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 61.423995,
-        "lon": -149.4646425,
+        "lat": 61.2088975,
+        "lon": -149.8947425,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 61.211615,
+        "lon": -149.7646125,
+        "intensity": 1,
+        "responses": 1
+      },
+      {
+        "lat": 59.6514025,
+        "lon": -151.5362025,
         "intensity": 1,
         "responses": 1
       },
@@ -2885,14 +2891,14 @@
         "responses": 2
       },
       {
-        "lat": 60.4815975,
-        "lon": -151.1350025,
+        "lat": 61.423995,
+        "lon": -149.4646425,
         "intensity": 1,
         "responses": 1
       },
       {
-        "lat": 57.79909,
-        "lon": -152.4027475,
+        "lat": 60.4815975,
+        "lon": -151.1350025,
         "intensity": 1,
         "responses": 1
       },
@@ -2903,16 +2909,16 @@
         "responses": 1
       },
       {
+        "lat": 57.79909,
+        "lon": -152.4027475,
+        "intensity": 1,
+        "responses": 1
+      },
+      {
         "lat": 61.217865,
         "lon": -149.895565,
         "intensity": 1,
         "responses": 2
-      },
-      {
-        "lat": 59.6514025,
-        "lon": -151.5362025,
-        "intensity": 1,
-        "responses": 1
       }
     ],
     "intensity_source": "usgs_dyfi",
@@ -6223,6 +6229,32 @@
     "keywords_matched": []
   },
   {
+    "id": "us6000uej7",
+    "source": "usgs",
+    "time": "2026-11-30T13:52:32.998000+00:00",
+    "updated": "2026-11-30T17:08:48.040000+00:00",
+    "lat": 32.1405,
+    "lon": -102.6887,
+    "depth_km": 5.861,
+    "magnitude": 2.5,
+    "mag_type": "ml",
+    "place": "19 km NNW of Goldsmith, Texas",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uej7",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
     "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/11/395309.html",
     "source": "csn",
     "time": "2026-11-30T14:09:53+00:00",
@@ -6327,6 +6359,32 @@
     "keywords_matched": []
   },
   {
+    "id": "us6000ueix",
+    "source": "usgs",
+    "time": "2026-11-30T15:30:43.915000+00:00",
+    "updated": "2026-11-30T17:05:58.040000+00:00",
+    "lat": 51.5997,
+    "lon": 176.8794,
+    "depth_km": 10,
+    "magnitude": 4.5,
+    "mag_type": "mb",
+    "place": "287 km ESE of Attu Station, Alaska",
+    "cdi": null,
+    "mmi": 2.965,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueix",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
     "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/11/395322.html",
     "source": "csn",
     "time": "2026-11-30T15:47:04+00:00",
@@ -6356,19 +6414,26 @@
     "id": "us6000uej0",
     "source": "usgs",
     "time": "2026-11-30T15:50:25.277000+00:00",
-    "updated": "2026-11-30T16:49:52.040000+00:00",
+    "updated": "2026-11-30T17:09:05.054000+00:00",
     "lat": 14.1818,
     "lon": -91.5825,
     "depth_km": 83.91,
     "magnitude": 4.7,
     "mag_type": "mb",
     "place": "26 km WSW of Tiquisate, Guatemala",
-    "cdi": null,
+    "cdi": 3.1,
     "mmi": null,
-    "felt_reports": 0,
+    "felt_reports": 1,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 14.626675,
+        "lon": -90.5167375,
+        "intensity": 3.1,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
