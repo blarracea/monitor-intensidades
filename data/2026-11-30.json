@@ -3242,7 +3242,7 @@
     "id": "aka2026xritou",
     "source": "usgs",
     "time": "2026-11-30T03:44:06.949000+00:00",
-    "updated": "2026-11-30T06:07:23.644000+00:00",
+    "updated": "2026-11-30T11:09:50.185000+00:00",
     "lat": 61.757,
     "lon": -150.12,
     "depth_km": 5,
@@ -3267,14 +3267,14 @@
         "responses": 1
       },
       {
-        "lat": 61.172235,
-        "lon": -149.92858,
+        "lat": 61.14453,
+        "lon": -149.963185,
         "intensity": 1,
         "responses": 1
       },
       {
-        "lat": 61.14453,
-        "lon": -149.963185,
+        "lat": 61.172235,
+        "lon": -149.92858,
         "intensity": 1,
         "responses": 1
       },
@@ -4924,19 +4924,26 @@
     "id": "us6000uegm",
     "source": "usgs",
     "time": "2026-11-30T07:49:00.239000+00:00",
-    "updated": "2026-11-30T08:38:05.040000+00:00",
+    "updated": "2026-11-30T11:08:01.536000+00:00",
     "lat": -44.4711,
     "lon": 168.2714,
     "depth_km": 10,
     "magnitude": 4.6,
     "mag_type": "mwr",
     "place": "64 km NNW of Arthurs Point, New Zealand",
-    "cdi": null,
+    "cdi": 2.7,
     "mmi": null,
-    "felt_reports": 0,
+    "felt_reports": 1,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": -44.6926975,
+        "lon": 169.13846,
+        "intensity": 2.7,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
