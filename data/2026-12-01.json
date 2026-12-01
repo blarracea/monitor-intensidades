@@ -2124,33 +2124,33 @@
     "id": "ci41584152",
     "source": "usgs",
     "time": "2026-12-01T22:52:56.280000+00:00",
-    "updated": "2026-12-01T23:03:29.940000+00:00",
+    "updated": "2026-12-01T23:08:11.118000+00:00",
     "lat": 32.87583,
     "lon": -116.23016,
     "depth_km": 10.02,
     "magnitude": 3.54,
     "mag_type": "ml",
     "place": "27 km NW of Ocotillo, CA",
-    "cdi": 2,
+    "cdi": 2.2,
     "mmi": 3.667,
-    "felt_reports": 5,
+    "felt_reports": 9,
     "tsunami_flag": false,
     "dyfi_points": [
       {
-        "lat": 32.812465,
-        "lon": -116.93056,
-        "intensity": 2,
+        "lat": 32.649047499999995,
+        "lon": -116.48285249999999,
+        "intensity": 3.8,
+        "responses": 1
+      },
+      {
+        "lat": 33.4243175,
+        "lon": -117.6184975,
+        "intensity": 2.2,
         "responses": 1
       },
       {
         "lat": 32.685215,
         "lon": -116.50398,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 32.66709,
-        "lon": -116.4827475,
         "intensity": 2,
         "responses": 1
       },
@@ -2161,8 +2161,32 @@
         "responses": 1
       },
       {
+        "lat": 32.693445,
+        "lon": -116.3332475,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 32.66709,
+        "lon": -116.4827475,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 32.812465,
+        "lon": -116.93056,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 32.80346,
         "lon": -116.96261,
+        "intensity": 1,
+        "responses": 1
+      },
+      {
+        "lat": 32.72228,
+        "lon": -116.99466000000001,
         "intensity": 1,
         "responses": 1
       }
