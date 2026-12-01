@@ -725,7 +725,7 @@
     "id": "tx2026xpqqbu",
     "source": "usgs",
     "time": "2026-12-01T07:04:52.204000+00:00",
-    "updated": "2026-12-01T08:11:52.138000+00:00",
+    "updated": "2026-12-01T16:53:22.912000+00:00",
     "lat": 32.379,
     "lon": -101.652,
     "depth_km": 5.7861,
@@ -734,7 +734,7 @@
     "place": "17 km SSE of Ackerly, Texas",
     "cdi": 3.9,
     "mmi": null,
-    "felt_reports": 2,
+    "felt_reports": 4,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -742,6 +742,18 @@
         "lon": -101.683865,
         "intensity": 3.9,
         "responses": 2
+      },
+      {
+        "lat": 32.27005,
+        "lon": -101.6700675,
+        "intensity": 3.8,
+        "responses": 1
+      },
+      {
+        "lat": 32.435114999999996,
+        "lon": -101.5366975,
+        "intensity": 2.2,
+        "responses": 1
       }
     ],
     "intensity_source": "usgs_dyfi",
