@@ -1123,18 +1123,24 @@
     "id": "nn00927708",
     "source": "usgs",
     "time": "2026-12-01T10:50:02.040000+00:00",
-    "updated": "2026-12-01T11:09:07.473000+00:00",
+    "updated": "2026-12-01T14:13:43.700000+00:00",
     "lat": 39.2797,
     "lon": -119.1004,
     "depth_km": 4.4567,
     "magnitude": 2.86,
     "mag_type": "ml",
     "place": "18 km SE of Silver Springs, Nevada",
-    "cdi": 2,
+    "cdi": 2.7,
     "mmi": null,
-    "felt_reports": 1,
+    "felt_reports": 2,
     "tsunami_flag": false,
     "dyfi_points": [
+      {
+        "lat": 39.319162500000004,
+        "lon": -119.1982275,
+        "intensity": 2.7,
+        "responses": 1
+      },
       {
         "lat": 39.539615,
         "lon": -119.43788,
