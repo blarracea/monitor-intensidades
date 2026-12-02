@@ -2951,19 +2951,37 @@
   {
     "id": "aka2026xvdqji",
     "source": "usgs",
-    "time": "2026-12-02T05:09:14.553000+00:00",
-    "updated": "2026-12-02T05:14:23.494000+00:00",
-    "lat": 61.403,
-    "lon": -150.089,
-    "depth_km": 26.7,
+    "time": "2026-12-02T05:09:15.116000+00:00",
+    "updated": "2026-12-02T05:18:44.711000+00:00",
+    "lat": 61.414,
+    "lon": -150.122,
+    "depth_km": 38.1,
     "magnitude": 4.8,
     "mag_type": "ml",
-    "place": "7 km NW of Point MacKenzie, Alaska",
-    "cdi": 3.3,
-    "mmi": 4.542,
-    "felt_reports": 5,
+    "place": "9 km NW of Point MacKenzie, Alaska",
+    "cdi": 4.5,
+    "mmi": 4.263,
+    "felt_reports": 13,
     "tsunami_flag": true,
     "dyfi_points": [
+      {
+        "lat": 61.1897625,
+        "lon": -149.9488225,
+        "intensity": 4.8,
+        "responses": 1
+      },
+      {
+        "lat": 61.18318,
+        "lon": -149.8365525,
+        "intensity": 4.8,
+        "responses": 1
+      },
+      {
+        "lat": 61.1656325,
+        "lon": -149.81638,
+        "intensity": 3.4,
+        "responses": 1
+      },
       {
         "lat": 61.119235,
         "lon": -149.88653,
@@ -2983,8 +3001,38 @@
         "responses": 1
       },
       {
+        "lat": 61.578465,
+        "lon": -149.3638475,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 61.13637,
+        "lon": -149.9252575,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 61.059174999999996,
+        "lon": -149.75131,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
         "lat": 61.1391175,
         "lon": -149.7954325,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 61.60042,
+        "lon": -149.1204225,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 61.193685,
+        "lon": -149.76304249999998,
         "intensity": 2,
         "responses": 1
       }
@@ -2993,7 +3041,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026xvdq",
     "ptwc_url": "https://www.tsunami.gov/events/PAAQ/2026/12/02/tpejnf/1/WEAK53/WEAK53.txt",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji",
     "relevant": true,
