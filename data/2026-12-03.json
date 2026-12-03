@@ -237,16 +237,16 @@
     "id": "us6000uf8t",
     "source": "usgs",
     "time": "2026-12-03T02:21:26.119000+00:00",
-    "updated": "2026-12-03T02:51:35.641000+00:00",
+    "updated": "2026-12-03T02:59:47.197000+00:00",
     "lat": -20.6352,
     "lon": 149.3496,
     "depth_km": 10,
     "magnitude": 4.9,
     "mag_type": "mww",
     "place": "48 km NNE of Eimeo, Australia",
-    "cdi": 4.5,
+    "cdi": 3.6,
     "mmi": null,
-    "felt_reports": 11,
+    "felt_reports": 17,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -262,6 +262,24 @@
         "responses": 1
       },
       {
+        "lat": -20.281085,
+        "lon": 148.69969500000002,
+        "intensity": 3.8,
+        "responses": 1
+      },
+      {
+        "lat": -21.152005,
+        "lon": 149.1619425,
+        "intensity": 3.3,
+        "responses": 2
+      },
+      {
+        "lat": -21.1321775,
+        "lon": 148.48778,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
         "lat": -21.1518825,
         "lon": 149.17156749999998,
         "intensity": 3.1,
@@ -274,8 +292,8 @@
         "responses": 1
       },
       {
-        "lat": -21.152005,
-        "lon": 149.1619425,
+        "lat": -21.422240000000002,
+        "lon": 149.21412,
         "intensity": 3.1,
         "responses": 1
       },
@@ -286,20 +304,32 @@
         "responses": 1
       },
       {
-        "lat": -21.35014,
-        "lon": 149.203395,
-        "intensity": 2.7,
-        "responses": 1
-      },
-      {
         "lat": -21.3128675,
         "lon": 149.2895675,
         "intensity": 2.7,
         "responses": 1
       },
       {
+        "lat": -21.35014,
+        "lon": 149.203395,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": -20.32724,
+        "lon": 148.59485750000002,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
         "lat": -21.097585,
         "lon": 149.1803975,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": -21.1158875,
+        "lon": 149.1614175,
         "intensity": 2,
         "responses": 1
       }
