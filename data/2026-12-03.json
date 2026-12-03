@@ -1159,7 +1159,7 @@
     "id": "us6000ufap",
     "source": "usgs",
     "time": "2026-12-03T12:01:41.826000+00:00",
-    "updated": "2026-12-03T12:28:58.513000+00:00",
+    "updated": "2026-12-03T12:40:23.476000+00:00",
     "lat": 40.9149,
     "lon": 34.2592,
     "depth_km": 10,
@@ -1168,13 +1168,25 @@
     "place": "21 km ESE of Tosya, Turkey",
     "cdi": 3.1,
     "mmi": 7.287,
-    "felt_reports": 2,
+    "felt_reports": 6,
     "tsunami_flag": false,
     "dyfi_points": [
+      {
+        "lat": 41.2912875,
+        "lon": 36.342775,
+        "intensity": 3.1,
+        "responses": 1
+      },
       {
         "lat": 39.95238,
         "lon": 32.76,
         "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 39.89849,
+        "lon": 32.86547,
+        "intensity": 2.7,
         "responses": 1
       }
     ],
