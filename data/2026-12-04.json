@@ -1352,6 +1352,32 @@
     "keywords_matched": []
   },
   {
+    "id": "pr71540803",
+    "source": "usgs",
+    "time": "2026-12-04T14:01:13.280000+00:00",
+    "updated": "2026-12-04T14:53:29.440000+00:00",
+    "lat": 17.8753333333333,
+    "lon": -66.6446666666667,
+    "depth_km": 11.14,
+    "magnitude": 2.68,
+    "mag_type": "md",
+    "place": "15 km S of Ponce, Puerto Rico",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540803",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
     "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/395973.html",
     "source": "csn",
     "time": "2026-12-04T14:18:40+00:00",
@@ -1376,5 +1402,41 @@
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395973.html",
     "relevant": false,
     "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/395977.html",
+    "source": "csn",
+    "time": "2026-12-04T14:47:10+00:00",
+    "updated": "2026-12-04T14:47:10+00:00",
+    "lat": -36.92,
+    "lon": -72.44,
+    "depth_km": 56.0,
+    "magnitude": 4.0,
+    "mag_type": "MLv",
+    "place": "13 km al N de Cabrero, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [
+      {
+        "lat": -36.827,
+        "lon": -73.0503,
+        "intensity": 3,
+        "responses": null,
+        "comuna": "Concepción",
+        "region": "Biobío"
+      }
+    ],
+    "intensity_source": "csn",
+    "senapred_url": "https://senapred.cl/evento/sismo-de-menor-intensidad-en-la-region-de-biobio-2026-12-04-11-51-05",
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395977.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395977.html",
+    "relevant": false,
+    "keywords_matched": [],
+    "senapred_match_time": "2026-12-04T11:51:05-03:00"
   }
 ]
