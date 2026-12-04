@@ -1508,19 +1508,86 @@
     "id": "nc75473631",
     "source": "usgs",
     "time": "2026-12-04T15:37:29.400000+00:00",
-    "updated": "2026-12-04T15:44:16.122000+00:00",
+    "updated": "2026-12-04T15:48:06.482000+00:00",
     "lat": 39.8793334960938,
     "lon": -122.004165649414,
     "depth_km": 24.1499996185303,
     "magnitude": 3.63,
     "mag_type": "ml",
     "place": "15 km N of Hamilton City, CA",
-    "cdi": null,
+    "cdi": 4,
     "mmi": 3.081,
-    "felt_reports": 0,
+    "felt_reports": 14,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 39.8575975,
+        "lon": -121.93029250000001,
+        "intensity": 4,
+        "responses": 1
+      },
+      {
+        "lat": 39.748940000000005,
+        "lon": -121.87361,
+        "intensity": 3.8,
+        "responses": 1
+      },
+      {
+        "lat": 39.6490275,
+        "lon": -121.79364749999999,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 39.72247,
+        "lon": -121.9323825,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 39.73058,
+        "lon": -121.838905,
+        "intensity": 3.3,
+        "responses": 3
+      },
+      {
+        "lat": 39.730345,
+        "lon": -121.81557,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 39.802765,
+        "lon": -121.849375,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 39.748715,
+        "lon": -121.85027,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 39.931675,
+        "lon": -122.174905,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 39.73982,
+        "lon": -121.86209,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 38.540175,
+        "lon": -121.743555,
+        "intensity": 1,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
