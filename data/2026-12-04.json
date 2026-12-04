@@ -2447,7 +2447,7 @@
     "id": "nc75473696",
     "source": "usgs",
     "time": "2026-12-04T19:29:29.830000+00:00",
-    "updated": "2026-12-04T19:42:23.354000+00:00",
+    "updated": "2026-12-04T19:53:46.940000+00:00",
     "lat": 36.8686676025391,
     "lon": -121.619834899902,
     "depth_km": 6.3899998664856,
@@ -2456,9 +2456,15 @@
     "place": "3 km SE of Aromas, CA",
     "cdi": 3.1,
     "mmi": null,
-    "felt_reports": 12,
+    "felt_reports": 15,
     "tsunami_flag": false,
     "dyfi_points": [
+      {
+        "lat": 36.8451,
+        "lon": -121.6821175,
+        "intensity": 3.1,
+        "responses": 1
+      },
       {
         "lat": 36.836455,
         "lon": -121.71591000000001,
@@ -2466,8 +2472,8 @@
         "responses": 1
       },
       {
-        "lat": 36.8451,
-        "lon": -121.6821175,
+        "lat": 37.00668,
+        "lon": -121.6231375,
         "intensity": 3.1,
         "responses": 1
       },
@@ -2478,15 +2484,15 @@
         "responses": 1
       },
       {
-        "lat": 36.82695,
-        "lon": -121.671215,
+        "lat": 36.8176875,
+        "lon": -121.648955,
         "intensity": 2.7,
         "responses": 1
       },
       {
-        "lat": 36.8267,
-        "lon": -121.648795,
-        "intensity": 2.2,
+        "lat": 36.82695,
+        "lon": -121.671215,
+        "intensity": 2.7,
         "responses": 1
       },
       {
@@ -2502,20 +2508,26 @@
         "responses": 1
       },
       {
+        "lat": 36.8267,
+        "lon": -121.648795,
+        "intensity": 2,
+        "responses": 2
+      },
+      {
         "lat": 36.9079325,
         "lon": -121.65859,
         "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 36.8896525,
-        "lon": -121.63646,
+        "lat": 36.81756,
+        "lon": -121.637745,
         "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 36.81756,
-        "lon": -121.637745,
+        "lat": 36.8896525,
+        "lon": -121.63646,
         "intensity": 2,
         "responses": 1
       }
