@@ -1820,6 +1820,58 @@
     "keywords_matched": []
   },
   {
+    "id": "aka2026xzemll",
+    "source": "usgs",
+    "time": "2026-12-04T09:33:09.680000+00:00",
+    "updated": "2026-12-05T00:35:15.080000+00:00",
+    "lat": 52.616,
+    "lon": -166.569,
+    "depth_km": 7.5,
+    "magnitude": 2.7,
+    "mag_type": "ml",
+    "place": "140 km S of Unalaska, Alaska",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzemll",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "aka2026xzeudc",
+    "source": "usgs",
+    "time": "2026-12-04T09:42:01.016000+00:00",
+    "updated": "2026-12-05T00:35:55.557000+00:00",
+    "lat": 50.821,
+    "lon": -177.085,
+    "depth_km": 9.8,
+    "magnitude": 3.1,
+    "mag_type": "ml",
+    "place": "121 km SSW of Adak, Alaska",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzeudc",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
     "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/395943.html",
     "source": "csn",
     "time": "2026-12-04T10:19:58+00:00",
@@ -3785,7 +3837,7 @@
     "id": "aka2026yahchd",
     "source": "usgs",
     "time": "2026-12-04T23:50:49.708000+00:00",
-    "updated": "2026-12-05T00:05:31.392000+00:00",
+    "updated": "2026-12-05T00:35:54.093000+00:00",
     "lat": 59.095,
     "lon": -136.173,
     "depth_km": 5,
@@ -3794,7 +3846,7 @@
     "place": "36 km SSW of Covenant Life, Alaska",
     "cdi": 3.4,
     "mmi": 3.876,
-    "felt_reports": 6,
+    "felt_reports": 8,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -3816,8 +3868,20 @@
         "responses": 1
       },
       {
+        "lat": 59.41332,
+        "lon": -135.9953975,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
         "lat": 58.383695,
         "lon": -134.5981175,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 59.326135,
+        "lon": -135.553525,
         "intensity": 2.2,
         "responses": 1
       },
