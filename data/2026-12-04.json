@@ -3784,20 +3784,51 @@
   {
     "id": "aka2026yahchd",
     "source": "usgs",
-    "time": "2026-12-04T23:50:49.813000+00:00",
-    "updated": "2026-12-04T23:58:31.465000+00:00",
-    "lat": 59.053,
-    "lon": -136.207,
-    "depth_km": 2.5,
-    "magnitude": 3.7,
+    "time": "2026-12-04T23:50:49.708000+00:00",
+    "updated": "2026-12-05T00:04:25.504000+00:00",
+    "lat": 59.095,
+    "lon": -136.173,
+    "depth_km": 5,
+    "magnitude": 3.8,
     "mag_type": "ml",
-    "place": "41 km SSW of Covenant Life, Alaska",
-    "cdi": null,
+    "place": "36 km SSW of Covenant Life, Alaska",
+    "cdi": 3.4,
     "mmi": 3.936,
-    "felt_reports": 0,
+    "felt_reports": 6,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 59.23674,
+        "lon": -135.446915,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 59.45794,
+        "lon": -136.0319925,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 59.22776,
+        "lon": -135.4467975,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 58.383695,
+        "lon": -134.5981175,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 58.39256,
+        "lon": -134.563805,
+        "intensity": 2,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
@@ -3811,11 +3842,11 @@
     "id": "aka2026yahiql",
     "source": "usgs",
     "time": "2026-12-04T23:58:18.852000+00:00",
-    "updated": "2026-12-04T23:59:53.732000+00:00",
+    "updated": "2026-12-05T00:00:40.424000+00:00",
     "lat": 63.367,
     "lon": -145.533,
     "depth_km": 0.6,
-    "magnitude": 2.7,
+    "magnitude": 2.6,
     "mag_type": "ml",
     "place": "31 km N of Paxson, Alaska",
     "cdi": null,
