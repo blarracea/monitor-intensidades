@@ -167,6 +167,16 @@ body {
   background: var(--color-bg);
 }
 
+/* Orden en escritorio (a pedido): Mapa de calor | Detalle del evento + Resumen semanal + Contacto | Redes en vivo |
+   Menciones en medios. El detalle queda pegado al mapa, donde se hace clic en el sismo. En el HTML la columna
+   sigue al final de .side-content; "order:-1" la pasa al principio de esa fila sin tocar nada mas. En
+   celular .stack-column es display:contents y cada panel usa su propio "order" (ver el @media de 900px). */
+@media (min-width: 901px) {
+  .stack-column {
+    order: -1;
+  }
+}
+
 .stack-column .event-detail {
   /* flex:0 0 auto (no flex:1 1 0 como antes) para que nunca se achique
      por debajo de lo que su contenido necesita -- con los 5 campos
