@@ -494,22 +494,28 @@
     "id": "hv75080437",
     "source": "usgs",
     "time": "2026-12-05T03:02:51.850000+00:00",
-    "updated": "2026-12-05T04:37:27.758000+00:00",
+    "updated": "2026-12-06T02:21:39.757000+00:00",
     "lat": 19.1693325042725,
     "lon": -155.661499023438,
     "depth_km": 0.810000002384186,
     "magnitude": 2.99,
     "mag_type": "md",
     "place": "12 km NNW of Wai‘ōhinu, Hawaii",
-    "cdi": 3,
+    "cdi": 2.7,
     "mmi": null,
-    "felt_reports": 11,
+    "felt_reports": 12,
     "tsunami_flag": false,
     "dyfi_points": [
       {
         "lat": 19.1213275,
         "lon": -155.732755,
         "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 19.1120175,
+        "lon": -155.75160499999998,
+        "intensity": 2.7,
         "responses": 1
       },
       {
@@ -525,20 +531,14 @@
         "responses": 1
       },
       {
-        "lat": 19.1120175,
-        "lon": -155.75160499999998,
-        "intensity": 2.7,
-        "responses": 1
-      },
-      {
         "lat": 19.0416,
         "lon": -155.627,
         "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 19.0846525,
-        "lon": -155.770145,
+        "lat": 19.0504925,
+        "lon": -155.636635,
         "intensity": 2,
         "responses": 1
       },
@@ -549,8 +549,14 @@
         "responses": 2
       },
       {
-        "lat": 19.0504925,
-        "lon": -155.636635,
+        "lat": 19.0846525,
+        "lon": -155.770145,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 19.094105,
+        "lon": -155.7418075,
         "intensity": 2,
         "responses": 1
       },
