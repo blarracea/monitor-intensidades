@@ -912,7 +912,7 @@
     "id": "us6000ug32",
     "source": "usgs",
     "time": "2026-12-06T08:42:28.447000+00:00",
-    "updated": "2026-12-06T14:41:22.159000+00:00",
+    "updated": "2026-12-06T14:46:16.437000+00:00",
     "lat": 23.1023,
     "lon": -109.4659,
     "depth_km": 10,
@@ -921,13 +921,19 @@
     "place": "21 km ENE of La Playa, Mexico",
     "cdi": 4.1,
     "mmi": null,
-    "felt_reports": 80,
+    "felt_reports": 82,
     "tsunami_flag": false,
     "dyfi_points": [
       {
         "lat": 23.03098,
         "lon": -109.7458925,
         "intensity": 4.7,
+        "responses": 1
+      },
+      {
+        "lat": 22.976945,
+        "lon": -109.76590250000001,
+        "intensity": 4.3,
         "responses": 1
       },
       {
@@ -941,12 +947,6 @@
         "lon": -109.775655,
         "intensity": 4.3,
         "responses": 2
-      },
-      {
-        "lat": 22.976945,
-        "lon": -109.76590250000001,
-        "intensity": 4.3,
-        "responses": 1
       },
       {
         "lat": 23.048645,
@@ -967,20 +967,14 @@
         "responses": 4
       },
       {
-        "lat": 23.057755,
-        "lon": -109.706605,
-        "intensity": 4.1,
-        "responses": 3
-      },
-      {
-        "lat": 23.057675,
-        "lon": -109.696845,
+        "lat": 22.9946975,
+        "lon": -109.7267175,
         "intensity": 4.1,
         "responses": 2
       },
       {
-        "lat": 22.9946975,
-        "lon": -109.7267175,
+        "lat": 23.057675,
+        "lon": -109.696845,
         "intensity": 4.1,
         "responses": 2
       },
@@ -1003,8 +997,14 @@
         "responses": 3
       },
       {
-        "lat": 22.905279999999998,
-        "lon": -109.84455,
+        "lat": 23.057755,
+        "lon": -109.706605,
+        "intensity": 3.9,
+        "responses": 4
+      },
+      {
+        "lat": 22.8965975,
+        "lon": -109.89337,
         "intensity": 3.8,
         "responses": 1
       },
@@ -1015,14 +1015,14 @@
         "responses": 1
       },
       {
-        "lat": 22.8788625,
-        "lon": -109.94225,
+        "lat": 22.905279999999998,
+        "lon": -109.84455,
         "intensity": 3.8,
         "responses": 1
       },
       {
-        "lat": 22.8965975,
-        "lon": -109.89337,
+        "lat": 22.8788625,
+        "lon": -109.94225,
         "intensity": 3.8,
         "responses": 1
       },
@@ -1045,8 +1045,8 @@
         "responses": 4
       },
       {
-        "lat": 23.003655,
-        "lon": -109.71687750000001,
+        "lat": 23.075825000000002,
+        "lon": -109.7064325,
         "intensity": 3.4,
         "responses": 1
       },
@@ -1057,8 +1057,8 @@
         "responses": 1
       },
       {
-        "lat": 22.96814,
-        "lon": -109.795245,
+        "lat": 23.003655,
+        "lon": -109.71687750000001,
         "intensity": 3.4,
         "responses": 1
       },
@@ -1069,8 +1069,8 @@
         "responses": 2
       },
       {
-        "lat": 23.075825000000002,
-        "lon": -109.7064325,
+        "lat": 22.96814,
+        "lon": -109.795245,
         "intensity": 3.4,
         "responses": 1
       },
@@ -1087,18 +1087,6 @@
         "responses": 2
       },
       {
-        "lat": 22.90535,
-        "lon": -109.8542975,
-        "intensity": 3.1,
-        "responses": 1
-      },
-      {
-        "lat": 22.9232,
-        "lon": -109.824895,
-        "intensity": 3.1,
-        "responses": 2
-      },
-      {
         "lat": 23.235979999999998,
         "lon": -109.441025,
         "intensity": 3.1,
@@ -1109,6 +1097,18 @@
         "lon": -109.7533975,
         "intensity": 3.1,
         "responses": 1
+      },
+      {
+        "lat": 22.90535,
+        "lon": -109.8542975,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 22.9232,
+        "lon": -109.824895,
+        "intensity": 3.1,
+        "responses": 2
       },
       {
         "lat": 22.90556,
@@ -1129,15 +1129,21 @@
         "responses": 1
       },
       {
+        "lat": 22.8969275,
+        "lon": -109.94211,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
         "lat": 23.380455,
         "lon": -109.4393425,
         "intensity": 2.7,
         "responses": 1
       },
       {
-        "lat": 22.8969275,
-        "lon": -109.94211,
-        "intensity": 2.7,
+        "lat": 23.119439999999997,
+        "lon": -109.53025249999999,
+        "intensity": 2.2,
         "responses": 1
       },
       {
@@ -1147,9 +1153,9 @@
         "responses": 1
       },
       {
-        "lat": 23.119439999999997,
-        "lon": -109.53025249999999,
-        "intensity": 2.2,
+        "lat": 22.879115,
+        "lon": -109.98124,
+        "intensity": 2,
         "responses": 1
       }
     ],
@@ -1521,7 +1527,7 @@
     "senapred_url": null,
     "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396318.html",
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026ydfm",
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396318.html",
     "relevant": false,
