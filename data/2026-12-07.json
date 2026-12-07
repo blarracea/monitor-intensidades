@@ -3211,7 +3211,7 @@
     "id": "ci41586872",
     "source": "usgs",
     "time": "2026-12-07T19:36:47.530000+00:00",
-    "updated": "2026-12-07T19:49:47.352000+00:00",
+    "updated": "2026-12-07T19:52:47.707000+00:00",
     "lat": 34.35817,
     "lon": -117.01617,
     "depth_km": 9.05,
@@ -3220,19 +3220,13 @@
     "place": "11 km SSW of Lucerne Valley, CA",
     "cdi": 3.1,
     "mmi": 3.142,
-    "felt_reports": 24,
+    "felt_reports": 27,
     "tsunami_flag": false,
     "dyfi_points": [
       {
-        "lat": 34.4448775,
-        "lon": -117.17961,
-        "intensity": 3.8,
-        "responses": 1
-      },
-      {
-        "lat": 34.3548225,
-        "lon": -117.01630499999999,
-        "intensity": 3.1,
+        "lat": 34.40893,
+        "lon": -116.96190999999999,
+        "intensity": 3.4,
         "responses": 1
       },
       {
@@ -3254,26 +3248,26 @@
         "responses": 1
       },
       {
+        "lat": 34.3548225,
+        "lon": -117.01630499999999,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 34.4448775,
+        "lon": -117.17961,
+        "intensity": 3.1,
+        "responses": 2
+      },
+      {
         "lat": 34.52599,
         "lon": -117.21247,
         "intensity": 2.7,
         "responses": 2
       },
       {
-        "lat": 34.49897,
-        "lon": -117.19061500000001,
-        "intensity": 2.7,
-        "responses": 1
-      },
-      {
-        "lat": 34.49895,
-        "lon": -117.20151,
-        "intensity": 2.7,
-        "responses": 1
-      },
-      {
-        "lat": 34.3999075,
-        "lon": -116.95103499999999,
+        "lat": 34.444784999999996,
+        "lon": -117.2340375,
         "intensity": 2.7,
         "responses": 1
       },
@@ -3284,14 +3278,26 @@
         "responses": 1
       },
       {
-        "lat": 34.444784999999996,
-        "lon": -117.2340375,
+        "lat": 34.49895,
+        "lon": -117.20151,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 34.49897,
+        "lon": -117.19061500000001,
         "intensity": 2.7,
         "responses": 1
       },
       {
         "lat": 34.408895,
         "lon": -117.103365,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 34.3999075,
+        "lon": -116.95103499999999,
         "intensity": 2.7,
         "responses": 1
       },
@@ -3308,14 +3314,20 @@
         "responses": 1
       },
       {
+        "lat": 34.552775,
+        "lon": -117.332435,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 34.2372975,
         "lon": -117.266035,
         "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 34.552775,
-        "lon": -117.332435,
+        "lat": 34.5080025,
+        "lon": -117.179745,
         "intensity": 2,
         "responses": 1
       },
@@ -3328,12 +3340,6 @@
       {
         "lat": 34.372385,
         "lon": -117.34259750000001,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 34.5080025,
-        "lon": -117.179745,
         "intensity": 2,
         "responses": 1
       },
@@ -3363,6 +3369,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586872",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "pr71541078",
+    "source": "usgs",
+    "time": "2026-12-07T19:37:14.730000+00:00",
+    "updated": "2026-12-07T19:52:07.550000+00:00",
+    "lat": 18.0758333333333,
+    "lon": -68.1155,
+    "depth_km": 34.12,
+    "magnitude": 3.37,
+    "mag_type": "md",
+    "place": "62 km ESE of Boca de Yuma, Dominican Republic",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541078",
     "relevant": false,
     "keywords_matched": []
   },
@@ -3415,6 +3447,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714146381",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "aka2026yfneid",
+    "source": "usgs",
+    "time": "2026-12-07T19:51:33.307000+00:00",
+    "updated": "2026-12-07T19:55:14.255000+00:00",
+    "lat": 59.932,
+    "lon": -152.755,
+    "depth_km": 108.3,
+    "magnitude": 2.5,
+    "mag_type": "ml",
+    "place": "54 km WNW of Anchor Point, Alaska",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yfneid",
     "relevant": false,
     "keywords_matched": []
   }
