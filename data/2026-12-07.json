@@ -2459,15 +2459,73 @@
     "mmi": null,
     "felt_reports": null,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
-    "senapred_url": null,
+    "dyfi_points": [
+      {
+        "lat": -25.4078293,
+        "lon": -70.4858424,
+        "intensity": 3,
+        "responses": null,
+        "comuna": "Taltal",
+        "region": "Antofagasta"
+      },
+      {
+        "lat": -26.3910794,
+        "lon": -70.0459281,
+        "intensity": 4,
+        "responses": null,
+        "comuna": "Diego de Almagro",
+        "region": "Atacama"
+      },
+      {
+        "lat": -26.2462114,
+        "lon": -69.6259658,
+        "intensity": 4,
+        "responses": null,
+        "comuna": "El Salvador",
+        "region": "Atacama"
+      },
+      {
+        "lat": -26.347934,
+        "lon": -70.6223617,
+        "intensity": 3,
+        "responses": null,
+        "comuna": "Chañaral",
+        "region": "Atacama"
+      },
+      {
+        "lat": -27.3668,
+        "lon": -70.3323,
+        "intensity": 3,
+        "responses": null,
+        "comuna": "Copiapó",
+        "region": "Atacama"
+      },
+      {
+        "lat": -27.4680505,
+        "lon": -70.2649307,
+        "intensity": 3,
+        "responses": null,
+        "comuna": "Tierra Amarilla",
+        "region": "Atacama"
+      },
+      {
+        "lat": -27.0675545,
+        "lon": -70.8222047,
+        "intensity": 3,
+        "responses": null,
+        "comuna": "Caldera",
+        "region": "Atacama"
+      }
+    ],
+    "intensity_source": "csn",
+    "senapred_url": "https://senapred.cl/evento/sismo-de-menor-intensidad-en-la-region-de-atacama-2026-12-07-10-16-37",
     "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396505.html",
-    "usgs_url": null,
+    "usgs_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m",
     "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026yezw",
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396505.html",
     "relevant": false,
-    "keywords_matched": []
+    "keywords_matched": [],
+    "senapred_match_time": "2026-12-07T10:16:37-03:00"
   }
 ]
