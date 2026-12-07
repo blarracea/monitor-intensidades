@@ -1275,6 +1275,22 @@ h2.live-feed-title {
   border-style: solid;
 }
 
+/* Titulos centrados (a pedido): Detalle del evento, Resumen semanal y Contacto. En Contacto el panel alinea al
+   inicio (align-items:flex-start), asi que el titulo se estira al ancho completo para poder centrarse. */
+#event-detail h2,
+.week-chart-panel h2,
+.contact-panel h2 {
+  text-align: center;
+}
+
+.contact-panel h2 {
+  align-self: stretch;
+}
+
+.week-chart-subtitle {
+  text-align: center;
+}
+
 .contact-panel h2 {
   margin: 0 0 0.35rem;
   padding-bottom: 0.25rem;
