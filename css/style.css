@@ -1589,22 +1589,25 @@ h2.live-feed-title {
 }
 
 @media (max-width: 600px) {
-  /* Con tres botones a la derecha el titulo centrado en absoluto se les montaba encima: pasa a ocupar el espacio libre. */
+  /* Titulo centrado en la pantalla (no en el espacio libre): en dos lineas ("Monitor" / "Intensidades") para que
+     no se monte sobre los tres botones de la derecha. */
   .app-header h1 {
-    position: static;
-    transform: none;
-    flex: 1;
-    min-width: 0;
+    width: 30%;
     text-align: center;
     white-space: normal;
-    font-size: 1rem;
+    font-size: 0.9rem;
+    line-height: 1.15;
   }
   .header-actions {
-    gap: 0.35rem;
+    gap: 0.3rem;
   }
   .header-actions .search-toggle {
-    width: 2rem;
-    height: 2rem;
+    width: 1.9rem;
+    height: 1.9rem;
+  }
+  .header-actions .search-icon {
+    width: 17px;
+    height: 17px;
   }
   .help-panel {
     width: calc(100vw - 2rem);
