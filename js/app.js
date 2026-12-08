@@ -810,24 +810,38 @@
   const filterControl = L.control({ position: "topleft" });
   filterControl.onAdd = () => {
     const box = L.DomUtil.create("div", "map-filters leaflet-bar");
+    // Compacto: un boton con icono de filtro (del tamano de los de zoom) que despliega las dos listas.
+    // En celular parte cerrado para no tapar el mapa; en escritorio parte abierto.
     box.innerHTML = `
-      <label>Magnitud
-        <select id="filter-mag" aria-label="Magnitud mínima">
-          <option value="0">todas</option>
-          <option value="3">3,0 o más</option>
-          <option value="4">4,0 o más</option>
-          <option value="5">5,0 o más</option>
-          <option value="6">6,0 o más</option>
-        </select>
-      </label>
-      <label>Zona
-        <select id="filter-region" aria-label="Zona">
-          <option value="all">Todo el mundo</option>
-          <option value="chile">Solo Chile</option>
-        </select>
-      </label>`;
+      <button type="button" class="map-filters-btn" aria-label="Filtros del mapa" title="Filtros del mapa" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M3 5h18l-7 8v6l-4 2v-8L3 5Z"/></svg>
+      </button>
+      <div class="map-filters-body">
+        <label>Mag.
+          <select id="filter-mag" aria-label="Magnitud mínima">
+            <option value="0">Todas</option>
+            <option value="3">3,0+</option>
+            <option value="4">4,0+</option>
+            <option value="5">5,0+</option>
+            <option value="6">6,0+</option>
+          </select>
+        </label>
+        <label>Zona
+          <select id="filter-region" aria-label="Zona">
+            <option value="all">Mundo</option>
+            <option value="chile">Chile</option>
+          </select>
+        </label>
+      </div>`;
     L.DomEvent.disableClickPropagation(box);
     L.DomEvent.disableScrollPropagation(box);
+    const toggleBtn = box.querySelector(".map-filters-btn");
+    const setOpen = (open) => {
+      box.classList.toggle("is-open", open);
+      toggleBtn.setAttribute("aria-expanded", String(open));
+    };
+    setOpen(!window.matchMedia("(max-width: 600px)").matches);
+    toggleBtn.addEventListener("click", () => setOpen(!box.classList.contains("is-open")));
     const magSelect = box.querySelector("#filter-mag");
     const regionSelect = box.querySelector("#filter-region");
     magSelect.value = String(filters.minMag);

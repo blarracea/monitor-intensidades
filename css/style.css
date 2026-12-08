@@ -1485,33 +1485,58 @@ h2.live-feed-title {
 }
 
 /* Filtros dentro del mapa (arriba a la izquierda, bajo el zoom). */
+/* Boton con icono de filtro (30 px, como los de zoom) que despliega las dos listas debajo. */
 .map-filters {
-  display: flex;
-  flex-direction: column;
-  gap: 0.3rem;
-  padding: 0.4rem 0.5rem;
   background: #fff;
   font-size: 0.7rem;
   font-weight: 600;
   color: var(--color-text);
 }
-.map-filters label {
+.map-filters-btn {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.4rem;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  color: var(--color-header-bg);
+  background: #fff;
+  border: 0;
+  cursor: pointer;
+}
+.map-filters-btn:hover {
+  background: var(--color-bg);
+}
+.map-filters-body {
+  display: none;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.3rem 0.35rem 0.4rem;
+  border-top: 1px solid var(--color-border);
+}
+.map-filters.is-open .map-filters-body {
+  display: flex;
+}
+.map-filters label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+  line-height: 1.1;
 }
 .map-filters select {
+  width: 64px;
   font: inherit;
   font-size: 0.68rem;
   font-weight: 500;
-  padding: 0.1rem 0.1rem;
+  padding: 0.1rem 0;
   border: 1px solid var(--color-border);
   border-radius: 4px;
   background: #fff;
 }
-.map-filters.is-filtered {
-  box-shadow: 0 0 0 2px var(--color-accent);
+/* Con un filtro activo el boton se pinta de naranja, aunque la caja este cerrada. */
+.map-filters.is-filtered .map-filters-btn {
+  color: #fff;
+  background: var(--color-accent);
 }
 
 /* Boton "Copiar enlace" del detalle del evento. */
