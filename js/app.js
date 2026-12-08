@@ -406,7 +406,77 @@
     return `${_escapeHtmlDetail(String(Math.round(depth * 10) / 10).replace(".", ","))} km`;
   };
 
+  // --- Enlace propio por sismo: ?sismo=<codigo>&d=<dia UTC del archivo> ---
+  // Los ids del CSN son URLs largas ("csn:https://.../2026/12/396408.html"): se acortan a "csn-396408".
+  // El dia (d) dice en que archivo de data/ buscar, por si el sismo ya salio de la ventana de 7 dias.
+  const BASE_TITLE = document.title;
+  const eventToken = (event) => {
+    const id = String(event.id || "");
+    const csn = id.startsWith("csn:") && id.match(/(\d+)\.html$/);
+    return csn ? `csn-${csn[1]}` : id;
+  };
+  const eventShareUrl = (event) => {
+    const params = new URLSearchParams({ sismo: eventToken(event), d: String(event.time).slice(0, 10) });
+    return `${location.origin}${location.pathname}?${params}`;
+  };
+  const findEventByToken = async (token, day) => {
+    const inMemory = lastAllEvents.find((event) => eventToken(event) === token);
+    if (inMemory) return inMemory;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(day || "")) return null;
+    const day0 = Date.parse(`${day}T12:00:00Z`);
+    const days = [-1, 0, 1].map((n) => new Date(day0 + n * 86400000).toISOString().slice(0, 10));
+    for (const d of days) {
+      try {
+        const response = await fetch(`data/${d}.json`, { cache: "no-store" });
+        if (!response.ok) continue;
+        const found = (await response.json()).find((event) => eventToken(event) === token);
+        if (found) return found;
+      } catch (err) {
+        /* archivo inexistente: se sigue con el siguiente dia */
+      }
+    }
+    return null;
+  };
+  const syncUrlToEvent = (event) => {
+    try {
+      history.replaceState(null, "", event ? eventShareUrl(event) : location.pathname);
+    } catch (err) {
+      /* algunos contextos (p. ej. file://) no permiten cambiar la URL: no es grave */
+    }
+    document.title = event ? `M${fmtMag(event.magnitude)} · ${event.place || "Sismo"} — ReportaSismo` : BASE_TITLE;
+  };
+  const copyShareLink = async (event, button) => {
+    const url = eventShareUrl(event);
+    const text = `M${fmtMag(event.magnitude)} · ${event.place || "Sismo"}`;
+    const flash = (label) => {
+      button.textContent = label;
+      setTimeout(() => (button.textContent = "Copiar enlace"), 2500);
+    };
+    // En celulares se abre el menu de compartir del sistema (WhatsApp, etc.); en escritorio se copia.
+    if (navigator.share && window.matchMedia("(pointer: coarse)").matches) {
+      try {
+        await navigator.share({ title: "ReportaSismo", text, url });
+        return;
+      } catch (err) {
+        if (err && err.name === "AbortError") return;
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(url);
+      flash("¡Enlace copiado!");
+    } catch (err) {
+      window.prompt("Copia este enlace:", url);
+    }
+  };
+  detailBody.addEventListener("click", (e) => {
+    const button = e.target.closest("[data-share]");
+    if (button && currentEvent) copyShareLink(currentEvent, button);
+  });
+  let currentEvent = null;
+
   const showEventDetail = (event) => {
+    currentEvent = event;
+    syncUrlToEvent(event);
     highlightEvent(event);
     // El panel scrollea por dentro cuando no entra (ver .stack-column .event-detail): al
     // elegir otro sismo vuelve arriba en vez de quedar a la mitad del anterior.
@@ -467,6 +537,7 @@
       <dt>Profundidad</dt><dd>${depthLabel(event.depth_km)}</dd>
       <dt>Fuente</dt><dd>${fuenteLinks}</dd>
       <dt>Referencia geográfica</dt><dd>${_escapeHtmlDetail(event.place || "-")}</dd>
+      <dt>Compartir</dt><dd><button type="button" class="share-btn" data-share>Copiar enlace</button></dd>
     `;
     detailPlaceholder.classList.add("hidden");
 
@@ -569,24 +640,130 @@
   // Trae los eventos, reconstruye heatmap y marcadores. Se llama al iniciar
   // y despues cada REFRESH_INTERVAL_MS -- no toca el zoom/centro del mapa
   // ni el detalle seleccionado, solo los datos.
-  const refreshEvents = async () => {
-    let events;
-    let allEvents;
-    try {
-      allEvents = await SismosApp.loadRecentEvents(7);
-      events = allEvents.filter(hasSenapredReport);
-      statusEl.textContent = `${events.length} sismos con reporte de SENAPRED (ultimos 7 dias).`;
-    } catch (err) {
-      statusEl.textContent = err.message;
-      return;
-    }
+  // --- Filtros del mapa (magnitud minima y zona) ---
+  // Solo afectan lo que se dibuja en el mapa y la lista de "Ultimos sismos"; el resumen semanal
+  // cuenta siempre todo. Se recuerdan en este navegador (localStorage).
+  const FILTERS_KEY = "reportasismo-filtros";
+  const filters = { minMag: 0, region: "all" };
+  try {
+    const saved = JSON.parse(localStorage.getItem(FILTERS_KEY) || "{}");
+    if ([0, 3, 4, 5, 6].includes(Number(saved.minMag))) filters.minMag = Number(saved.minMag);
+    if (saved.region === "chile") filters.region = "chile";
+  } catch (err) {
+    /* sin localStorage o valor invalido: se usan los filtros por defecto */
+  }
+  const passesFilters = (event) =>
+    (event.magnitude ?? 0) >= filters.minMag && (filters.region !== "chile" || event.source === "csn");
 
+  let lastAllEvents = [];
+  let seenQuakeKeys = null; // sismos ya vistos en el mapa; null hasta la primera carga (ahi no se avisa nada)
+
+  const fmtMag = (m) => (m == null || Number.isNaN(Number(m)) ? "?" : Number(m).toFixed(1).replace(".", ","));
+
+  // --- Aviso de sismo nuevo ---
+  // Tras la primera carga, cada refresco compara contra lo ya visto: si aparece en el mapa un sismo
+  // reciente que no estaba, se muestra un aviso arriba y el punto late un rato. Solo cuentan sismos de las
+  // ultimas horas (un reporte de SENAPRED que llega tarde a un sismo viejo no es "nuevo").
+  const NEW_QUAKE_MAX_AGE_MS = 3 * 60 * 60 * 1000;
+  const NEW_QUAKE_TOAST_MS = 20 * 1000;
+  const NEW_QUAKE_PULSE_MS = 90 * 1000;
+  const toastEl = document.getElementById("quake-toast");
+  let toastTimer = null;
+  const pulseLayers = [];
+
+  const pulseQuake = (event) => {
+    if (event.lat == null || event.lon == null) return;
+    const layer = L.layerGroup(
+      [-360, 0, 360].map((offset) =>
+        L.circleMarker([event.lat, event.lon + offset], {
+          radius: 16,
+          color: "#e74c3c",
+          weight: 3,
+          fillOpacity: 0,
+          interactive: false,
+          className: "new-quake-pulse",
+        })
+      )
+    ).addTo(map);
+    pulseLayers.push(layer);
+    setTimeout(() => map.removeLayer(layer), NEW_QUAKE_PULSE_MS);
+  };
+
+  const showNewQuakeToast = (fresh) => {
+    if (!toastEl) return;
+    const top = fresh.slice().sort((a, b) => (b.magnitude ?? 0) - (a.magnitude ?? 0))[0];
+    const extra = fresh.length > 1 ? ` (+${fresh.length - 1} más)` : "";
+    toastEl.innerHTML = `<button type="button" class="quake-toast-main"><strong>Sismo nuevo · M${_escapeHtmlDetail(fmtMag(top.magnitude))}</strong> ${_escapeHtmlDetail(top.place || "")}${extra}</button><button type="button" class="quake-toast-close" aria-label="Cerrar aviso">×</button>`;
+    toastEl.classList.remove("hidden");
+    toastEl.querySelector(".quake-toast-main").addEventListener("click", () => {
+      toastEl.classList.add("hidden");
+      focusEvent(top);
+    });
+    toastEl.querySelector(".quake-toast-close").addEventListener("click", () => toastEl.classList.add("hidden"));
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.add("hidden"), NEW_QUAKE_TOAST_MS);
+  };
+
+  // Lo que el mapa muestra para un sismo: los que tienen reporte de intensidad, mas los M5,0+ sin reporte.
+  const isOnMap = (event) =>
+    hasSenapredReport(event) || (event.magnitude ?? 0) >= UNVERIFIED_MARKER_MIN_MAGNITUDE;
+
+  const detectNewQuakes = (allEvents) => {
+    const onMap = allEvents.filter((event) => isOnMap(event) && passesFilters(event));
+    const keys = new Set(onMap.map((event) => event.url));
+    if (seenQuakeKeys) {
+      const now = Date.now();
+      const fresh = onMap.filter(
+        (event) => !seenQuakeKeys.has(event.url) && now - new Date(event.time).getTime() <= NEW_QUAKE_MAX_AGE_MS
+      );
+      if (fresh.length) {
+        fresh.forEach(pulseQuake);
+        showNewQuakeToast(fresh);
+      }
+    }
+    // Se acumula (no se reemplaza): si el usuario cambia un filtro y vuelve, no se avisa de lo que ya vio.
+    seenQuakeKeys = new Set([...(seenQuakeKeys || []), ...keys]);
+  };
+
+  // --- Lista "Ultimos sismos" (desplegable del header) ---
+  const recentBody = document.getElementById("recent-table-body");
+  const listNote = document.getElementById("list-note");
+  const LIST_MAX_ROWS = 60;
+  const renderRecentList = () => {
+    if (!recentBody) return;
+    const rows = lastAllEvents
+      .filter((event) => isOnMap(event) && passesFilters(event))
+      .sort((a, b) => new Date(b.time) - new Date(a.time));
+    listNote.textContent = rows.length
+      ? `${rows.length > LIST_MAX_ROWS ? `Los ${LIST_MAX_ROWS} más recientes` : `${rows.length} sismo${rows.length === 1 ? "" : "s"}`} de los últimos 7 días, según los filtros del mapa.`
+      : "No hay sismos con los filtros elegidos.";
+    const shown = rows.slice(0, LIST_MAX_ROWS);
+    recentBody.innerHTML = shown
+      .map((event, idx) => {
+        const when = new Date(event.time).toLocaleString("es-CL", {
+          timeZone: "America/Santiago",
+          day: "2-digit",
+          month: "2-digit",
+          hour: "2-digit",
+          minute: "2-digit",
+          hourCycle: "h23",
+        });
+        const unverified = hasSenapredReport(event) ? "" : ' <span class="recent-tag">sin reporte</span>';
+        return `<tr data-idx="${idx}"><td>${_escapeHtmlDetail(when)}</td><td>${_escapeHtmlDetail(event.place || "-")}${unverified}</td><td>${_escapeHtmlDetail(fmtMag(event.magnitude))}</td></tr>`;
+      })
+      .join("");
+    recentBody.querySelectorAll("tr[data-idx]").forEach((row) => {
+      row.addEventListener("click", () => {
+        focusEvent(shown[Number(row.dataset.idx)]);
+        closeAllDropdowns();
+      });
+    });
+  };
+
+  // Dibuja en el mapa lo que pasa los filtros. Se llama al refrescar y al cambiar un filtro.
+  const renderMapLayers = () => {
+    const events = lastAllEvents.filter(hasSenapredReport).filter(passesFilters);
     recentEventKeys = new Set(events.map((event) => event.url));
-    // A diferencia del resto del dashboard, el resumen semanal no exige
-    // reporte SENAPRED -- se le pasan TODOS los eventos de la ventana
-    // (allEvents, no el "events" ya filtrado) y el propio renderWeekChart
-    // filtra solo por magnitud.
-    renderWeekChart(allEvents);
 
     removeHeatLayer();
     heatLayer = SismosApp.buildHeatLayer(events);
@@ -602,11 +779,77 @@
     // SENAPRED) y se excluyen los que SI tienen reporte para no dibujar
     // dos marcadores superpuestos sobre el mismo sismo.
     if (unverifiedMarkersLayer) map.removeLayer(unverifiedMarkersLayer);
-    const unverifiedBigEvents = allEvents.filter(
-      (event) => (event.magnitude ?? 0) >= UNVERIFIED_MARKER_MIN_MAGNITUDE && !hasSenapredReport(event)
+    const unverifiedBigEvents = lastAllEvents.filter(
+      (event) => (event.magnitude ?? 0) >= UNVERIFIED_MARKER_MIN_MAGNITUDE && !hasSenapredReport(event) && passesFilters(event)
     );
     unverifiedMarkersLayer = SismosApp.addUnverifiedMarkers(map, unverifiedBigEvents, showEventDetail);
   };
+
+  const refreshEvents = async () => {
+    let allEvents;
+    try {
+      allEvents = await SismosApp.loadRecentEvents(7);
+      const withReport = allEvents.filter(hasSenapredReport).length;
+      statusEl.textContent = `${withReport} sismos con reporte de SENAPRED (ultimos 7 dias).`;
+    } catch (err) {
+      statusEl.textContent = err.message;
+      return;
+    }
+
+    lastAllEvents = allEvents;
+    // A diferencia del resto del dashboard, el resumen semanal no exige
+    // reporte SENAPRED ni obedece los filtros -- se le pasan TODOS los
+    // eventos de la ventana y el propio renderWeekChart filtra solo por magnitud.
+    renderWeekChart(allEvents);
+    detectNewQuakes(allEvents);
+    renderMapLayers();
+    renderRecentList();
+  };
+
+  // Caja de filtros dentro del mapa (arriba a la izquierda, bajo los botones de zoom).
+  const filterControl = L.control({ position: "topleft" });
+  filterControl.onAdd = () => {
+    const box = L.DomUtil.create("div", "map-filters leaflet-bar");
+    box.innerHTML = `
+      <label>Magnitud
+        <select id="filter-mag" aria-label="Magnitud mínima">
+          <option value="0">todas</option>
+          <option value="3">3,0 o más</option>
+          <option value="4">4,0 o más</option>
+          <option value="5">5,0 o más</option>
+          <option value="6">6,0 o más</option>
+        </select>
+      </label>
+      <label>Zona
+        <select id="filter-region" aria-label="Zona">
+          <option value="all">Todo el mundo</option>
+          <option value="chile">Solo Chile</option>
+        </select>
+      </label>`;
+    L.DomEvent.disableClickPropagation(box);
+    L.DomEvent.disableScrollPropagation(box);
+    const magSelect = box.querySelector("#filter-mag");
+    const regionSelect = box.querySelector("#filter-region");
+    magSelect.value = String(filters.minMag);
+    regionSelect.value = filters.region;
+    const onChange = () => {
+      filters.minMag = Number(magSelect.value);
+      filters.region = regionSelect.value;
+      try {
+        localStorage.setItem(FILTERS_KEY, JSON.stringify(filters));
+      } catch (err) {
+        /* sin localStorage: el filtro vale solo mientras la pagina siga abierta */
+      }
+      box.classList.toggle("is-filtered", filters.minMag > 0 || filters.region !== "all");
+      renderMapLayers();
+      renderRecentList();
+    };
+    magSelect.addEventListener("change", onChange);
+    regionSelect.addEventListener("change", onChange);
+    box.classList.toggle("is-filtered", filters.minMag > 0 || filters.region !== "all");
+    return box;
+  };
+  filterControl.addTo(map);
 
   // --- Menciones en medios (RSS, no verificado) ---
   let socialLayer = null;
@@ -735,6 +978,8 @@
   // ayuda, sin recuadro "¿Lo sentiste?" y sin lo que marcaba el sismo en el mapa. Antes
   // "Volver a en vivo" solo restablecia las redes y las noticias, y el detalle quedaba pegado.
   const clearEventDetail = () => {
+    currentEvent = null;
+    syncUrlToEvent(null);
     detailBody.innerHTML = "";
     detailPlaceholder.classList.remove("hidden");
     reportRequestId++; // descarta respuestas del recuadro que sigan en camino
@@ -772,28 +1017,41 @@
   );
 
   // --- Desplegable de busqueda ("Sismos por dia", la lupa del header) ---
-  const closeSearchPanel = () => {
-    searchPanel.classList.add("hidden");
-    searchToggle.classList.remove("is-active");
-  };
+  // Tres desplegables del header (ayuda, ultimos sismos, busqueda por fecha): se abre uno a la vez.
+  const dropdowns = [
+    { toggle: document.getElementById("help-toggle"), panel: document.getElementById("help-panel") },
+    { toggle: document.getElementById("list-toggle"), panel: document.getElementById("list-panel") },
+    { toggle: searchToggle, panel: searchPanel },
+  ];
 
-  searchToggle.addEventListener("click", () => {
-    const willOpen = searchPanel.classList.contains("hidden");
-    searchPanel.classList.toggle("hidden", !willOpen);
-    searchToggle.classList.toggle("is-active", willOpen);
+  const closeAllDropdowns = () => {
+    dropdowns.forEach(({ toggle, panel }) => {
+      panel.classList.add("hidden");
+      toggle.classList.remove("is-active");
+    });
+  };
+  const closeSearchPanel = closeAllDropdowns;
+
+  dropdowns.forEach(({ toggle, panel }) => {
+    toggle.addEventListener("click", () => {
+      const willOpen = panel.classList.contains("hidden");
+      closeAllDropdowns();
+      panel.classList.toggle("hidden", !willOpen);
+      toggle.classList.toggle("is-active", willOpen);
+    });
   });
 
   // Cerrar al clickear afuera o con Escape -- son los dos gestos
   // esperados para un desplegable como este, sin eso quedaria abierto
-  // hasta que alguien vuelva a clickear la lupa a proposito.
+  // hasta que alguien vuelva a clickear el boton a proposito.
   document.addEventListener("click", (e) => {
-    if (searchPanel.classList.contains("hidden")) return;
-    if (searchPanel.contains(e.target) || searchToggle.contains(e.target)) return;
-    closeSearchPanel();
+    if (dropdowns.every(({ panel }) => panel.classList.contains("hidden"))) return;
+    if (dropdowns.some(({ toggle, panel }) => panel.contains(e.target) || toggle.contains(e.target))) return;
+    closeAllDropdowns();
   });
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeSearchPanel();
+    if (e.key === "Escape") closeAllDropdowns();
   });
 
   // --- Tabla "Sismos por dia" ---
@@ -854,6 +1112,20 @@
   };
 
   await Promise.all([refreshEvents(), refreshSocialFeed(), refreshLiveFeed(), refreshDayTable(), refreshLastUpdated()]);
+
+  // Enlace compartido (?sismo=...): abre la pagina con ese sismo elegido. Se espera un poco para que el
+  // encuadre inicial del mapa (map.js) termine antes de acercarse al sismo.
+  const sharedParams = new URLSearchParams(location.search);
+  const sharedToken = sharedParams.get("sismo");
+  if (sharedToken) {
+    const sharedEvent = await findEventByToken(sharedToken, sharedParams.get("d"));
+    if (sharedEvent) {
+      setTimeout(() => focusEvent(sharedEvent), 400);
+    } else {
+      syncUrlToEvent(null);
+      statusEl.textContent = "No se encontró el sismo del enlace (puede ser muy antiguo).";
+    }
+  }
 
   setInterval(() => {
     refreshEvents();

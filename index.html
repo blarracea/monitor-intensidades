@@ -20,22 +20,78 @@
 <meta name="twitter:description" content="Sismos en Chile y Sudamérica en tiempo real: mapa de calor con intensidad Mercalli, redes en vivo, menciones en medios y reportes ciudadanos." />
 <meta name="twitter:image" content="https://reportasismo.cl/img/og-image.png" />
 <meta name="theme-color" content="#0a2e4d" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="ReportaSismo" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <link rel="manifest" href="manifest.json" />
 <link rel="icon" type="image/svg+xml" href="img/logo-icon.svg?v=1" />
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-<link rel="stylesheet" href="css/style.css?v=p56" />
+<link rel="stylesheet" href="css/style.css?v=p59" />
 </head>
 <body>
   <header class="app-header">
     <span class="brand-logo"><span class="brand-icon"><img src="img/logo-icon.svg" alt="" width="36" height="36" /></span><span class="brand-name">Reporta<b>Sismo</b></span></span>
     <h1>Monitor Intensidades</h1>
-    <button type="button" id="search-toggle" class="search-toggle" aria-label="Buscar sismo por fecha" title="Buscar sismo por fecha">
-      <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
-        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10.5 3a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15Zm10.5 18-5.5-5.5" />
-      </svg>
-    </button>
+    <div class="header-actions">
+      <button type="button" id="help-toggle" class="search-toggle" aria-label="Cómo leer el mapa" title="Cómo leer el mapa">
+        <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-2.6-12.2a2.8 2.8 0 1 1 3.9 2.6c-.8.4-1.3 1-1.3 1.9m0 3h.01" />
+        </svg>
+      </button>
+      <button type="button" id="list-toggle" class="search-toggle" aria-label="Últimos sismos" title="Últimos sismos">
+        <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01" />
+        </svg>
+      </button>
+      <button type="button" id="search-toggle" class="search-toggle" aria-label="Buscar sismo por fecha" title="Buscar sismo por fecha">
+        <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10.5 3a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15Zm10.5 18-5.5-5.5" />
+        </svg>
+      </button>
+    </div>
   </header>
+
+  <!-- Aviso de sismo nuevo (ver showNewQuakeToast en js/app.js). -->
+  <div id="quake-toast" class="quake-toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- Ultimos sismos (los mismos que el mapa, con los filtros aplicados). Desplegable como la lupa. -->
+  <div class="panel search-panel hidden" id="list-panel">
+    <h2>Últimos sismos</h2>
+    <p class="list-note" id="list-note"></p>
+    <div class="day-table-wrap">
+      <table id="recent-table">
+        <thead>
+          <tr><th>Hora</th><th>Referencia geográfica</th><th>Mag.</th></tr>
+        </thead>
+        <tbody id="recent-table-body"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Ayuda para leer el mapa. -->
+  <div class="panel search-panel help-panel hidden" id="help-panel">
+    <h2>Cómo leer el mapa</h2>
+    <dl class="help-list">
+      <dt>Magnitud e intensidad</dt>
+      <dd>La <b>magnitud</b> mide la energía que liberó el sismo y es una sola cifra (ej. M6,1). La <b>intensidad</b> (escala de Mercalli, I a XII) mide cuánto se sintió en cada lugar, así que cambia según la distancia y el suelo.</dd>
+      <dt>Manchas de colores</dt>
+      <dd>Muestran la intensidad que reportaron SENAPRED y el CSN por comuna. Van del azul (leve) al rojo y magenta (fuerte), como la barra bajo el mapa. Son datos oficiales por comuna, no una medición exacta de cada punto.</dd>
+      <dt>Puntos rojos y azul oscuro</dt>
+      <dd>Sismos con reporte de intensidad. Mientras más grande el punto, mayor la magnitud. Los que laten en rojo son de magnitud 5,0 o más.</dd>
+      <dt>Puntos azules claros</dt>
+      <dd>Sismos de magnitud 5,0 o más que todavía no tienen reporte de intensidad: ocurrieron, pero no hay datos de cuánto se sintieron.</dd>
+      <dt>Anillo amarillo</dt>
+      <dd>El sismo que elegiste. Sus datos aparecen en «Detalle del evento».</dd>
+      <dt>Círculos con borde punteado</dt>
+      <dd>Reportes ciudadanos de «¿Lo sentiste?»: el color promedio de lo que respondieron las personas de esa comuna. No son datos oficiales.</dd>
+      <dt>Filtros del mapa</dt>
+      <dd>Arriba a la izquierda del mapa puedes mostrar solo los sismos sobre cierta magnitud o solo los de Chile.</dd>
+      <dt>Actualización</dt>
+      <dd>Los datos se renuevan cada pocos minutos y la página los vuelve a pedir sola cada 60 segundos. Si aparece un sismo nuevo te avisamos arriba.</dd>
+    </dl>
+  </div>
 
   <!-- Antes era el panel fijo "Sismos por dia" en la columna de la
        derecha -- ahora es un desplegable que se abre con la lupa del
@@ -158,7 +214,7 @@
   <script src="js/live-feed.js?v=70"></script>
   <script src="js/comunas-coords.js?v=p2"></script>
   <script src="js/reports.js?v=p7"></script>
-  <script src="js/app.js?v=p24"></script>
+  <script src="js/app.js?v=p26"></script>
 
   <!--
     Cloudflare Web Analytics (opcional, desactivado): no usa cookies, no
