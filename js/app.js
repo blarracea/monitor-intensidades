@@ -1116,7 +1116,12 @@
   // Enlace compartido (?sismo=...): abre la pagina con ese sismo elegido. Se espera un poco para que el
   // encuadre inicial del mapa (map.js) termine antes de acercarse al sismo.
   const sharedParams = new URLSearchParams(location.search);
-  const sharedToken = sharedParams.get("sismo");
+  // Con F5 / recargar no se acerca al sismo: la persona espera volver al encuadre original del mapa. El enlace
+  // solo se respeta al abrirlo de cero (pegado, desde WhatsApp, etc.), y al recargar se limpia de la direccion.
+  const navEntry = performance.getEntriesByType("navigation")[0];
+  const isReload = navEntry && navEntry.type === "reload";
+  const sharedToken = isReload ? null : sharedParams.get("sismo");
+  if (isReload && sharedParams.has("sismo")) syncUrlToEvent(null);
   if (sharedToken) {
     const sharedEvent = await findEventByToken(sharedToken, sharedParams.get("d"));
     if (sharedEvent) {
