@@ -1592,11 +1592,18 @@ h2.live-feed-title {
   /* Titulo centrado en la pantalla (no en el espacio libre): en dos lineas ("Monitor" / "Intensidades") para que
      no se monte sobre los tres botones de la derecha. */
   .app-header h1 {
-    width: 30%;
+    width: 36%;
     text-align: center;
     white-space: normal;
-    font-size: 0.9rem;
+    font-size: 1.125rem; /* 18 px: 2 px mas que "Mapa de Calor" (16 px) */
     line-height: 1.15;
+  }
+  /* Celulares muy angostos: con 18 px el titulo tocaria los botones. */
+  @media (max-width: 350px) {
+    .app-header h1 {
+      width: 30%;
+      font-size: 0.9rem;
+    }
   }
   .header-actions {
     gap: 0.3rem;
