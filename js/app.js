@@ -665,8 +665,8 @@
   // reciente que no estaba, se muestra un aviso arriba y el punto late un rato. Solo cuentan sismos de las
   // ultimas horas (un reporte de SENAPRED que llega tarde a un sismo viejo no es "nuevo").
   const NEW_QUAKE_MAX_AGE_MS = 3 * 60 * 60 * 1000;
-  const NEW_QUAKE_TOAST_MS = 20 * 1000;
-  const NEW_QUAKE_PULSE_MS = 90 * 1000;
+  const NEW_QUAKE_TOAST_MS = 10 * 60 * 1000;
+  const NEW_QUAKE_PULSE_MS = 10 * 60 * 1000;
   const toastEl = document.getElementById("quake-toast");
   let toastTimer = null;
   const pulseLayers = [];
