@@ -216,17 +216,8 @@
   <script src="js/reports.js?v=p7"></script>
   <script src="js/app.js?v=p26"></script>
 
-  <!--
-    Cloudflare Web Analytics (opcional, desactivado): no usa cookies, no
-    junta huella digital entre sitios, y es gratis -- encaja con lo que ya
-    dice privacidad.html. Para activarlo:
-      1. dash.cloudflare.com -> Analytics & Logs -> Web Analytics -> Add a site
-      2. Pega "reportasismo.cl", copia el token que te da (el valor de
-         data-cf-beacon, algo como {"token": "xxxxxxxx"})
-      3. Descomenta la linea de abajo y reemplaza TU-TOKEN-AQUI por ese valor
-    No requiere nada del lado del Worker ni de GitHub Actions -- es un
-    script que corre solo en el navegador de quien visita la pagina.
-  -->
-  <!-- <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "TU-TOKEN-AQUI"}'></script> -->
+  <!-- Cloudflare Web Analytics: estadisticas de visitas sin cookies (ver privacidad.html). Sitio creado en el panel
+       de Cloudflare con instalacion manual del snippet (el sitio esta en GitHub Pages, sin proxy de Cloudflare). -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "482ec21fcbf045db9436b45b17c59d53"}'></script>
 </body>
 </html>

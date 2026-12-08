@@ -58,6 +58,23 @@
         puede revertir a la dirección original, no queda nada que te identifique.
       </p>
 
+      <p>
+        Al elegir un sismo, las respuestas que incluyen comuna se dibujan en el mapa como círculos de borde punteado
+        (un círculo por comuna, con el color promedio de las respuestas). Solo se muestra la comuna y el promedio,
+        nunca una respuesta individual.
+      </p>
+
+      <h3>Estadísticas de visitas y preferencias</h3>
+      <ul>
+        <li>
+          El sitio usa <a href="https://www.cloudflare.com/web-analytics/" target="_blank" rel="noopener">Cloudflare Web Analytics</a>
+          para contar visitas y páginas vistas. No usa cookies, no te sigue entre sitios web y no guarda tu dirección IP.
+        </li>
+        <li>
+          Los filtros del mapa (magnitud y zona) se recuerdan solo en tu propio navegador (almacenamiento local); no se envían a ningún servidor.
+        </li>
+      </ul>
+
       <h3>Fuentes de datos que usa el sitio</h3>
       <p>Todo lo que se muestra enlaza de vuelta a su fuente original:</p>
       <ul>
@@ -80,9 +97,7 @@
     </div>
   </main>
 
-  <!-- Ver el mismo comentario en index.html: Cloudflare Web Analytics,
-       opcional y desactivado, sin cookies. Si se activa alla, se activa
-       tambien aca con el mismo token. -->
-  <!-- <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "TU-TOKEN-AQUI"}'></script> -->
+  <!-- Cloudflare Web Analytics (mismo token que en index.html). -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "482ec21fcbf045db9436b45b17c59d53"}'></script>
 </body>
 </html>
