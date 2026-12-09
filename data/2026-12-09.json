@@ -1408,19 +1408,158 @@
     "id": "nc75475941",
     "source": "usgs",
     "time": "2026-12-09T16:06:47.990000+00:00",
-    "updated": "2026-12-09T16:10:21.425000+00:00",
+    "updated": "2026-12-09T16:16:57.954000+00:00",
     "lat": 37.6619987487793,
     "lon": -122.502334594727,
     "depth_km": 9.85000038146973,
     "magnitude": 3.56,
     "mag_type": "ml",
     "place": "4 km WSW of Colma, CA",
-    "cdi": null,
-    "mmi": 3.657,
-    "felt_reports": 0,
+    "cdi": 3.1,
+    "mmi": 3.704,
+    "felt_reports": 24,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 37.7693375,
+        "lon": -122.23358,
+        "intensity": 3.8,
+        "responses": 1
+      },
+      {
+        "lat": 37.770265,
+        "lon": -122.39253,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 37.87777,
+        "lon": -122.27794,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 37.86869,
+        "lon": -122.26666,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 37.734595,
+        "lon": -122.472265,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 37.590334999999996,
+        "lon": -122.4619575,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 37.76158,
+        "lon": -122.46072,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 37.80567,
+        "lon": -122.278645,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 37.7524075,
+        "lon": -122.42673,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 37.76142,
+        "lon": -122.42666,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.779807500000004,
+        "lon": -122.50601,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.90488,
+        "lon": -122.28905,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.48093,
+        "lon": -122.23653250000001,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.788345,
+        "lon": -122.4037375,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.580875,
+        "lon": -122.3714225,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.743449999999996,
+        "lon": -122.43815000000001,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.88692,
+        "lon": -122.300595,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.76948,
+        "lon": -122.25628499999999,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.76163,
+        "lon": -122.4720725,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.68963,
+        "lon": -122.49527,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.45503,
+        "lon": -122.440315,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.7793925,
+        "lon": -122.4151675,
+        "intensity": 2,
+        "responses": 2
+      },
+      {
+        "lat": 37.707555,
+        "lon": -122.4724575,
+        "intensity": 2,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
