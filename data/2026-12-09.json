@@ -1075,34 +1075,28 @@
     "id": "aka2026yipfed",
     "source": "usgs",
     "time": "2026-12-09T11:51:21.748000+00:00",
-    "updated": "2026-12-09T12:21:22.952000+00:00",
+    "updated": "2026-12-09T15:19:07.508000+00:00",
     "lat": 64.658,
     "lon": -149.473,
     "depth_km": 13.4,
     "magnitude": 3.4,
     "mag_type": "ml",
     "place": "17 km WNW of Four Mile Road, Alaska",
-    "cdi": 2.7,
+    "cdi": 3.1,
     "mmi": 3.53,
-    "felt_reports": 10,
+    "felt_reports": 12,
     "tsunami_flag": false,
     "dyfi_points": [
+      {
+        "lat": 64.8456475,
+        "lon": -147.8117575,
+        "intensity": 3.1,
+        "responses": 1
+      },
       {
         "lat": 64.9274,
         "lon": -147.602735,
         "intensity": 2.7,
-        "responses": 1
-      },
-      {
-        "lat": 64.84477,
-        "lon": -147.95933,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 64.77243,
-        "lon": -148.0408775,
-        "intensity": 2.2,
         "responses": 1
       },
       {
@@ -1112,8 +1106,8 @@
         "responses": 1
       },
       {
-        "lat": 64.29354000000001,
-        "lon": -149.159475,
+        "lat": 64.84477,
+        "lon": -147.95933,
         "intensity": 2.2,
         "responses": 1
       },
@@ -1124,8 +1118,20 @@
         "responses": 1
       },
       {
-        "lat": 64.82853,
-        "lon": -147.6426675,
+        "lat": 64.29354000000001,
+        "lon": -149.159475,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 64.77243,
+        "lon": -148.0408775,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 64.581395,
+        "lon": -149.119595,
         "intensity": 2,
         "responses": 1
       },
@@ -1136,14 +1142,20 @@
         "responses": 1
       },
       {
+        "lat": 64.81799000000001,
+        "lon": -147.9373125,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 64.9085675,
         "lon": -147.7925275,
         "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 64.81799000000001,
-        "lon": -147.9373125,
+        "lat": 64.82853,
+        "lon": -147.6426675,
         "intensity": 2,
         "responses": 1
       }
