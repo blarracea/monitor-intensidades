@@ -81,7 +81,7 @@
     "id": "us6000uhe3",
     "source": "usgs",
     "time": "2026-12-10T02:06:39.272000+00:00",
-    "updated": "2026-12-10T04:49:47.868000+00:00",
+    "updated": "2026-12-10T06:30:01.578000+00:00",
     "lat": 10.1472,
     "lon": -84.3942,
     "depth_km": 69.076,
@@ -90,15 +90,9 @@
     "place": "4 km S of Zarcero, Costa Rica",
     "cdi": 3.2,
     "mmi": null,
-    "felt_reports": 21,
+    "felt_reports": 23,
     "tsunami_flag": false,
     "dyfi_points": [
-      {
-        "lat": 9.963495,
-        "lon": -84.3961,
-        "intensity": 3.4,
-        "responses": 1
-      },
       {
         "lat": 9.963845,
         "lon": -84.44167,
@@ -108,6 +102,12 @@
       {
         "lat": 10.024405,
         "lon": -84.113045,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 9.963495,
+        "lon": -84.3961,
         "intensity": 3.4,
         "responses": 1
       },
@@ -124,12 +124,6 @@
         "responses": 1
       },
       {
-        "lat": 10.31904,
-        "lon": -84.822145,
-        "intensity": 3.1,
-        "responses": 1
-      },
-      {
         "lat": 10.0162275,
         "lon": -84.21337249999999,
         "intensity": 3.1,
@@ -142,14 +136,20 @@
         "responses": 1
       },
       {
-        "lat": 9.9346925,
-        "lon": -84.18673,
+        "lat": 10.31904,
+        "lon": -84.822145,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 9.925735,
+        "lon": -84.19591750000001,
         "intensity": 2.7,
         "responses": 1
       },
       {
-        "lat": 9.9441075,
-        "lon": -84.2322125,
+        "lat": 9.9346925,
+        "lon": -84.18673,
         "intensity": 2.7,
         "responses": 1
       },
@@ -160,26 +160,32 @@
         "responses": 1
       },
       {
-        "lat": 9.943025,
-        "lon": -84.104645,
-        "intensity": 2.7,
-        "responses": 1
-      },
-      {
-        "lat": 9.925735,
-        "lon": -84.19591750000001,
-        "intensity": 2.7,
-        "responses": 1
-      },
-      {
         "lat": 9.999565,
         "lon": -84.3866975,
         "intensity": 2.7,
         "responses": 1
       },
       {
-        "lat": 10.28289,
-        "lon": -84.822395,
+        "lat": 9.9441075,
+        "lon": -84.2322125,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 9.943025,
+        "lon": -84.104645,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 9.933755,
+        "lon": -84.077395,
+        "intensity": 2.2,
+        "responses": 2
+      },
+      {
+        "lat": 9.916625,
+        "lon": -84.186885,
         "intensity": 2.2,
         "responses": 1
       },
@@ -190,10 +196,10 @@
         "responses": 1
       },
       {
-        "lat": 9.933755,
-        "lon": -84.077395,
+        "lat": 10.28289,
+        "lon": -84.822395,
         "intensity": 2.2,
-        "responses": 2
+        "responses": 1
       },
       {
         "lat": 10.56386,
@@ -202,14 +208,20 @@
         "responses": 1
       },
       {
-        "lat": 9.5302675,
-        "lon": -84.4631825,
+        "lat": 9.906577500000001,
+        "lon": -84.068525,
         "intensity": 2,
         "responses": 1
       },
       {
         "lat": 10.090555,
         "lon": -84.468035,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 9.5302675,
+        "lon": -84.4631825,
         "intensity": 2,
         "responses": 1
       }
