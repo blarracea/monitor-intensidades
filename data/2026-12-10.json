@@ -81,18 +81,30 @@
     "id": "us6000uhe3",
     "source": "usgs",
     "time": "2026-12-10T02:06:39.272000+00:00",
-    "updated": "2026-12-10T06:30:01.578000+00:00",
+    "updated": "2026-12-10T18:57:08.739000+00:00",
     "lat": 10.1472,
     "lon": -84.3942,
     "depth_km": 69.076,
     "magnitude": 4.3,
     "mag_type": "mb",
     "place": "4 km S of Zarcero, Costa Rica",
-    "cdi": 3.2,
+    "cdi": 3.4,
     "mmi": null,
-    "felt_reports": 23,
+    "felt_reports": 25,
     "tsunami_flag": false,
     "dyfi_points": [
+      {
+        "lat": 10.0457225,
+        "lon": -84.51396749999999,
+        "intensity": 3.8,
+        "responses": 1
+      },
+      {
+        "lat": 9.963495,
+        "lon": -84.3961,
+        "intensity": 3.4,
+        "responses": 1
+      },
       {
         "lat": 9.963845,
         "lon": -84.44167,
@@ -100,14 +112,14 @@
         "responses": 1
       },
       {
-        "lat": 10.024405,
-        "lon": -84.113045,
+        "lat": 10.061395000000001,
+        "lon": -84.2129875,
         "intensity": 3.4,
         "responses": 1
       },
       {
-        "lat": 9.963495,
-        "lon": -84.3961,
+        "lat": 10.024405,
+        "lon": -84.113045,
         "intensity": 3.4,
         "responses": 1
       },
@@ -130,20 +142,20 @@
         "responses": 1
       },
       {
-        "lat": 9.9527625,
-        "lon": -84.186575,
-        "intensity": 3.1,
-        "responses": 1
-      },
-      {
         "lat": 10.31904,
         "lon": -84.822145,
         "intensity": 3.1,
         "responses": 1
       },
       {
-        "lat": 9.925735,
-        "lon": -84.19591750000001,
+        "lat": 9.9527625,
+        "lon": -84.186575,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 9.9441075,
+        "lon": -84.2322125,
         "intensity": 2.7,
         "responses": 1
       },
@@ -166,8 +178,8 @@
         "responses": 1
       },
       {
-        "lat": 9.9441075,
-        "lon": -84.2322125,
+        "lat": 9.925735,
+        "lon": -84.19591750000001,
         "intensity": 2.7,
         "responses": 1
       },
@@ -184,8 +196,8 @@
         "responses": 2
       },
       {
-        "lat": 9.916625,
-        "lon": -84.186885,
+        "lat": 10.28289,
+        "lon": -84.822395,
         "intensity": 2.2,
         "responses": 1
       },
@@ -196,8 +208,8 @@
         "responses": 1
       },
       {
-        "lat": 10.28289,
-        "lon": -84.822395,
+        "lat": 9.916625,
+        "lon": -84.186885,
         "intensity": 2.2,
         "responses": 1
       },
@@ -208,8 +220,8 @@
         "responses": 1
       },
       {
-        "lat": 9.906577500000001,
-        "lon": -84.068525,
+        "lat": 9.5302675,
+        "lon": -84.4631825,
         "intensity": 2,
         "responses": 1
       },
@@ -220,8 +232,8 @@
         "responses": 1
       },
       {
-        "lat": 9.5302675,
-        "lon": -84.4631825,
+        "lat": 9.906577500000001,
+        "lon": -84.068525,
         "intensity": 2,
         "responses": 1
       }
@@ -1547,16 +1559,16 @@
   {
     "id": "ci41588184",
     "source": "usgs",
-    "time": "2026-12-10T11:03:09.040000+00:00",
-    "updated": "2026-12-10T13:08:37.865000+00:00",
-    "lat": 36.03183,
-    "lon": -117.77367,
-    "depth_km": 1.44,
+    "time": "2026-12-10T11:03:09.050000+00:00",
+    "updated": "2026-12-10T18:58:24.411000+00:00",
+    "lat": 36.03033,
+    "lon": -117.7745,
+    "depth_km": 1.85,
     "magnitude": 3.76,
     "mag_type": "mw",
     "place": "16 km E of Coso Junction, CA",
     "cdi": 2.7,
-    "mmi": 4.265,
+    "mmi": 4.237,
     "felt_reports": 2,
     "tsunami_flag": false,
     "dyfi_points": [
