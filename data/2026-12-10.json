@@ -1560,7 +1560,7 @@
     "id": "ci41588184",
     "source": "usgs",
     "time": "2026-12-10T11:03:09.050000+00:00",
-    "updated": "2026-12-10T18:58:24.411000+00:00",
+    "updated": "2026-12-10T19:02:06.381000+00:00",
     "lat": 36.03033,
     "lon": -117.7745,
     "depth_km": 1.85,
@@ -1569,13 +1569,31 @@
     "place": "16 km E of Coso Junction, CA",
     "cdi": 2.7,
     "mmi": 4.237,
-    "felt_reports": 2,
+    "felt_reports": 6,
     "tsunami_flag": false,
     "dyfi_points": [
       {
         "lat": 35.776430000000005,
         "lon": -117.8685275,
         "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 33.76344,
+        "lon": -118.12844,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.208925,
+        "lon": -117.337995,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 34.01225,
+        "lon": -118.4782525,
+        "intensity": 2,
         "responses": 1
       },
       {
