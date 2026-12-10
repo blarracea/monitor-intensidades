@@ -55,19 +55,86 @@
     "id": "us6000uhe3",
     "source": "usgs",
     "time": "2026-12-10T02:06:39.272000+00:00",
-    "updated": "2026-12-10T02:42:57.040000+00:00",
+    "updated": "2026-12-10T02:53:29.390000+00:00",
     "lat": 10.1472,
     "lon": -84.3942,
     "depth_km": 69.076,
     "magnitude": 4.3,
     "mag_type": "mb",
     "place": "4 km S of Zarcero, Costa Rica",
-    "cdi": null,
+    "cdi": 3.3,
     "mmi": null,
-    "felt_reports": 0,
+    "felt_reports": 11,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 10.024405,
+        "lon": -84.113045,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 9.990385,
+        "lon": -84.36854,
+        "intensity": 3.3,
+        "responses": 1
+      },
+      {
+        "lat": 9.94279,
+        "lon": -84.077315,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 9.9527625,
+        "lon": -84.186575,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 10.31904,
+        "lon": -84.822145,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 9.943025,
+        "lon": -84.104645,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 9.925735,
+        "lon": -84.19591750000001,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 9.9441075,
+        "lon": -84.2322125,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 9.933195,
+        "lon": -84.013625,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 9.933755,
+        "lon": -84.077395,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 10.28289,
+        "lon": -84.822395,
+        "intensity": 2.2,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
