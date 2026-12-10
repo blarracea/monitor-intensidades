@@ -341,51 +341,27 @@
     "id": "ci41588016",
     "source": "usgs",
     "time": "2026-12-10T03:09:35.020000+00:00",
-    "updated": "2026-12-10T03:18:42.755000+00:00",
+    "updated": "2026-12-10T03:24:49.171000+00:00",
     "lat": 34.85017,
     "lon": -116.3995,
     "depth_km": 1.4,
-    "magnitude": 3.83,
-    "mag_type": "mlr",
+    "magnitude": 3.78,
+    "mag_type": "mw",
     "place": "26 km WNW of Ludlow, CA",
-    "cdi": 2.7,
+    "cdi": 2,
     "mmi": 4.49,
-    "felt_reports": 6,
+    "felt_reports": 2,
     "tsunami_flag": false,
     "dyfi_points": [
       {
-        "lat": 34.273645,
-        "lon": -116.940245,
-        "intensity": 2.7,
-        "responses": 1
-      },
-      {
-        "lat": 34.516104999999996,
-        "lon": -117.5066075,
+        "lat": 34.507715,
+        "lon": -117.32136249999999,
         "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 33.7989025,
-        "lon": -118.19372,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 34.87787,
-        "lon": -117.00547,
-        "intensity": 1,
-        "responses": 1
-      },
-      {
-        "lat": 34.066475,
-        "lon": -118.4683575,
-        "intensity": 1,
-        "responses": 1
-      },
-      {
-        "lat": 34.127992500000005,
-        "lon": -117.580195,
+        "lat": 34.030145000000005,
+        "lon": -117.04874,
         "intensity": 1,
         "responses": 1
       }
