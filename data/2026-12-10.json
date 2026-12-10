@@ -55,7 +55,7 @@
     "id": "us6000uhe3",
     "source": "usgs",
     "time": "2026-12-10T02:06:39.272000+00:00",
-    "updated": "2026-12-10T02:53:29.390000+00:00",
+    "updated": "2026-12-10T03:01:39.304000+00:00",
     "lat": 10.1472,
     "lon": -84.3942,
     "depth_km": 69.076,
@@ -64,7 +64,7 @@
     "place": "4 km S of Zarcero, Costa Rica",
     "cdi": 3.3,
     "mmi": null,
-    "felt_reports": 11,
+    "felt_reports": 13,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -98,6 +98,18 @@
         "responses": 1
       },
       {
+        "lat": 10.0162275,
+        "lon": -84.21337249999999,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 9.9441075,
+        "lon": -84.2322125,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
         "lat": 9.943025,
         "lon": -84.104645,
         "intensity": 2.7,
@@ -110,9 +122,9 @@
         "responses": 1
       },
       {
-        "lat": 9.9441075,
-        "lon": -84.2322125,
-        "intensity": 2.7,
+        "lat": 9.933755,
+        "lon": -84.077395,
+        "intensity": 2.2,
         "responses": 1
       },
       {
@@ -122,15 +134,15 @@
         "responses": 1
       },
       {
-        "lat": 9.933755,
-        "lon": -84.077395,
+        "lat": 10.28289,
+        "lon": -84.822395,
         "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 10.28289,
-        "lon": -84.822395,
-        "intensity": 2.2,
+        "lat": 9.5302675,
+        "lon": -84.4631825,
+        "intensity": 2,
         "responses": 1
       }
     ],
@@ -226,7 +238,7 @@
     "id": "uw714146292",
     "source": "usgs",
     "time": "2026-12-10T02:29:54.860000+00:00",
-    "updated": "2026-12-10T02:44:42.328000+00:00",
+    "updated": "2026-12-10T03:05:40.895000+00:00",
     "lat": 47.8488349914551,
     "lon": -122.542663574219,
     "depth_km": 22.7600002288818,
@@ -235,7 +247,7 @@
     "place": "6 km NNW of Kingston, Washington",
     "cdi": 2,
     "mmi": null,
-    "felt_reports": 2,
+    "felt_reports": 4,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -248,6 +260,18 @@
         "lat": 47.56933,
         "lon": -122.6343725,
         "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 47.674567499999995,
+        "lon": -122.127395,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 47.62185,
+        "lon": -122.314595,
+        "intensity": 1,
         "responses": 1
       }
     ],
