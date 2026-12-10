@@ -1149,7 +1149,7 @@
     "id": "us6000uhf7",
     "source": "usgs",
     "time": "2026-12-10T07:39:42.678000+00:00",
-    "updated": "2026-12-10T08:05:55.541000+00:00",
+    "updated": "2026-12-10T22:16:09.788000+00:00",
     "lat": 51.5729,
     "lon": 176.5344,
     "depth_km": 10,
@@ -2383,7 +2383,7 @@
     "id": "us6000uhkr",
     "source": "usgs",
     "time": "2026-12-10T21:21:23.250000+00:00",
-    "updated": "2026-12-10T22:13:56.633000+00:00",
+    "updated": "2026-12-10T22:17:41.728000+00:00",
     "lat": 10.6966,
     "lon": -66.6947,
     "depth_km": 10,
@@ -2392,7 +2392,7 @@
     "place": "19 km ENE of Caraballeda, Venezuela",
     "cdi": 4.6,
     "mmi": null,
-    "felt_reports": 15,
+    "felt_reports": 19,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -2414,14 +2414,20 @@
         "responses": 1
       },
       {
-        "lat": 10.473175,
-        "lon": -66.894135,
+        "lat": 10.428515,
+        "lon": -66.97661500000001,
         "intensity": 4.1,
         "responses": 1
       },
       {
-        "lat": 10.428515,
-        "lon": -66.97661500000001,
+        "lat": 10.41846,
+        "lon": -66.82146,
+        "intensity": 4.1,
+        "responses": 1
+      },
+      {
+        "lat": 10.473175,
+        "lon": -66.894135,
         "intensity": 4.1,
         "responses": 1
       },
@@ -2450,9 +2456,21 @@
         "responses": 2
       },
       {
+        "lat": 10.42762,
+        "lon": -66.839655,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
         "lat": 10.48251,
         "lon": -66.939735,
         "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 10.50017,
+        "lon": -66.875685,
+        "intensity": 2.7,
         "responses": 1
       },
       {
@@ -2460,6 +2478,12 @@
         "lon": -67.0211775,
         "intensity": 2.2,
         "responses": 2
+      },
+      {
+        "lat": 9.3647525,
+        "lon": -70.4342575,
+        "intensity": 1,
+        "responses": 1
       }
     ],
     "intensity_source": "usgs_dyfi",
@@ -2469,6 +2493,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "pr71541298",
+    "source": "usgs",
+    "time": "2026-12-10T21:34:48.790000+00:00",
+    "updated": "2026-12-10T22:19:27.090000+00:00",
+    "lat": 17.5888333333333,
+    "lon": -64.5591666666667,
+    "depth_km": 71.81,
+    "magnitude": 3.25,
+    "mag_type": "md",
+    "place": "23 km SE of Christiansted, U.S. Virgin Islands",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541298",
     "relevant": false,
     "keywords_matched": []
   },
