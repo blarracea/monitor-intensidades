@@ -55,18 +55,24 @@
     "id": "us6000uhe3",
     "source": "usgs",
     "time": "2026-12-10T02:06:39.272000+00:00",
-    "updated": "2026-12-10T03:37:08.351000+00:00",
+    "updated": "2026-12-10T04:12:06.786000+00:00",
     "lat": 10.1472,
     "lon": -84.3942,
     "depth_km": 69.076,
     "magnitude": 4.3,
     "mag_type": "mb",
     "place": "4 km S of Zarcero, Costa Rica",
-    "cdi": 3.1,
+    "cdi": 3.2,
     "mmi": null,
-    "felt_reports": 15,
+    "felt_reports": 17,
     "tsunami_flag": false,
     "dyfi_points": [
+      {
+        "lat": 9.963845,
+        "lon": -84.44167,
+        "intensity": 3.4,
+        "responses": 1
+      },
       {
         "lat": 10.024405,
         "lon": -84.113045,
@@ -80,8 +86,8 @@
         "responses": 1
       },
       {
-        "lat": 10.0162275,
-        "lon": -84.21337249999999,
+        "lat": 9.94279,
+        "lon": -84.077315,
         "intensity": 3.1,
         "responses": 1
       },
@@ -92,21 +98,15 @@
         "responses": 1
       },
       {
+        "lat": 10.0162275,
+        "lon": -84.21337249999999,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
         "lat": 10.31904,
         "lon": -84.822145,
         "intensity": 3.1,
-        "responses": 1
-      },
-      {
-        "lat": 9.94279,
-        "lon": -84.077315,
-        "intensity": 3.1,
-        "responses": 1
-      },
-      {
-        "lat": 9.9441075,
-        "lon": -84.2322125,
-        "intensity": 2.7,
         "responses": 1
       },
       {
@@ -122,15 +122,15 @@
         "responses": 1
       },
       {
-        "lat": 9.925735,
-        "lon": -84.19591750000001,
+        "lat": 9.9441075,
+        "lon": -84.2322125,
         "intensity": 2.7,
         "responses": 1
       },
       {
-        "lat": 10.28289,
-        "lon": -84.822395,
-        "intensity": 2.2,
+        "lat": 9.925735,
+        "lon": -84.19591750000001,
+        "intensity": 2.7,
         "responses": 1
       },
       {
@@ -146,14 +146,26 @@
         "responses": 1
       },
       {
+        "lat": 10.28289,
+        "lon": -84.822395,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 9.5302675,
+        "lon": -84.4631825,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 10.090555,
         "lon": -84.468035,
         "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 9.5302675,
-        "lon": -84.4631825,
+        "lat": 10.56386,
+        "lon": -84.939195,
         "intensity": 2,
         "responses": 1
       }
@@ -365,7 +377,7 @@
     "id": "ci41588016",
     "source": "usgs",
     "time": "2026-12-10T03:09:35.020000+00:00",
-    "updated": "2026-12-10T04:00:26.348000+00:00",
+    "updated": "2026-12-10T04:14:42.107000+00:00",
     "lat": 34.85017,
     "lon": -116.3995,
     "depth_km": 1.4,
