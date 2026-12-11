@@ -640,16 +640,16 @@
     "id": "hv75083422",
     "source": "usgs",
     "time": "2026-12-11T04:47:02.480000+00:00",
-    "updated": "2026-12-11T07:18:17.646000+00:00",
+    "updated": "2026-12-11T07:47:23.515000+00:00",
     "lat": 19.9605,
     "lon": -155.835333333333,
     "depth_km": 9.68,
     "magnitude": 3.12,
     "mag_type": "ml",
     "place": "1 km S of Puako, Hawaii",
-    "cdi": 3.5,
+    "cdi": 3.8,
     "mmi": null,
-    "felt_reports": 49,
+    "felt_reports": 51,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -671,14 +671,14 @@
         "responses": 4
       },
       {
-        "lat": 19.950135,
-        "lon": -155.851775,
+        "lat": 20.0137725,
+        "lon": -155.824265,
         "intensity": 3.4,
         "responses": 1
       },
       {
-        "lat": 20.0137725,
-        "lon": -155.824265,
+        "lat": 19.950135,
+        "lon": -155.851775,
         "intensity": 3.4,
         "responses": 1
       },
@@ -701,12 +701,6 @@
         "responses": 4
       },
       {
-        "lat": 20.0244425,
-        "lon": -155.719375,
-        "intensity": 3.1,
-        "responses": 1
-      },
-      {
         "lat": 20.051962500000002,
         "lon": -155.6911875,
         "intensity": 3.1,
@@ -719,16 +713,16 @@
         "responses": 1
       },
       {
-        "lat": 19.933145,
-        "lon": -155.78464,
-        "intensity": 2.9,
-        "responses": 7
+        "lat": 20.0244425,
+        "lon": -155.719375,
+        "intensity": 3.1,
+        "responses": 1
       },
       {
-        "lat": 20.2394125,
-        "lon": -155.8283225,
-        "intensity": 2.7,
-        "responses": 1
+        "lat": 19.933145,
+        "lon": -155.78464,
+        "intensity": 2.8,
+        "responses": 8
       },
       {
         "lat": 20.0251725,
@@ -737,16 +731,22 @@
         "responses": 1
       },
       {
+        "lat": 20.0250275,
+        "lon": -155.681175,
+        "intensity": 2.7,
+        "responses": 2
+      },
+      {
         "lat": 20.0587475,
         "lon": -155.834625,
         "intensity": 2.7,
         "responses": 1
       },
       {
-        "lat": 20.0250275,
-        "lon": -155.681175,
+        "lat": 20.2394125,
+        "lon": -155.8283225,
         "intensity": 2.7,
-        "responses": 2
+        "responses": 1
       },
       {
         "lat": 19.92397,
@@ -767,6 +767,12 @@
         "responses": 1
       },
       {
+        "lat": 20.06486,
+        "lon": -155.42383,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 19.9409575,
         "lon": -155.8611575,
         "intensity": 2,
@@ -775,12 +781,6 @@
       {
         "lat": 20.016145,
         "lon": -155.67147,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 20.06486,
-        "lon": -155.42383,
         "intensity": 2,
         "responses": 1
       },
@@ -798,7 +798,7 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75083422",
-    "relevant": false,
+    "relevant": true,
     "keywords_matched": []
   },
   {
@@ -3707,6 +3707,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylxpyt",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "aka2026ylzcgf",
+    "source": "usgs",
+    "time": "2026-12-11T07:46:47.366000+00:00",
+    "updated": "2026-12-11T07:49:54.944000+00:00",
+    "lat": 60.006,
+    "lon": -152.623,
+    "depth_km": 93.4,
+    "magnitude": 2.5,
+    "mag_type": "ml",
+    "place": "50 km W of Happy Valley, Alaska",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylzcgf",
     "relevant": false,
     "keywords_matched": []
   }
