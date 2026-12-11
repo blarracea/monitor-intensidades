@@ -588,23 +588,72 @@
     "id": "aka2026yltogv",
     "source": "usgs",
     "time": "2026-12-11T05:00:44.705000+00:00",
-    "updated": "2026-12-11T05:05:25.144000+00:00",
+    "updated": "2026-12-11T05:08:29.722000+00:00",
     "lat": 65.249,
     "lon": -149.316,
     "depth_km": 8.9,
     "magnitude": 5.2,
     "mag_type": "ml",
     "place": "11 km N of Minto, Alaska",
-    "cdi": null,
-    "mmi": 5.194,
-    "felt_reports": 0,
+    "cdi": 2.9,
+    "mmi": 5.418,
+    "felt_reports": 11,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 64.748755,
+        "lon": -147.34664,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 64.845415,
+        "lon": -147.8539225,
+        "intensity": 3.1,
+        "responses": 2
+      },
+      {
+        "lat": 64.943455,
+        "lon": -147.9628575,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 64.863355,
+        "lon": -147.8544925,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 64.84665,
+        "lon": -147.6009275,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 64.828945,
+        "lon": -147.537315,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 64.8474575,
+        "lon": -147.34790750000002,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 64.8370075,
+        "lon": -147.7482625,
+        "intensity": 2,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026ylto",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
     "relevant": true,
