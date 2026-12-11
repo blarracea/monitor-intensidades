@@ -640,7 +640,7 @@
     "id": "hv75083422",
     "source": "usgs",
     "time": "2026-12-11T04:47:02.480000+00:00",
-    "updated": "2026-12-11T13:46:59.088000+00:00",
+    "updated": "2026-12-11T16:50:48.201000+00:00",
     "lat": 19.9605,
     "lon": -155.835333333333,
     "depth_km": 9.68,
@@ -649,20 +649,20 @@
     "place": "1 km S of Puako, Hawaii",
     "cdi": 3.8,
     "mmi": null,
-    "felt_reports": 57,
+    "felt_reports": 59,
     "tsunami_flag": false,
     "dyfi_points": [
-      {
-        "lat": 20.013925,
-        "lon": -155.814715,
-        "intensity": 3.8,
-        "responses": 1
-      },
       {
         "lat": 19.94187,
         "lon": -155.80389,
         "intensity": 3.8,
         "responses": 3
+      },
+      {
+        "lat": 20.013925,
+        "lon": -155.814715,
+        "intensity": 3.8,
+        "responses": 1
       },
       {
         "lat": 20.00505,
@@ -677,28 +677,22 @@
         "responses": 1
       },
       {
-        "lat": 19.951195,
-        "lon": -155.7849575,
-        "intensity": 3.4,
-        "responses": 3
-      },
-      {
         "lat": 19.950135,
         "lon": -155.851775,
         "intensity": 3.4,
         "responses": 1
       },
       {
+        "lat": 19.951195,
+        "lon": -155.7849575,
+        "intensity": 3.4,
+        "responses": 3
+      },
+      {
         "lat": 19.94202,
         "lon": -155.794345,
         "intensity": 3.2,
         "responses": 4
-      },
-      {
-        "lat": 20.0244425,
-        "lon": -155.719375,
-        "intensity": 3.1,
-        "responses": 1
       },
       {
         "lat": 20.04085,
@@ -713,6 +707,12 @@
         "responses": 1
       },
       {
+        "lat": 20.0244425,
+        "lon": -155.719375,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
         "lat": 19.94217,
         "lon": -155.78480000000002,
         "intensity": 3,
@@ -721,14 +721,14 @@
       {
         "lat": 19.933145,
         "lon": -155.78464,
-        "intensity": 2.9,
-        "responses": 11
+        "intensity": 3,
+        "responses": 12
       },
       {
-        "lat": 20.0250275,
-        "lon": -155.681175,
+        "lat": 20.2394125,
+        "lon": -155.8283225,
         "intensity": 2.7,
-        "responses": 2
+        "responses": 1
       },
       {
         "lat": 20.0251725,
@@ -737,10 +737,10 @@
         "responses": 1
       },
       {
-        "lat": 20.2394125,
-        "lon": -155.8283225,
+        "lat": 20.0250275,
+        "lon": -155.681175,
         "intensity": 2.7,
-        "responses": 1
+        "responses": 2
       },
       {
         "lat": 20.0587475,
@@ -773,6 +773,12 @@
         "responses": 1
       },
       {
+        "lat": 20.016145,
+        "lon": -155.67147,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 19.9409575,
         "lon": -155.8611575,
         "intensity": 2,
@@ -781,12 +787,6 @@
       {
         "lat": 20.06486,
         "lon": -155.42383,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 20.016145,
-        "lon": -155.67147,
         "intensity": 2,
         "responses": 1
       },
