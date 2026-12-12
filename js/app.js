@@ -652,8 +652,14 @@
   } catch (err) {
     /* sin localStorage o valor invalido: se usan los filtros por defecto */
   }
+  // Periodo mostrado (selector "24 h / 7 dias" junto al titulo del mapa): horas hacia atras desde ahora.
+  // Los datos cargados ya cubren 7 dias, asi que "24 h" solo oculta lo mas viejo. No se guarda: al abrir
+  // el sitio siempre parte en 7 dias.
+  let rangeHours = 168;
   const passesFilters = (event) =>
-    (event.magnitude ?? 0) >= filters.minMag && (filters.region !== "chile" || event.source === "csn");
+    (event.magnitude ?? 0) >= filters.minMag &&
+    (filters.region !== "chile" || event.source === "csn") &&
+    (rangeHours >= 168 || Date.now() - new Date(event.time).getTime() <= rangeHours * 3600 * 1000);
 
   let lastAllEvents = [];
   let seenQuakeKeys = null; // sismos ya vistos en el mapa; null hasta la primera carga (ahi no se avisa nada)
@@ -735,7 +741,7 @@
       .filter((event) => isOnMap(event) && passesFilters(event))
       .sort((a, b) => new Date(b.time) - new Date(a.time));
     listNote.textContent = rows.length
-      ? `${rows.length > LIST_MAX_ROWS ? `Los ${LIST_MAX_ROWS} más recientes` : `${rows.length} sismo${rows.length === 1 ? "" : "s"}`} de los últimos 7 días, según los filtros del mapa.`
+      ? `${rows.length > LIST_MAX_ROWS ? `Los ${LIST_MAX_ROWS} más recientes` : `${rows.length} sismo${rows.length === 1 ? "" : "s"}`} de ${rangeHours >= 168 ? "los últimos 7 días" : "las últimas 24 horas"}, según los filtros del mapa.`
       : "No hay sismos con los filtros elegidos.";
     const shown = rows.slice(0, LIST_MAX_ROWS);
     recentBody.innerHTML = shown
@@ -864,6 +870,20 @@
     return box;
   };
   filterControl.addTo(map);
+
+  // Selector de periodo (24 h / 7 dias) en el encabezado del mapa.
+  document.querySelectorAll(".range-toggle button").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      rangeHours = Number(btn.dataset.range);
+      document.querySelectorAll(".range-toggle button").forEach((other) => {
+        const active = other === btn;
+        other.classList.toggle("is-active", active);
+        other.setAttribute("aria-pressed", String(active));
+      });
+      renderMapLayers();
+      renderRecentList();
+    });
+  });
 
   // --- Menciones en medios (RSS, no verificado) ---
   let socialLayer = null;

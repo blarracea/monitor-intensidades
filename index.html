@@ -28,7 +28,7 @@
 <link rel="icon" type="image/svg+xml" href="img/logo-icon.svg?v=1" />
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-<link rel="stylesheet" href="css/style.css?v=p62" />
+<link rel="stylesheet" href="css/style.css?v=p63" />
 </head>
 <body>
   <header class="app-header">
@@ -116,7 +116,13 @@
 
   <main class="app-main">
     <div class="map-wrap">
-      <h2 class="map-title">Mapa de Calor</h2>
+      <div class="map-head">
+        <h2 class="map-title">Mapa de Calor</h2>
+        <div class="range-toggle" role="group" aria-label="Período mostrado en el mapa">
+          <button type="button" data-range="24" aria-pressed="false">24 h</button>
+          <button type="button" data-range="168" aria-pressed="true" class="is-active">7 días</button>
+        </div>
+      </div>
 
       <div class="map-canvas">
         <div id="map"></div>
@@ -214,7 +220,7 @@
   <script src="js/live-feed.js?v=70"></script>
   <script src="js/comunas-coords.js?v=p2"></script>
   <script src="js/reports.js?v=p7"></script>
-  <script src="js/app.js?v=p31"></script>
+  <script src="js/app.js?v=p32"></script>
 
   <!-- Cloudflare Web Analytics: estadisticas de visitas sin cookies (ver privacidad.html). Sitio creado en el panel
        de Cloudflare con instalacion manual del snippet (el sitio esta en GitHub Pages, sin proxy de Cloudflare). -->

@@ -313,6 +313,49 @@ body {
   }
 }
 
+.map-head {
+  position: relative;
+  flex-shrink: 0;
+}
+/* Selector "24 h / 7 dias" a la derecha del titulo del mapa. */
+.range-toggle {
+  position: absolute;
+  top: 50%;
+  right: 0.6rem;
+  transform: translateY(-50%);
+  display: flex;
+  gap: 2px;
+  padding: 2px;
+  background: #e8eef4;
+  border-radius: 8px;
+}
+.range-toggle button {
+  border: 0;
+  background: transparent;
+  color: var(--color-header-bg);
+  font: inherit;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.range-toggle button.is-active {
+  background: var(--color-header-bg);
+  color: #fff;
+}
+@media (max-width: 600px) {
+  /* Titulo centrado y el selector no lo pisa: se achica un poco. */
+  .range-toggle {
+    right: 0.35rem;
+  }
+  .range-toggle button {
+    font-size: 0.68rem;
+    padding: 0.18rem 0.38rem;
+  }
+}
+
 .map-title {
   margin: 0;
   padding: 0.5rem 1rem;
