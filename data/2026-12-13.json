@@ -2211,6 +2211,32 @@
     "keywords_matched": []
   },
   {
+    "id": "us7000u616",
+    "source": "usgs",
+    "time": "2026-12-13T18:15:12.991000+00:00",
+    "updated": "2026-12-13T18:33:41.040000+00:00",
+    "lat": -6.1878,
+    "lon": 151.2795,
+    "depth_km": 10,
+    "magnitude": 5.1,
+    "mag_type": "mb",
+    "place": "144 km ESE of Kimbe, Papua New Guinea",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026yqmc",
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616",
+    "relevant": true,
+    "keywords_matched": []
+  },
+  {
     "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/397518.html",
     "source": "csn",
     "time": "2026-12-13T18:17:11+00:00",
@@ -2240,7 +2266,7 @@
     "id": "nc75477796",
     "source": "usgs",
     "time": "2026-12-13T18:20:36.780000+00:00",
-    "updated": "2026-12-13T18:29:50.815000+00:00",
+    "updated": "2026-12-13T18:33:44.629000+00:00",
     "lat": 39.0178337097168,
     "lon": -123.479164123535,
     "depth_km": 2.45000004768372,
@@ -2249,10 +2275,41 @@
     "place": "10 km W of Boonville, CA",
     "cdi": 3.1,
     "mmi": null,
-    "felt_reports": 3,
+    "felt_reports": 5,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 38.9968975,
+        "lon": -123.3753025,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 39.0149225,
+        "lon": -123.3754,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 39.050385,
+        "lon": -123.5258225,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 39.041835,
+        "lon": -123.41020499999999,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 39.005945,
+        "lon": -123.3638,
+        "intensity": 2.2,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
