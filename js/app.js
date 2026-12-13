@@ -885,6 +885,68 @@
     });
   });
 
+  // --- Boton "Reporta un terremoto" (abajo a la derecha del mapa) ---
+  // Abre una lista corta de los sismos mas recientes que admiten respuesta; al elegir uno se muestra
+  // su detalle y se baja hasta el formulario "¿Lo sentiste?". No obedece los filtros del mapa: quien
+  // sintio un sismo chico tiene que poder encontrarlo igual.
+  const REPORT_PICKER_MAX = 8;
+  const reportControl = L.control({ position: "bottomright" });
+  reportControl.onAdd = () => {
+    const box = L.DomUtil.create("div", "report-cta");
+    box.innerHTML = `
+      <div class="report-picker hidden" role="dialog" aria-label="Elige el sismo que sentiste">
+        <p class="report-picker-title">¿Cuál sismo sentiste?</p>
+        <ul></ul>
+      </div>
+      <button type="button" class="report-cta-btn" aria-expanded="false">
+        <span>Reporta un terremoto</span>
+        <svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true" focusable="false">
+          <circle cx="24" cy="24" r="22" fill="none" stroke="#f2b233" stroke-opacity=".35" stroke-width="1.8"/>
+          <circle cx="24" cy="24" r="15" fill="none" stroke="#f2b233" stroke-opacity=".35" stroke-width="1.8"/>
+          <path d="M3 24H14L17.5 17L21 31L25 7L29.5 39L33 19L35.5 24H45" fill="none" stroke="#f5b83a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>`;
+    L.DomEvent.disableClickPropagation(box);
+    L.DomEvent.disableScrollPropagation(box);
+    const picker = box.querySelector(".report-picker");
+    const list = picker.querySelector("ul");
+    const button = box.querySelector(".report-cta-btn");
+    const setOpen = (open) => {
+      picker.classList.toggle("hidden", !open);
+      button.setAttribute("aria-expanded", String(open));
+    };
+    const fill = () => {
+      const oldest = Date.now() - REPORT_WINDOW_HOURS * 3600 * 1000;
+      const recent = lastAllEvents
+        .filter((event) => SismosApp.reports.isReportable(event) && new Date(event.time).getTime() >= oldest)
+        .sort((a, b) => new Date(b.time) - new Date(a.time))
+        .slice(0, REPORT_PICKER_MAX);
+      list.innerHTML = recent.length
+        ? recent
+            .map(
+              (event, idx) =>
+                `<li><button type="button" data-idx="${idx}"><strong>M${_escapeHtmlDetail(fmtMag(event.magnitude))}</strong> ${_escapeHtmlDetail(event.place || "-")}<small>${_escapeHtmlDetail(SismosApp.formatChileDateTime24(new Date(event.time)))}</small></button></li>`
+            )
+            .join("")
+        : '<li class="report-picker-empty">No hay sismos recientes para reportar.</li>';
+      list.querySelectorAll("button[data-idx]").forEach((item) => {
+        item.addEventListener("click", () => {
+          setOpen(false);
+          focusEvent(recent[Number(item.dataset.idx)]);
+          reportBox.scrollIntoView({ behavior: "smooth", block: "center" });
+        });
+      });
+    };
+    button.addEventListener("click", () => {
+      const open = picker.classList.contains("hidden");
+      if (open) fill();
+      setOpen(open);
+    });
+    map.on("click", () => setOpen(false));
+    return box;
+  };
+  reportControl.addTo(map);
+
   // --- Menciones en medios (RSS, no verificado) ---
   let socialLayer = null;
   socialToggle.addEventListener("change", () => {

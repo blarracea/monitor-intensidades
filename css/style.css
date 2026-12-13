@@ -313,6 +313,91 @@ body {
   }
 }
 
+/* Boton "Reporta un terremoto" (pildora con el diseno de ReportaSismo) y su lista de sismos. */
+.report-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.report-cta-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0.6rem 0.3rem 1rem;
+  border: 2px solid #f5b83a;
+  border-radius: 999px;
+  background: #0a1f3b;
+  color: #fff;
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(10, 31, 59, 0.4);
+}
+.report-cta-btn:hover {
+  background: #123a63;
+}
+.report-picker {
+  width: 270px;
+  max-width: calc(100vw - 3rem);
+  max-height: 260px;
+  overflow-y: auto;
+  margin-bottom: 6px;
+  padding: 0.5rem;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(10, 46, 77, 0.35);
+}
+.report-picker.hidden {
+  display: none;
+}
+.report-picker-title {
+  margin: 0 0 0.3rem;
+  font-weight: 700;
+  color: var(--color-header-bg);
+}
+.report-picker ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.report-picker li button {
+  display: block;
+  width: 100%;
+  padding: 0.35rem 0.3rem;
+  border: 0;
+  border-top: 1px solid #e3e9ef;
+  background: transparent;
+  color: var(--color-header-bg);
+  font: inherit;
+  font-size: 0.76rem;
+  text-align: left;
+  cursor: pointer;
+}
+.report-picker li button:hover {
+  background: #eef3f8;
+}
+.report-picker small {
+  display: block;
+  color: var(--color-text-muted);
+}
+@media (max-width: 600px) {
+  .report-cta-btn {
+    font-size: 0.78rem;
+    padding: 0.2rem 0.4rem 0.2rem 0.7rem;
+    gap: 0.35rem;
+  }
+  .report-cta-btn svg {
+    width: 24px;
+    height: 24px;
+  }
+  .report-picker {
+    width: 230px;
+    max-height: 165px;
+  }
+}
+
 .map-head {
   position: relative;
   flex-shrink: 0;
