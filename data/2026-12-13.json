@@ -1166,19 +1166,32 @@
     "id": "aka2026yppvjg",
     "source": "usgs",
     "time": "2026-12-13T07:07:34.245000+00:00",
-    "updated": "2026-12-13T07:11:04.539000+00:00",
+    "updated": "2026-12-13T07:18:09.745000+00:00",
     "lat": 64.438,
     "lon": -146.667,
     "depth_km": 5,
     "magnitude": 2.9,
     "mag_type": "ml",
     "place": "8 km NNW of Harding-Birch Lakes, Alaska",
-    "cdi": null,
+    "cdi": 2.7,
     "mmi": null,
-    "felt_reports": 0,
+    "felt_reports": 2,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 64.3901825,
+        "lon": -146.88595750000002,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 64.44403750000001,
+        "lon": -146.9065075,
+        "intensity": 2,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
