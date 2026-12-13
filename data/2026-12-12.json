@@ -2464,16 +2464,16 @@
     "id": "nc75477451",
     "source": "usgs",
     "time": "2026-12-12T21:49:02.500000+00:00",
-    "updated": "2026-12-12T22:51:36.085000+00:00",
+    "updated": "2026-12-13T18:47:46.927000+00:00",
     "lat": 38.0625,
     "lon": -119.204330444336,
     "depth_km": 10.8199996948242,
     "magnitude": 2.9,
     "mag_type": "ml",
     "place": "14 km NNW of Lee Vining, CA",
-    "cdi": 2.9,
+    "cdi": 2.5,
     "mmi": null,
-    "felt_reports": 7,
+    "felt_reports": 9,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -2489,14 +2489,14 @@
         "responses": 1
       },
       {
-        "lat": 37.5439425,
-        "lon": -119.6430025,
+        "lat": 37.75229,
+        "lon": -119.593655,
         "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 37.75229,
-        "lon": -119.593655,
+        "lat": 37.5439425,
+        "lon": -119.6430025,
         "intensity": 2.2,
         "responses": 1
       },
@@ -2511,6 +2511,12 @@
         "lon": -119.347845,
         "intensity": 2,
         "responses": 1
+      },
+      {
+        "lat": 37.743534999999994,
+        "lon": -119.5820025,
+        "intensity": 2,
+        "responses": 2
       }
     ],
     "intensity_source": "usgs_dyfi",
