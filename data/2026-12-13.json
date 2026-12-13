@@ -419,19 +419,104 @@
     "id": "ci41589472",
     "source": "usgs",
     "time": "2026-12-13T03:54:47.930000+00:00",
-    "updated": "2026-12-13T03:57:02.957000+00:00",
+    "updated": "2026-12-13T04:05:59.243000+00:00",
     "lat": 34.016,
     "lon": -116.74084,
     "depth_km": 15,
     "magnitude": 3.35,
     "mag_type": "ml",
     "place": "12 km NNE of Cabazon, CA",
-    "cdi": null,
+    "cdi": 2.9,
     "mmi": null,
-    "felt_reports": 0,
+    "felt_reports": 17,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 33.74121,
+        "lon": -116.7139,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 33.812839999999994,
+        "lon": -116.540785,
+        "intensity": 2.5,
+        "responses": 2
+      },
+      {
+        "lat": 33.830920000000006,
+        "lon": -116.55149750000001,
+        "intensity": 2.5,
+        "responses": 2
+      },
+      {
+        "lat": 33.85798,
+        "lon": -116.551355,
+        "intensity": 2.4,
+        "responses": 2
+      },
+      {
+        "lat": 33.730965,
+        "lon": -116.3793025,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.830839999999995,
+        "lon": -116.52987999999999,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.7591975,
+        "lon": -116.692245,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.82186,
+        "lon": -116.5407375,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.7855275,
+        "lon": -116.4761225,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.85794,
+        "lon": -116.5405425,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.785385000000005,
+        "lon": -116.44372,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.685975,
+        "lon": -116.401205,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.713035000000005,
+        "lon": -116.401015,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 34.0121175,
+        "lon": -116.98375,
+        "intensity": 1,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
