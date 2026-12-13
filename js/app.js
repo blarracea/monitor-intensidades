@@ -885,7 +885,7 @@
     });
   });
 
-  // --- Boton "Reporta un terremoto" (abajo a la derecha del mapa) ---
+  // --- Boton "Reporta un sismo" (abajo a la derecha del mapa) ---
   // Abre una lista corta de los sismos mas recientes que admiten respuesta; al elegir uno se muestra
   // su detalle y se baja hasta el formulario "¿Lo sentiste?". Sigue la misma regla del mapa (reporte de SENAPRED o M5,0+), sin los filtros que elija quien
   // visita, y mira los ultimos 7 dias (el plazo para responder).
@@ -899,7 +899,7 @@
         <ul></ul>
       </div>
       <button type="button" class="report-cta-btn" aria-expanded="false">
-        <span>Reporta un terremoto</span>
+        <span>Reporta un sismo</span>
         <svg viewBox="0 0 48 48" width="22" height="22" aria-hidden="true" focusable="false">
           <circle cx="24" cy="24" r="22" fill="none" stroke="#f2b233" stroke-opacity=".35" stroke-width="1.8"/>
           <circle cx="24" cy="24" r="15" fill="none" stroke="#f2b233" stroke-opacity=".35" stroke-width="1.8"/>
