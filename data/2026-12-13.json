@@ -419,7 +419,7 @@
     "id": "ci41589472",
     "source": "usgs",
     "time": "2026-12-13T03:54:47.930000+00:00",
-    "updated": "2026-12-13T04:19:27.363000+00:00",
+    "updated": "2026-12-13T04:23:25.220000+00:00",
     "lat": 34.016,
     "lon": -116.74084,
     "depth_km": 15,
@@ -428,20 +428,20 @@
     "place": "12 km NNE of Cabazon, CA",
     "cdi": 3.1,
     "mmi": null,
-    "felt_reports": 52,
+    "felt_reports": 57,
     "tsunami_flag": false,
     "dyfi_points": [
-      {
-        "lat": 33.74121,
-        "lon": -116.7139,
-        "intensity": 3.4,
-        "responses": 2
-      },
       {
         "lat": 33.83998,
         "lon": -116.5622575,
         "intensity": 3.4,
         "responses": 1
+      },
+      {
+        "lat": 33.74121,
+        "lon": -116.7139,
+        "intensity": 3.4,
+        "responses": 2
       },
       {
         "lat": 33.767709999999994,
@@ -456,14 +456,14 @@
         "responses": 1
       },
       {
-        "lat": 33.7039625,
-        "lon": -116.39029,
-        "intensity": 2.7,
-        "responses": 1
+        "lat": 33.8219,
+        "lon": -116.55154250000001,
+        "intensity": 2.9,
+        "responses": 2
       },
       {
-        "lat": 33.667429999999996,
-        "lon": -116.304255,
+        "lat": 33.775890000000004,
+        "lon": -116.34658,
         "intensity": 2.7,
         "responses": 1
       },
@@ -474,8 +474,8 @@
         "responses": 1
       },
       {
-        "lat": 34.047485,
-        "lon": -116.5828625,
+        "lat": 33.667429999999996,
+        "lon": -116.304255,
         "intensity": 2.7,
         "responses": 1
       },
@@ -486,14 +486,14 @@
         "responses": 1
       },
       {
-        "lat": 33.830574999999996,
-        "lon": -116.46504250000001,
+        "lat": 34.047485,
+        "lon": -116.5828625,
         "intensity": 2.7,
         "responses": 1
       },
       {
-        "lat": 33.775890000000004,
-        "lon": -116.34658,
+        "lat": 33.7039625,
+        "lon": -116.39029,
         "intensity": 2.7,
         "responses": 1
       },
@@ -528,22 +528,10 @@
         "responses": 2
       },
       {
-        "lat": 33.72166,
-        "lon": -116.325405,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 33.83986,
-        "lon": -116.52983,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 33.82186,
-        "lon": -116.5407375,
-        "intensity": 2.2,
-        "responses": 1
+        "lat": 33.830574999999996,
+        "lon": -116.46504250000001,
+        "intensity": 2.4,
+        "responses": 2
       },
       {
         "lat": 33.830839999999995,
@@ -552,14 +540,14 @@
         "responses": 1
       },
       {
-        "lat": 33.83994,
-        "lon": -116.55145,
+        "lat": 33.83986,
+        "lon": -116.52983,
         "intensity": 2.2,
-        "responses": 1
+        "responses": 2
       },
       {
-        "lat": 33.82182,
-        "lon": -116.52993000000001,
+        "lat": 33.83994,
+        "lon": -116.55145,
         "intensity": 2.2,
         "responses": 1
       },
@@ -570,8 +558,26 @@
         "responses": 1
       },
       {
+        "lat": 33.72166,
+        "lon": -116.325405,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.82182,
+        "lon": -116.52993000000001,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
         "lat": 33.7591975,
         "lon": -116.692245,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.82186,
+        "lon": -116.5407375,
         "intensity": 2.2,
         "responses": 1
       },
@@ -582,20 +588,14 @@
         "responses": 1
       },
       {
-        "lat": 33.93056,
-        "lon": -116.69163,
+        "lat": 33.885220000000004,
+        "lon": -116.6052825,
         "intensity": 2,
-        "responses": 1
+        "responses": 2
       },
       {
-        "lat": 33.685975,
-        "lon": -116.401205,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 34.237494999999996,
-        "lon": -116.8534,
+        "lat": 34.038465,
+        "lon": -116.58290500000001,
         "intensity": 2,
         "responses": 1
       },
@@ -612,26 +612,14 @@
         "responses": 1
       },
       {
-        "lat": 33.885220000000004,
-        "lon": -116.6052825,
-        "intensity": 2,
-        "responses": 2
-      },
-      {
-        "lat": 33.965554999999995,
-        "lon": -117.60073750000001,
+        "lat": 33.93056,
+        "lon": -116.69163,
         "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 33.776465,
-        "lon": -116.46538,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 34.038465,
-        "lon": -116.58290500000001,
+        "lat": 33.685975,
+        "lon": -116.401205,
         "intensity": 2,
         "responses": 1
       },
@@ -642,9 +630,21 @@
         "responses": 1
       },
       {
-        "lat": 34.0121175,
-        "lon": -116.98375,
-        "intensity": 1,
+        "lat": 33.776465,
+        "lon": -116.46538,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.965554999999995,
+        "lon": -117.60073750000001,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 34.237494999999996,
+        "lon": -116.8534,
+        "intensity": 2,
         "responses": 1
       },
       {
@@ -656,6 +656,12 @@
       {
         "lat": 34.125352500000005,
         "lon": -117.992255,
+        "intensity": 1,
+        "responses": 1
+      },
+      {
+        "lat": 34.0121175,
+        "lon": -116.98375,
         "intensity": 1,
         "responses": 1
       },
@@ -699,6 +705,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397421.html",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/397422.html",
+    "source": "csn",
+    "time": "2026-12-13T04:15:50+00:00",
+    "updated": "2026-12-13T04:15:50+00:00",
+    "lat": -21.84,
+    "lon": -68.58,
+    "depth_km": 119.0,
+    "magnitude": 2.5,
+    "mag_type": "MLv",
+    "place": "76 km al SO de Ollagüe, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397422.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397422.html",
     "relevant": false,
     "keywords_matched": []
   }
