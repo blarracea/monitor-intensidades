@@ -313,6 +313,24 @@ body {
   }
 }
 
+/* A pedido: en monitores de 1280x1024 (comunes en pantallas de 19", 5:4)
+   los 500+300+300=1100px fijos (mapa+redes+menciones) le dejaban a
+   "Detalle del evento" apenas 220px (su propio min-width, el piso mas
+   bajo posible) -- 188px adentro del padding del panel, donde ni
+   "Hora (Chile)" entraba sin partirse letra por letra. Esta franja
+   (901-1499px, el mismo rango que ya cubria el mapa en 500px de ancho,
+   antes de la @media de 1500px de arriba) comprime el mapa un poco para
+   dejarle mas aire a esa columna -- el resto del ajuste (redes-en-vivo/
+   menciones-en-medios) esta junto a su regla base, mas abajo, porque esa
+   es posterior en el archivo y si esta override fuera a quedar antes,
+   la base (sin media query) le ganaria por orden de cascada. Por
+   ejemplo a 1280px de ancho esto le deja ~340px en vez de 220px. */
+@media (min-width: 901px) and (max-width: 1499px) {
+  .map-wrap {
+    flex: 0 0 440px;
+  }
+}
+
 /* Boton "Reporta un sismo" (pildora con el diseno de ReportaSismo) y su lista de sismos. */
 .report-cta {
   display: flex;
@@ -512,6 +530,18 @@ body {
 .social-feed.panel {
   flex: 0 0 300px;
   height: 100%;
+}
+
+/* Ver el comentario junto a la @media de 901-1499px de .map-wrap, mas
+   arriba: misma franja, se compacta tambien esto (300px->250px) para
+   dejarle mas aire a "Detalle del evento" en monitores chicos (ej. los
+   1280x1024 de 19"). Tiene que ir DESPUES de la regla sin media query de
+   arriba (misma especificidad, gana la que viene despues en el archivo). */
+@media (min-width: 901px) and (max-width: 1499px) {
+  .live-feed.panel,
+  .social-feed.panel {
+    flex: 0 0 250px;
+  }
 }
 
 .panel {
