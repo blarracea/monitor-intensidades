@@ -1429,7 +1429,11 @@ h2.live-feed-title {
   flex: 2 1 0;
   flex-direction: column;
   align-items: flex-start;
-  justify-content: center;
+  /* A pedido: el titulo y su linea naranja quedaban centrados verticalmente
+     en la caja (que crece mas que su contenido, ver flex:2 1 0 arriba),
+     dejando un hueco grande arriba del titulo. flex-start los pega arriba;
+     el sobrante ahora queda abajo, despues del texto de contacto. */
+  justify-content: flex-start;
   border-style: solid;
 }
 
