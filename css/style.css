@@ -207,15 +207,15 @@ body {
 }
 
 .stack-column .week-chart-panel {
-  /* Sin sismo seleccionado, Resumen semana y Proximamente se reparten el espacio que sobra
-     en proporcion 3 : 2 (el grafico crece hacia abajo). */
-  flex: 3 1 0;
+  /* Antes crecia para llenar el espacio sobrante (junto con Contacto, que
+     en ese entonces era "Proximamente", un cuadro vacio) cuando no hay
+     sismo seleccionado -- ahora Contacto tiene texto real, y un cuadro
+     que se estira deja un hueco enorme debajo de ese texto en vez de
+     verse como una tarjeta mas. Mismo flex:0 0 auto que ya se usaba aca
+     con un sismo seleccionado (ver el @media de 901px, mas abajo):
+     ahora es igual se haya elegido un sismo o no. */
+  flex: 0 0 auto;
   min-height: 140px;
-}
-
-.stack-column .placeholder-panel {
-  flex: 2 1 0;
-  min-height: 90px;
 }
 
 @media (min-width: 901px) {
@@ -1426,7 +1426,7 @@ h2.live-feed-title {
    seleccionar un sismo (ver .stack-column:has(#event-detail-placeholder.hidden)). */
 .stack-column .contact-panel {
   min-height: auto; /* nunca recortar el texto de contacto */
-  flex: 2 1 0;
+  flex: 0 0 auto;
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
