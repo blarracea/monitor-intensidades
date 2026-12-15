@@ -159,18 +159,13 @@ SismosApp.reports = (function () {
 
     // Pone el widget anti-robots en `container`. Devuelve null si no hace falta (demo o
     // sin clave), o { token(), reset(), remove() }.
-    // Con { lazy: true } el widget (y la descarga del script de Cloudflare) se pospone hasta activate()
-    // o hasta pedir el token: asi un recuadro que se muestra solo, sin que nadie lo toque, no carga nada.
-    mountTurnstile(container, opts = {}) {
+    mountTurnstile(container) {
       if (isDemo() || !siteKey()) return null;
       let token = "";
       let widgetId = null;
       let waiters = [];
       const settle = (fn) => waiters.splice(0).forEach(fn);
-      let ready = null;
-      const start = () => {
-        if (ready) return ready;
-        ready = loadTurnstile().then((turnstile) => {
+      const ready = loadTurnstile().then((turnstile) => {
         widgetId = turnstile.render(container, {
           sitekey: siteKey(),
           appearance: "interaction-only",
@@ -183,14 +178,10 @@ SismosApp.reports = (function () {
           },
           "error-callback": () => settle((w) => w.reject(new Error("La verificación anti-robots falló. Recarga la página."))),
         });
-        });
-        return ready;
-      };
-      if (!opts.lazy) start();
+      });
       return {
-        activate: start,
         async token() {
-          await start();
+          await ready;
           if (token) return token;
           return new Promise((resolve, reject) => {
             waiters.push({ resolve, reject });
@@ -202,7 +193,6 @@ SismosApp.reports = (function () {
           if (widgetId !== null && window.turnstile) window.turnstile.reset(widgetId);
         },
         remove() {
-          if (!ready) return;
           ready.then(() => {
             if (widgetId !== null && window.turnstile) window.turnstile.remove(widgetId);
           }).catch(() => {});

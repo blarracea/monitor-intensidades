@@ -167,12 +167,6 @@
   const REPORT_WINDOW_HOURS = 24 * 7;
   let reportRequestId = 0;
   let reportTurnstile = null;
-  let activateTurnstile = null;
-  ["pointerdown", "focusin"].forEach((type) =>
-    reportBox.addEventListener(type, () => {
-      if (activateTurnstile) activateTurnstile();
-    })
-  );
 
   // Reportes ciudadanos en el mapa: al elegir un sismo, las respuestas de "¿Lo sentiste?" con comuna
   // se pintan como circulos de borde punteado (ver SismosApp.buildCitizenLayer). Un interruptor
@@ -238,7 +232,7 @@
       ${comunas ? `<p class="report-comunas">Desde: ${comunas}</p>` : ""}`;
   };
 
-  const renderReportBox = async (event, opts = {}) => {
+  const renderReportBox = async (event) => {
     const requestId = ++reportRequestId;
     removeCitizenLayer();
     if (reportTurnstile) {
@@ -282,7 +276,7 @@
     const showSummary = (summary) => {
       if (requestId !== reportRequestId) return;
       summaryEl.innerHTML = reportSummaryHtml(summary);
-      if (summary && !opts.auto) showCitizenLayer(summary);
+      if (summary) showCitizenLayer(summary);
     };
     SismosApp.reports
       .summary(event.id)
@@ -292,11 +286,8 @@
       });
 
     const turnstileHost = reportBox.querySelector("#report-turnstile");
-    // En el recuadro que se muestra solo (sismo por defecto) el anti-robots se carga recien cuando la persona
-    // toca el formulario; si ella elige un sismo, se carga al tiro como siempre.
-    const turnstile = turnstileHost ? SismosApp.reports.mountTurnstile(turnstileHost, { lazy: !!opts.auto }) : null;
+    const turnstile = turnstileHost ? SismosApp.reports.mountTurnstile(turnstileHost) : null;
     reportTurnstile = turnstile;
-    activateTurnstile = turnstile ? turnstile.activate : null;
 
     // Buscador de comuna con lista propia (no <datalist> nativo): dentro de un panel con
     // scroll (.event-detail tiene overflow-y:auto) el desplegable nativo del navegador
@@ -482,21 +473,11 @@
     if (button && currentEvent) copyShareLink(currentEvent, button);
   });
   let currentEvent = null;
-  // true mientras el panel muestra el "Ultimo sismo relevante" por defecto (nadie ha elegido uno): en ese
-  // modo no se marca el mapa, no se toca la direccion ni se filtran las redes.
-  let autoDetail = false;
-  let autoEventKey = null;
-  const detailTitleEl = document.getElementById("event-detail-title");
 
-  const showEventDetail = (event, opts = {}) => {
-    const auto = !!opts.auto;
-    autoDetail = auto;
-    if (detailTitleEl) detailTitleEl.textContent = auto ? "Último sismo relevante" : "Detalle del evento";
+  const showEventDetail = (event) => {
     currentEvent = event;
-    if (!auto) {
-      syncUrlToEvent(event);
-      highlightEvent(event);
-    }
+    syncUrlToEvent(event);
+    highlightEvent(event);
     // El panel scrollea por dentro cuando no entra (ver .stack-column .event-detail): al
     // elegir otro sismo vuelve arriba en vez de quedar a la mitad del anterior.
     const detailPanel = document.getElementById("event-detail");
@@ -550,7 +531,6 @@
     }
     const fuenteLinks = fuenteParts.join(" · ");
     detailBody.innerHTML = `
-      <div class="detail-hero"><span class="detail-mag">M${_escapeHtmlDetail(fmtMag(event.magnitude))}</span><span class="detail-ago">${_escapeHtmlDetail(relativeFromNow(eventDate))}</span></div>
       <dt>Hora (Chile)</dt><dd>${chileTime}</dd>
       <dt>Hora (UTC)</dt><dd>${utcTime}</dd>
       <dt>Magnitud</dt><dd>${_escapeHtmlDetail(event.magnitude ?? "-")} ${_escapeHtmlDetail(event.mag_type || "")}</dd>
@@ -575,29 +555,15 @@
       map.removeLayer(selectedEventHeatLayer);
       selectedEventHeatLayer = null;
     }
-    if (!auto && !recentEventKeys.has(event.url)) {
+    if (!recentEventKeys.has(event.url)) {
       selectedEventHeatLayer = SismosApp.buildHeatLayer([event]);
       if (selectedEventHeatLayer) {
         selectedEventHeatLayer.addTo(map);
       }
     }
 
-    if (!auto) showTrace(event);
-    renderReportBox(event, { auto });
-  };
-
-  // Sismo que se muestra por defecto: el mas reciente que el mapa dibuja (reporte de SENAPRED o M5,0+),
-  // prefiriendo los de Chile (catalogo CSN) y, si no hay, cualquiera.
-  const updateDefaultDetail = () => {
-    if (currentEvent && !autoDetail) return; // la persona eligio uno: no se pisa
-    // Tampoco se reemplaza el sismo por defecto si ya empezo a llenar el formulario.
-    const typing = reportBox.querySelector(".report-choice.is-selected, #report-comuna");
-    if (autoDetail && typing && (typing.classList.contains("is-selected") || typing.value)) return;
-    const candidates = lastAllEvents.filter(isOnMap).sort((a, b) => new Date(b.time) - new Date(a.time));
-    const pick = candidates.find((event) => event.source === "csn") || candidates[0];
-    if (!pick || (autoDetail && autoEventKey === pick.url)) return;
-    autoEventKey = pick.url;
-    showEventDetail(pick, { auto: true });
+    showTrace(event);
+    renderReportBox(event);
   };
 
   const focusEvent = (event) => {
@@ -881,7 +847,6 @@
     detectNewQuakes(allEvents);
     renderMapLayers();
     renderRecentList();
-    updateDefaultDetail();
   };
 
   // Caja de filtros dentro del mapa (arriba a la izquierda, bajo los botones de zoom).
@@ -950,7 +915,7 @@
       rangeHours = Number(btn.dataset.range);
       // Cada periodo es independiente: al cambiar se suelta el sismo elegido (circulo amarillo, detalle,
       // reportes de "¿Lo sentiste?" y publicaciones asociadas), igual que con "Volver a en vivo".
-      if ((currentEvent && !autoDetail) || traceEvent) clearTrace();
+      if (currentEvent || traceEvent) clearTrace();
       document.querySelectorAll(".range-toggle button").forEach((other) => {
         const active = other === btn;
         other.classList.toggle("is-active", active);
@@ -1151,9 +1116,6 @@
   // "Volver a en vivo" solo restablecia las redes y las noticias, y el detalle quedaba pegado.
   const clearEventDetail = () => {
     currentEvent = null;
-    autoDetail = false;
-    autoEventKey = null;
-    if (detailTitleEl) detailTitleEl.textContent = "Detalle del evento";
     syncUrlToEvent(null);
     detailBody.innerHTML = "";
     detailPlaceholder.classList.remove("hidden");
@@ -1173,7 +1135,6 @@
       map.removeLayer(selectedEventHeatLayer);
       selectedEventHeatLayer = null;
     }
-    updateDefaultDetail();
   };
 
   const clearTrace = () => {

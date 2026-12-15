@@ -1853,25 +1853,6 @@ h2.live-feed-title {
   }
 }
 
-/* ===== Ultimo sismo relevante: magnitud grande ===== */
-.detail-hero {
-  grid-column: 1 / -1;
-  display: flex;
-  align-items: baseline;
-  gap: 0.6rem;
-  margin-bottom: 0.25rem;
-}
-.detail-mag {
-  font-size: 1.5rem;
-  font-weight: 800;
-  line-height: 1;
-  color: var(--color-header-bg);
-}
-.detail-ago {
-  font-size: 0.85rem;
-  color: var(--color-text-muted);
-}
-
 /* ===== Aviso del mapa (sin sismos en 24 h) ===== */
 .map-notice {
   position: absolute;
