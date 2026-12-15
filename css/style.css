@@ -1803,12 +1803,25 @@ h2.live-feed-title {
     white-space: normal;
     font-size: 1.125rem; /* 18 px: 2 px mas que "Mapa de Calor" (16 px) */
     line-height: 1.15;
+    letter-spacing: 0; /* mayusculas sin espaciado extra: asi no se acerca a los botones */
   }
   /* Celulares muy angostos: con 18 px el titulo tocaria los botones. */
   @media (max-width: 350px) {
+    .app-header {
+      padding-left: 0.7rem;
+      padding-right: 0.7rem;
+    }
     .app-header h1 {
       width: 30%;
-      font-size: 0.9rem;
+      font-size: 0.72rem;
+      letter-spacing: 0;
+    }
+    .header-actions {
+      gap: 0.2rem;
+    }
+    .header-actions .search-toggle {
+      width: 1.75rem;
+      height: 1.75rem;
     }
   }
   .header-actions {
@@ -1946,6 +1959,13 @@ h2.live-feed-title {
     position: absolute;
     inset: -6px -4px -14px;
   }
+}
+
+/* Credito del mapa (obligatorio de OpenStreetMap): chico y pegado a la esquina. */
+.leaflet-control-attribution {
+  padding: 0 5px;
+  font-size: 10px;
+  line-height: 1.5;
 }
 
 /* ===== Tipografia: titulos en Oswald mayusculas; formularios y mapa heredan el texto ===== */

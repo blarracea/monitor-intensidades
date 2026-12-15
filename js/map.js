@@ -13,6 +13,10 @@ SismosApp.initMap = function () {
     zoomSnap: 0,
   });
 
+  // Se saca el prefijo de Leaflet (bandera + "Leaflet"). El credito de OpenStreetMap se deja: la licencia
+  // de sus datos (ODbL) obliga a mostrarlo, y sin el no se puede usar el mapa base.
+  map.attributionControl.setPrefix(false);
+
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
     attribution: "&copy; OpenStreetMap contributors",
     maxZoom: 18,
