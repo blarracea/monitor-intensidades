@@ -731,7 +731,7 @@
     "id": "us7000u6ai",
     "source": "usgs",
     "time": "2026-12-15T08:58:50.533000+00:00",
-    "updated": "2026-12-15T20:28:52.354000+00:00",
+    "updated": "2026-12-15T20:40:41.093000+00:00",
     "lat": 38.83,
     "lon": -105.5298,
     "depth_km": 5,
@@ -740,9 +740,15 @@
     "place": "8 km N of Guffey, Colorado",
     "cdi": 3.6,
     "mmi": null,
-    "felt_reports": 28,
+    "felt_reports": 30,
     "tsunami_flag": false,
     "dyfi_points": [
+      {
+        "lat": 38.91606,
+        "lon": -105.2825975,
+        "intensity": 3.8,
+        "responses": 1
+      },
       {
         "lat": 38.83498,
         "lon": -105.270755,
@@ -756,21 +762,9 @@
         "responses": 1
       },
       {
-        "lat": 38.91606,
-        "lon": -105.2825975,
-        "intensity": 3.8,
-        "responses": 1
-      },
-      {
         "lat": 38.7805875,
         "lon": -105.38568,
         "intensity": 3.6,
-        "responses": 1
-      },
-      {
-        "lat": 38.843705,
-        "lon": -105.374495,
-        "intensity": 3.4,
         "responses": 1
       },
       {
@@ -780,8 +774,14 @@
         "responses": 1
       },
       {
-        "lat": 38.761755,
-        "lon": -105.581245,
+        "lat": 38.843705,
+        "lon": -105.374495,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 38.97004,
+        "lon": -105.3174425,
         "intensity": 3.1,
         "responses": 1
       },
@@ -792,26 +792,26 @@
         "responses": 1
       },
       {
-        "lat": 38.94306,
-        "lon": -105.2942425,
-        "intensity": 3.1,
-        "responses": 2
-      },
-      {
         "lat": 38.880235,
         "lon": -105.167165,
         "intensity": 3.1,
         "responses": 1
       },
       {
-        "lat": 38.770935,
-        "lon": -105.5467875,
+        "lat": 38.94306,
+        "lon": -105.2942425,
+        "intensity": 3.1,
+        "responses": 2
+      },
+      {
+        "lat": 38.761755,
+        "lon": -105.581245,
         "intensity": 3.1,
         "responses": 1
       },
       {
-        "lat": 38.97004,
-        "lon": -105.3174425,
+        "lat": 38.770935,
+        "lon": -105.5467875,
         "intensity": 3.1,
         "responses": 1
       },
@@ -840,20 +840,26 @@
         "responses": 1
       },
       {
-        "lat": 38.87103,
-        "lon": -105.2708925,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
         "lat": 38.916135,
         "lon": -105.247995,
         "intensity": 2.2,
         "responses": 1
       },
       {
+        "lat": 38.853229999999996,
+        "lon": -104.855935,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
         "lat": 38.943,
         "lon": -105.31732,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 38.87103,
+        "lon": -105.2708925,
         "intensity": 2.2,
         "responses": 1
       },
@@ -866,12 +872,6 @@
       {
         "lat": 38.699237499999995,
         "lon": -105.45424,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 38.88009,
-        "lon": -105.24787,
         "intensity": 2,
         "responses": 1
       },
@@ -890,6 +890,18 @@
       {
         "lat": 38.8351575,
         "lon": -104.82141,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 38.9522275,
+        "lon": -105.22503499999999,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 38.88009,
+        "lon": -105.24787,
         "intensity": 2,
         "responses": 1
       },
