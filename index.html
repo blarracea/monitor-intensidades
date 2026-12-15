@@ -28,13 +28,14 @@
 <link rel="icon" type="image/svg+xml" href="img/logo-icon.svg?v=1" />
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-<link rel="stylesheet" href="css/style.css?v=p69" />
+<link rel="stylesheet" href="css/style.css?v=p71" />
 </head>
 <body>
   <header class="app-header">
     <span class="brand-logo"><span class="brand-icon"><img src="img/logo-icon.svg" alt="" width="36" height="36" /></span><span class="brand-name">Reporta<b>Sismo</b></span></span>
     <h1>Monitor Intensidades</h1>
     <div class="header-actions">
+      <div id="header-updated" class="header-updated hidden" data-state="ok" aria-live="polite"><span class="status-dot" aria-hidden="true"></span><span class="header-updated-text"></span></div>
       <button type="button" id="search-toggle" class="search-toggle" aria-label="Buscar sismo por fecha" title="Buscar sismo por fecha">
         <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
           <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10.5 3a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15Zm10.5 18-5.5-5.5" />
@@ -128,6 +129,7 @@
         <div id="map"></div>
 
         <p id="last-updated" class="last-updated" aria-live="polite"></p>
+        <div id="map-notice" class="map-notice hidden" role="status"></div>
       </div>
 
       <!-- Escala de Mercalli horizontal, en una franja debajo del mapa (fuera de .map-canvas: ahi
@@ -185,7 +187,7 @@
            la lupa en el header. -->
       <div class="stack-column">
         <section id="event-detail" class="panel event-detail">
-          <h2>Detalle del evento</h2>
+          <h2 id="event-detail-title">Detalle del evento</h2>
           <p id="event-detail-placeholder" class="event-detail-placeholder">Hace click en un sismo del Mapa de Calor para ver el detalle.</p>
           <dl id="event-detail-body"></dl>
           <div id="report-box" class="report-box hidden"></div>
@@ -197,18 +199,31 @@
           <div class="week-chart" id="week-chart"></div>
         </section>
 
-        <section class="panel placeholder-panel contact-panel">
-          <h2>Contacto</h2>
-          <address class="contact-info">
-            <span>Errázuriz Echaurren 000, Playa Ancha, Valparaíso, Chile</span>
-            <a href="tel:+56999181707">Teléfono: +56 9 9918 1707</a>
-            <a href="mailto:contacto@reportasismo.cl">contacto@reportasismo.cl</a>
-            <a href="privacidad.html" target="_blank" rel="noopener">Privacidad</a>
-          </address>
-        </section>
       </div>
     </div>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-cols">
+      <div>
+        <h3>ReportaSismo</h3>
+        <p>Monitor de sismos e intensidades en Chile y el mundo. Gratuito, sin publicidad y sin fines de lucro.</p>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <address class="footer-contact">
+          <span>Errázuriz Echaurren 000, Playa Ancha, Valparaíso, Chile</span>
+          <a href="tel:+56999181707">Teléfono: +56 9 9918 1707</a>
+          <a href="mailto:contacto@reportasismo.cl">contacto@reportasismo.cl</a>
+        </address>
+      </div>
+      <div>
+        <h3>Fuentes</h3>
+        <p>CSN, SENAPRED, USGS, GFZ y PTWC. <a href="privacidad.html" target="_blank" rel="noopener">Ver detalle</a></p>
+      </div>
+    </div>
+    <p class="footer-legal"><strong>Sitio independiente, no oficial.</strong> Para información oficial, consulta al CSN, SENAPRED y SHOA. · <a href="privacidad.html" target="_blank" rel="noopener">Privacidad</a></p>
+  </footer>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
@@ -220,7 +235,7 @@
   <script src="js/live-feed.js?v=70"></script>
   <script src="js/comunas-coords.js?v=p2"></script>
   <script src="js/reports.js?v=p7"></script>
-  <script src="js/app.js?v=p37"></script>
+  <script src="js/app.js?v=p38"></script>
 
   <!-- Cloudflare Web Analytics: estadisticas de visitas sin cookies (ver privacidad.html). Sitio creado en el panel
        de Cloudflare con instalacion manual del snippet (el sitio esta en GitHub Pages, sin proxy de Cloudflare). -->

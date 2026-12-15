@@ -232,7 +232,7 @@
       ${comunas ? `<p class="report-comunas">Desde: ${comunas}</p>` : ""}`;
   };
 
-  const renderReportBox = async (event) => {
+  const renderReportBox = async (event, opts = {}) => {
     const requestId = ++reportRequestId;
     removeCitizenLayer();
     if (reportTurnstile) {
@@ -276,7 +276,7 @@
     const showSummary = (summary) => {
       if (requestId !== reportRequestId) return;
       summaryEl.innerHTML = reportSummaryHtml(summary);
-      if (summary) showCitizenLayer(summary);
+      if (summary && !opts.auto) showCitizenLayer(summary);
     };
     SismosApp.reports
       .summary(event.id)
@@ -473,11 +473,21 @@
     if (button && currentEvent) copyShareLink(currentEvent, button);
   });
   let currentEvent = null;
+  // true mientras el panel muestra el "Ultimo sismo relevante" por defecto (nadie ha elegido uno): en ese
+  // modo no se marca el mapa, no se toca la direccion ni se filtran las redes.
+  let autoDetail = false;
+  let autoEventKey = null;
+  const detailTitleEl = document.getElementById("event-detail-title");
 
-  const showEventDetail = (event) => {
+  const showEventDetail = (event, opts = {}) => {
+    const auto = !!opts.auto;
+    autoDetail = auto;
+    if (detailTitleEl) detailTitleEl.textContent = auto ? "Último sismo relevante" : "Detalle del evento";
     currentEvent = event;
-    syncUrlToEvent(event);
-    highlightEvent(event);
+    if (!auto) {
+      syncUrlToEvent(event);
+      highlightEvent(event);
+    }
     // El panel scrollea por dentro cuando no entra (ver .stack-column .event-detail): al
     // elegir otro sismo vuelve arriba en vez de quedar a la mitad del anterior.
     const detailPanel = document.getElementById("event-detail");
@@ -531,6 +541,7 @@
     }
     const fuenteLinks = fuenteParts.join(" · ");
     detailBody.innerHTML = `
+      <div class="detail-hero"><span class="detail-mag">M${_escapeHtmlDetail(fmtMag(event.magnitude))}</span><span class="detail-ago">${_escapeHtmlDetail(relativeFromNow(eventDate))}</span></div>
       <dt>Hora (Chile)</dt><dd>${chileTime}</dd>
       <dt>Hora (UTC)</dt><dd>${utcTime}</dd>
       <dt>Magnitud</dt><dd>${_escapeHtmlDetail(event.magnitude ?? "-")} ${_escapeHtmlDetail(event.mag_type || "")}</dd>
@@ -555,15 +566,26 @@
       map.removeLayer(selectedEventHeatLayer);
       selectedEventHeatLayer = null;
     }
-    if (!recentEventKeys.has(event.url)) {
+    if (!auto && !recentEventKeys.has(event.url)) {
       selectedEventHeatLayer = SismosApp.buildHeatLayer([event]);
       if (selectedEventHeatLayer) {
         selectedEventHeatLayer.addTo(map);
       }
     }
 
-    showTrace(event);
-    renderReportBox(event);
+    if (!auto) showTrace(event);
+    renderReportBox(event, { auto });
+  };
+
+  // Sismo que se muestra por defecto: el mas reciente que el mapa dibuja (reporte de SENAPRED o M5,0+),
+  // prefiriendo los de Chile (catalogo CSN) y, si no hay, cualquiera.
+  const updateDefaultDetail = () => {
+    if (currentEvent && !autoDetail) return; // la persona eligio uno: no se pisa
+    const candidates = lastAllEvents.filter(isOnMap).sort((a, b) => new Date(b.time) - new Date(a.time));
+    const pick = candidates.find((event) => event.source === "csn") || candidates[0];
+    if (!pick || (autoDetail && autoEventKey === pick.url)) return;
+    autoEventKey = pick.url;
+    showEventDetail(pick, { auto: true });
   };
 
   const focusEvent = (event) => {
@@ -634,6 +656,15 @@
     if (!lastUpdatedEl) return;
     const updated = await SismosApp.loadLastUpdated();
     if (!updated) return;
+    const headerEl = document.getElementById("header-updated");
+    if (headerEl) {
+      const ageMin = (Date.now() - updated.getTime()) / 60000;
+      const hhmm = updated.toLocaleTimeString("es-CL", { timeZone: "America/Santiago", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+      headerEl.querySelector(".header-updated-text").textContent = `Actualizado ${hhmm}`;
+      headerEl.dataset.state = ageMin <= 15 ? "ok" : ageMin <= 60 ? "warn" : "old";
+      headerEl.title = `Datos actualizados: ${SismosApp.formatChileDateTime24(updated)} (hora Chile). Verde: al día.`;
+      headerEl.classList.remove("hidden");
+    }
     lastUpdatedEl.textContent = `Datos actualizados: ${relativeFromNow(updated)} (${SismosApp.formatChileDateTime24(updated)}, hora Chile)`;
   };
 
@@ -656,10 +687,16 @@
   // Los datos cargados ya cubren 7 dias, asi que "24 h" solo oculta lo mas viejo. No se guarda: al abrir
   // el sitio (y F5) siempre parte en 24 h.
   let rangeHours = 24;
+  const passesBase = (event) =>
+    (event.magnitude ?? 0) >= filters.minMag && (filters.region !== "chile" || event.source === "csn");
   const passesFilters = (event) =>
-    (event.magnitude ?? 0) >= filters.minMag &&
-    (filters.region !== "chile" || event.source === "csn") &&
+    passesBase(event) &&
     (rangeHours >= 168 || Date.now() - new Date(event.time).getTime() <= rangeHours * 3600 * 1000);
+  // Lo que el mapa y la lista muestran de verdad: igual a passesFilters, salvo cuando el periodo (24 h)
+  // no tiene ningun sismo para dibujar -- ahi se muestran los mas recientes con un aviso (ver renderMapLayers).
+  let mapVisible = passesFilters;
+  let mapFallback = false;
+  const MAP_FALLBACK_MAX = 5;
 
   let lastAllEvents = [];
   let seenQuakeKeys = null; // sismos ya vistos en el mapa; null hasta la primera carga (ahi no se avisa nada)
@@ -738,9 +775,11 @@
   const renderRecentList = () => {
     if (!recentBody) return;
     const rows = lastAllEvents
-      .filter((event) => isOnMap(event) && passesFilters(event))
+      .filter((event) => isOnMap(event) && mapVisible(event))
       .sort((a, b) => new Date(b.time) - new Date(a.time));
-    listNote.textContent = rows.length
+    listNote.textContent = mapFallback
+      ? `Sin sismos en las últimas 24 h. Se muestran los ${rows.length} más recientes.`
+      : rows.length
       ? `${rows.length > LIST_MAX_ROWS ? `Los ${LIST_MAX_ROWS} más recientes` : `${rows.length} sismo${rows.length === 1 ? "" : "s"}`} de ${rangeHours >= 168 ? "los últimos 7 días" : "las últimas 24 horas"}, según los filtros del mapa.`
       : "No hay sismos con los filtros elegidos.";
     const shown = rows.slice(0, LIST_MAX_ROWS);
@@ -767,8 +806,28 @@
   };
 
   // Dibuja en el mapa lo que pasa los filtros. Se llama al refrescar y al cambiar un filtro.
+  const mapNoticeEl = document.getElementById("map-notice");
   const renderMapLayers = () => {
-    const events = lastAllEvents.filter(hasSenapredReport).filter(passesFilters);
+    // Mapa nunca vacio: si en el periodo elegido (24 h) no hay nada que dibujar, se muestran los sismos
+    // mas recientes (con los demas filtros aplicados) y un aviso.
+    mapVisible = passesFilters;
+    mapFallback = false;
+    if (rangeHours < 168 && !lastAllEvents.some((event) => isOnMap(event) && passesFilters(event))) {
+      const latest = lastAllEvents
+        .filter((event) => isOnMap(event) && passesBase(event))
+        .sort((a, b) => new Date(b.time) - new Date(a.time))
+        .slice(0, MAP_FALLBACK_MAX);
+      if (latest.length) {
+        const keys = new Set(latest.map((event) => event.url));
+        mapVisible = (event) => keys.has(event.url);
+        mapFallback = true;
+      }
+    }
+    if (mapNoticeEl) {
+      mapNoticeEl.textContent = mapFallback ? "Sin sismos en las últimas 24 h · se muestran los más recientes" : "";
+      mapNoticeEl.classList.toggle("hidden", !mapFallback);
+    }
+    const events = lastAllEvents.filter(hasSenapredReport).filter(mapVisible);
     recentEventKeys = new Set(events.map((event) => event.url));
 
     removeHeatLayer();
@@ -786,7 +845,7 @@
     // dos marcadores superpuestos sobre el mismo sismo.
     if (unverifiedMarkersLayer) map.removeLayer(unverifiedMarkersLayer);
     const unverifiedBigEvents = lastAllEvents.filter(
-      (event) => (event.magnitude ?? 0) >= UNVERIFIED_MARKER_MIN_MAGNITUDE && !hasSenapredReport(event) && passesFilters(event)
+      (event) => (event.magnitude ?? 0) >= UNVERIFIED_MARKER_MIN_MAGNITUDE && !hasSenapredReport(event) && mapVisible(event)
     );
     unverifiedMarkersLayer = SismosApp.addUnverifiedMarkers(map, unverifiedBigEvents, showEventDetail);
   };
@@ -810,6 +869,7 @@
     detectNewQuakes(allEvents);
     renderMapLayers();
     renderRecentList();
+    updateDefaultDetail();
   };
 
   // Caja de filtros dentro del mapa (arriba a la izquierda, bajo los botones de zoom).
@@ -878,7 +938,7 @@
       rangeHours = Number(btn.dataset.range);
       // Cada periodo es independiente: al cambiar se suelta el sismo elegido (circulo amarillo, detalle,
       // reportes de "¿Lo sentiste?" y publicaciones asociadas), igual que con "Volver a en vivo".
-      if (currentEvent || traceEvent) clearTrace();
+      if ((currentEvent && !autoDetail) || traceEvent) clearTrace();
       document.querySelectorAll(".range-toggle button").forEach((other) => {
         const active = other === btn;
         other.classList.toggle("is-active", active);
@@ -1079,6 +1139,9 @@
   // "Volver a en vivo" solo restablecia las redes y las noticias, y el detalle quedaba pegado.
   const clearEventDetail = () => {
     currentEvent = null;
+    autoDetail = false;
+    autoEventKey = null;
+    if (detailTitleEl) detailTitleEl.textContent = "Detalle del evento";
     syncUrlToEvent(null);
     detailBody.innerHTML = "";
     detailPlaceholder.classList.remove("hidden");
@@ -1098,6 +1161,7 @@
       map.removeLayer(selectedEventHeatLayer);
       selectedEventHeatLayer = null;
     }
+    updateDefaultDetail();
   };
 
   const clearTrace = () => {
