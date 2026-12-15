@@ -167,6 +167,12 @@
   const REPORT_WINDOW_HOURS = 24 * 7;
   let reportRequestId = 0;
   let reportTurnstile = null;
+  let activateTurnstile = null;
+  ["pointerdown", "focusin"].forEach((type) =>
+    reportBox.addEventListener(type, () => {
+      if (activateTurnstile) activateTurnstile();
+    })
+  );
 
   // Reportes ciudadanos en el mapa: al elegir un sismo, las respuestas de "¿Lo sentiste?" con comuna
   // se pintan como circulos de borde punteado (ver SismosApp.buildCitizenLayer). Un interruptor
@@ -286,8 +292,11 @@
       });
 
     const turnstileHost = reportBox.querySelector("#report-turnstile");
-    const turnstile = turnstileHost ? SismosApp.reports.mountTurnstile(turnstileHost) : null;
+    // En el recuadro que se muestra solo (sismo por defecto) el anti-robots se carga recien cuando la persona
+    // toca el formulario; si ella elige un sismo, se carga al tiro como siempre.
+    const turnstile = turnstileHost ? SismosApp.reports.mountTurnstile(turnstileHost, { lazy: !!opts.auto }) : null;
     reportTurnstile = turnstile;
+    activateTurnstile = turnstile ? turnstile.activate : null;
 
     // Buscador de comuna con lista propia (no <datalist> nativo): dentro de un panel con
     // scroll (.event-detail tiene overflow-y:auto) el desplegable nativo del navegador
@@ -581,6 +590,9 @@
   // prefiriendo los de Chile (catalogo CSN) y, si no hay, cualquiera.
   const updateDefaultDetail = () => {
     if (currentEvent && !autoDetail) return; // la persona eligio uno: no se pisa
+    // Tampoco se reemplaza el sismo por defecto si ya empezo a llenar el formulario.
+    const typing = reportBox.querySelector(".report-choice.is-selected, #report-comuna");
+    if (autoDetail && typing && (typing.classList.contains("is-selected") || typing.value)) return;
     const candidates = lastAllEvents.filter(isOnMap).sort((a, b) => new Date(b.time) - new Date(a.time));
     const pick = candidates.find((event) => event.source === "csn") || candidates[0];
     if (!pick || (autoDetail && autoEventKey === pick.url)) return;
