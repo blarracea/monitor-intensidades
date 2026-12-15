@@ -1881,6 +1881,32 @@
     "keywords_matched": []
   },
   {
+    "id": "us7000u6dw",
+    "source": "usgs",
+    "time": "2026-12-15T18:54:11.818000+00:00",
+    "updated": "2026-12-15T20:08:35.040000+00:00",
+    "lat": 39.6885,
+    "lon": 74.1655,
+    "depth_km": 10,
+    "magnitude": 4.7,
+    "mag_type": "mb",
+    "place": "92 km SE of Gul’cha, Kyrgyzstan",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026yufl",
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
     "id": "us7000u6e1",
     "source": "usgs",
     "time": "2026-12-15T19:12:27.705000+00:00",
@@ -1910,19 +1936,44 @@
     "id": "aka2026yuhove",
     "source": "usgs",
     "time": "2026-12-15T19:58:22.237000+00:00",
-    "updated": "2026-12-15T20:03:26.672000+00:00",
+    "updated": "2026-12-15T20:06:29.142000+00:00",
     "lat": 60.514,
     "lon": -150.46,
     "depth_km": 40.6,
     "magnitude": 3.5,
     "mag_type": "ml",
     "place": "16 km E of Funny River, Alaska",
-    "cdi": null,
+    "cdi": 2.2,
     "mmi": 2.917,
-    "felt_reports": 0,
+    "felt_reports": 4,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 60.194755,
+        "lon": -149.389905,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 61.165245,
+        "lon": -149.8349425,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 61.183952500000004,
+        "lon": -149.79940249999999,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 61.1539025,
+        "lon": -149.9454725,
+        "intensity": 2,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
