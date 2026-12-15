@@ -97,7 +97,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026ysyh",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693",
     "relevant": false,
@@ -123,7 +123,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026ysym",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694",
     "relevant": false,
@@ -175,7 +175,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026yszk",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u699",
     "relevant": false,
@@ -279,7 +279,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026ytdm",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69m",
     "relevant": false,
@@ -331,7 +331,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026yted",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69t",
     "relevant": false,
@@ -513,7 +513,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026ytgj",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3",
     "relevant": true,
@@ -565,7 +565,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026ythb",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6",
     "relevant": false,
@@ -669,7 +669,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026ytjx",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac",
     "relevant": false,
@@ -731,7 +731,7 @@
     "id": "us7000u6ai",
     "source": "usgs",
     "time": "2026-12-15T08:58:50.533000+00:00",
-    "updated": "2026-12-15T18:25:43.056000+00:00",
+    "updated": "2026-12-15T18:45:49.510000+00:00",
     "lat": 38.83,
     "lon": -105.5298,
     "depth_km": 5,
@@ -740,9 +740,15 @@
     "place": "8 km N of Guffey, Colorado",
     "cdi": 3.6,
     "mmi": null,
-    "felt_reports": 17,
+    "felt_reports": 19,
     "tsunami_flag": false,
     "dyfi_points": [
+      {
+        "lat": 38.83498,
+        "lon": -105.270755,
+        "intensity": 3.8,
+        "responses": 1
+      },
       {
         "lat": 38.91606,
         "lon": -105.2825975,
@@ -762,20 +768,8 @@
         "responses": 1
       },
       {
-        "lat": 38.880235,
-        "lon": -105.167165,
-        "intensity": 3.1,
-        "responses": 1
-      },
-      {
-        "lat": 38.853055,
-        "lon": -105.247775,
-        "intensity": 3.1,
-        "responses": 1
-      },
-      {
-        "lat": 38.761755,
-        "lon": -105.581245,
+        "lat": 38.97004,
+        "lon": -105.3174425,
         "intensity": 3.1,
         "responses": 1
       },
@@ -786,8 +780,20 @@
         "responses": 2
       },
       {
-        "lat": 38.97004,
-        "lon": -105.3174425,
+        "lat": 38.880235,
+        "lon": -105.167165,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 38.761755,
+        "lon": -105.581245,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 38.853055,
+        "lon": -105.247775,
         "intensity": 3.1,
         "responses": 1
       },
@@ -798,9 +804,27 @@
         "responses": 1
       },
       {
+        "lat": 38.752745,
+        "lon": -105.58117,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
         "lat": 38.943,
         "lon": -105.31732,
         "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 38.88009,
+        "lon": -105.24787,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 38.699237499999995,
+        "lon": -105.45424,
+        "intensity": 2,
         "responses": 1
       },
       {
@@ -812,12 +836,6 @@
       {
         "lat": 38.75302,
         "lon": -105.52363249999999,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 38.88009,
-        "lon": -105.24787,
         "intensity": 2,
         "responses": 1
       },
@@ -1222,7 +1240,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026ytua",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br",
     "relevant": false,
@@ -1375,7 +1393,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026ytwa",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw",
     "relevant": true,
@@ -1479,7 +1497,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026ytyn",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ca",
     "relevant": false,
@@ -1635,7 +1653,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026yudk",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl",
     "relevant": false,
@@ -1690,6 +1708,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397807.html",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/397809.html",
+    "source": "csn",
+    "time": "2026-12-15T18:36:36+00:00",
+    "updated": "2026-12-15T18:36:36+00:00",
+    "lat": -29.85,
+    "lon": -72.14,
+    "depth_km": 25.0,
+    "magnitude": 3.0,
+    "mag_type": "MLv",
+    "place": "77 km al NO de Tongoy, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397809.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397809.html",
     "relevant": false,
     "keywords_matched": []
   }
