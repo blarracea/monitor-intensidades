@@ -2009,3 +2009,42 @@ textarea,
   font-size: inherit;
   line-height: inherit;
 }
+
+/* ==========================================================================
+   Tamanos de pantalla (escritorio y televisores). Cada tramo solo se activa desde su ancho minimo hacia arriba,
+   asi que no toca los tramos de abajo. Resumen (ancho de la ventana del navegador, en pixeles CSS):
+     901-1499  laptops chicas / monitores 1280        mapa 440, redes 250  (reglas mas arriba)
+     1500-1799 laptops y monitores Full HD con zoom   mapa 600, redes 300  (reglas mas arriba)
+     1800-2199 monitores 1920x1080 / 1920x1200        mapa 720, redes 360  (reglas mas arriba)
+     2200-2999 monitores 2560 (QHD) y ultrawide       letra ~20 px, anchos en % de la pantalla
+     3000+     televisores y monitores 4K             letra ~30 px, anchos en % de la pantalla
+   Desde 2200 px todo crece junto: la letra base sube con el ancho (html) y las columnas se reparten en % para que
+   siempre llenen la pantalla. El encabezado pasa a medir 4 rem y el alto del contenido se calcula con ese mismo valor.
+   ========================================================================== */
+@media (min-width: 2200px) {
+  html {
+    font-size: clamp(18px, 0.78vw, 34px);
+  }
+
+  .app-header {
+    box-sizing: border-box;
+    height: 4rem;
+  }
+
+  .app-main {
+    height: calc(100vh - 4rem);
+  }
+
+  .search-panel {
+    top: 4rem;
+  }
+
+  .map-wrap {
+    flex: 0 0 34vw;
+  }
+
+  .live-feed.panel,
+  .social-feed.panel {
+    flex: 0 0 19vw;
+  }
+}
