@@ -663,8 +663,8 @@
   }
   // Periodo mostrado (selector "24 h / 7 dias" junto al titulo del mapa): horas hacia atras desde ahora.
   // Los datos cargados ya cubren 7 dias, asi que "24 h" solo oculta lo mas viejo. No se guarda: al abrir
-  // el sitio (y F5) siempre parte en 24 h.
-  let rangeHours = 24;
+  // el sitio (y F5) siempre parte en 7 dias.
+  let rangeHours = 168;
   const passesBase = (event) =>
     (event.magnitude ?? 0) >= filters.minMag && (filters.region !== "chile" || event.source === "csn");
   const passesFilters = (event) =>
