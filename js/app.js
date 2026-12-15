@@ -974,7 +974,14 @@
         item.addEventListener("click", () => {
           setOpen(false);
           focusEvent(recent[Number(item.dataset.idx)]);
-          reportBox.scrollIntoView({ behavior: "smooth", block: "center" });
+          if (window.matchMedia("(max-width: 900px)").matches) {
+            // Celular: el formulario queda mas abajo en la pagina, hay que bajar hasta el.
+            reportBox.scrollIntoView({ behavior: "smooth", block: "center" });
+          } else {
+            // Escritorio: el detalle ya se ve junto al mapa; solo se baja DENTRO del panel (la pagina no se mueve).
+            const panel = document.getElementById("event-detail");
+            if (panel) panel.scrollTo({ top: reportBox.offsetTop - panel.offsetTop, behavior: "smooth" });
+          }
         });
       });
     };
