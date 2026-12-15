@@ -563,6 +563,20 @@ body {
   }
 }
 
+/* Pantallas muy anchas (ej. 1920x1200): con mapa de 600px y feeds de 300px la columna del centro (Detalle,
+   Resumen, Contacto) quedaba con ~720px, demasiado ancha, y el mapa angosto. Aca se reparte mejor: mapa 720px,
+   feeds 360px y la columna central queda en ~480px. Solo aplica desde 1800px de ancho; el resto no cambia. */
+@media (min-width: 1800px) {
+  .map-wrap {
+    flex: 0 0 720px;
+  }
+
+  .live-feed.panel,
+  .social-feed.panel {
+    flex: 0 0 360px;
+  }
+}
+
 .panel {
   background: var(--color-panel);
   border: 1px solid var(--color-border);
