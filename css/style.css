@@ -1818,7 +1818,7 @@ h2.live-feed-title {
 }
 .footer-cols {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.5rem;
 }
 .site-footer h3 {
@@ -1832,12 +1832,6 @@ h2.live-feed-title {
 .site-footer a {
   color: #fff;
   text-decoration: underline;
-}
-.footer-contact {
-  display: flex;
-  flex-direction: column;
-  gap: 0.15rem;
-  font-style: normal;
 }
 .footer-legal {
   margin-top: 1rem !important;
