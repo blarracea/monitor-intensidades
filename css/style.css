@@ -873,14 +873,14 @@ h2.social-feed-title {
 
 .social-card-title {
   margin: 0;
-  font-size: 0.82rem;
+  font-size: 0.97rem;
   font-weight: 600;
   color: var(--color-text);
 }
 
 .social-card-meta {
   margin: 0.25rem 0 0;
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   color: var(--color-text-muted);
 }
 
@@ -941,7 +941,7 @@ h2.live-feed-title {
   flex-wrap: wrap;
   gap: 0.3rem;
   align-items: baseline;
-  font-size: 0.72rem;
+  font-size: 0.8rem;
 }
 
 .live-card-platform {
@@ -973,7 +973,7 @@ h2.live-feed-title {
 
 .live-card-text {
   margin: 0.2rem 0 0;
-  font-size: 0.82rem;
+  font-size: 0.97rem;
   color: var(--color-text);
   overflow-wrap: anywhere;
 }
