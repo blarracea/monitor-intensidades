@@ -533,7 +533,7 @@
     detailBody.innerHTML = `
       <dt>Hora (Chile)</dt><dd>${chileTime}</dd>
       <dt>Hora (UTC)</dt><dd>${utcTime}</dd>
-      <dt>Magnitud</dt><dd>${_escapeHtmlDetail(event.magnitude ?? "-")} ${_escapeHtmlDetail(event.mag_type || "")}</dd>
+      <dt>Magnitud</dt><dd><span class="mag-badge mag-badge--lg">${_escapeHtmlDetail(event.magnitude ?? "-")}</span> ${_escapeHtmlDetail(event.mag_type || "")}</dd>
       <dt>Profundidad</dt><dd>${depthLabel(event.depth_km)}</dd>
       <dt>Fuente</dt><dd>${fuenteLinks}</dd>
       <dt>Referencia geográfica</dt><dd>${_escapeHtmlDetail(event.place || "-")}</dd>
@@ -714,7 +714,7 @@
     if (!toastEl) return;
     const top = fresh.slice().sort((a, b) => (b.magnitude ?? 0) - (a.magnitude ?? 0))[0];
     const extra = fresh.length > 1 ? ` (+${fresh.length - 1} más)` : "";
-    toastEl.innerHTML = `<button type="button" class="quake-toast-main"><strong>Sismo nuevo · M${_escapeHtmlDetail(fmtMag(top.magnitude))}</strong> ${_escapeHtmlDetail(top.place || "")}${extra}</button><button type="button" class="quake-toast-close" aria-label="Cerrar aviso">×</button>`;
+    toastEl.innerHTML = `<button type="button" class="quake-toast-main"><strong>Sismo nuevo</strong> <span class="mag-badge">M${_escapeHtmlDetail(fmtMag(top.magnitude))}</span> ${_escapeHtmlDetail(top.place || "")}${extra}</button><button type="button" class="quake-toast-close" aria-label="Cerrar aviso">×</button>`;
     toastEl.classList.remove("hidden");
     toastEl.querySelector(".quake-toast-main").addEventListener("click", () => {
       toastEl.classList.add("hidden");
@@ -772,7 +772,7 @@
           hourCycle: "h23",
         });
         const unverified = hasSenapredReport(event) ? "" : ' <span class="recent-tag">sin reporte</span>';
-        return `<tr data-idx="${idx}"><td>${_escapeHtmlDetail(when)}</td><td>${_escapeHtmlDetail(event.place || "-")}${unverified}</td><td>${_escapeHtmlDetail(fmtMag(event.magnitude))}</td></tr>`;
+        return `<tr data-idx="${idx}"><td>${_escapeHtmlDetail(when)}</td><td>${_escapeHtmlDetail(event.place || "-")}${unverified}</td><td><span class="mag-badge">${_escapeHtmlDetail(fmtMag(event.magnitude))}</span></td></tr>`;
       })
       .join("");
     recentBody.querySelectorAll("tr[data-idx]").forEach((row) => {
@@ -966,7 +966,7 @@
         ? recent
             .map(
               (event, idx) =>
-                `<li><button type="button" data-idx="${idx}"><strong>M${_escapeHtmlDetail(fmtMag(event.magnitude))}</strong> ${_escapeHtmlDetail(event.place || "-")}<small>${_escapeHtmlDetail(SismosApp.formatChileDateTime24(new Date(event.time)))}</small></button></li>`
+                `<li><button type="button" data-idx="${idx}"><span class="mag-badge">M${_escapeHtmlDetail(fmtMag(event.magnitude))}</span> ${_escapeHtmlDetail(event.place || "-")}<small>${_escapeHtmlDetail(SismosApp.formatChileDateTime24(new Date(event.time)))}</small></button></li>`
             )
             .join("")
         : '<li class="report-picker-empty">En los últimos 7 días no hay sismos con reporte de SENAPRED ni de magnitud 5,0 o más.</li>';
@@ -1209,7 +1209,7 @@
           minute: "2-digit",
           hourCycle: "h23", // 24 horas, sin a. m./p. m. (medianoche = 00:05, no 24:05)
         });
-        return `<tr data-idx="${idx}"><td>${hora}</td><td>${event.place || "-"}</td><td>${event.magnitude ?? "-"}</td></tr>`;
+        return `<tr data-idx="${idx}"><td>${hora}</td><td>${event.place || "-"}</td><td><span class="mag-badge">${event.magnitude ?? "-"}</span></td></tr>`;
       })
       .join("");
 

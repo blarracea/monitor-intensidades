@@ -13,9 +13,28 @@
 
 * { box-sizing: border-box; }
 
+/* Tipografias propias (alojadas en /fonts, sin pedir nada a Google): Oswald para titulos y
+   cifras destacadas, Roboto Condensed para texto y datos. Ambas con licencia libre (OFL). */
+@font-face {
+  font-family: "Oswald";
+  src: url("../fonts/oswald-latin-wght.woff2") format("woff2");
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto Condensed";
+  src: url("../fonts/roboto-condensed-latin-wght.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 body {
   margin: 0;
-  font-family: "Segoe UI", system-ui, sans-serif;
+  font-family: "Roboto Condensed", "Segoe UI", system-ui, sans-serif;
+  /* Numeros tabulares: magnitudes, horas y profundidades quedan alineadas en columnas. */
+  font-variant-numeric: tabular-nums;
   background: var(--color-bg);
   color: var(--color-text);
 }
@@ -1927,4 +1946,38 @@ h2.live-feed-title {
     position: absolute;
     inset: -6px -4px -14px;
   }
+}
+
+/* ===== Tipografia: titulos en Oswald mayusculas; formularios y mapa heredan el texto ===== */
+h1,
+h2,
+h3 {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+button,
+input,
+select,
+textarea,
+.leaflet-container {
+  font-family: inherit;
+}
+
+/* Magnitud destacada: Oswald en amarillo sobre azul marino (el amarillo solo se lee sobre fondo oscuro). */
+.mag-badge {
+  display: inline-block;
+  padding: 0 0.4rem;
+  border-radius: 4px;
+  background: #0a1f3b;
+  color: #ffcc00;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.35;
+}
+.mag-badge--lg {
+  padding: 0 0.5rem;
+  font-size: 1.25rem;
+  line-height: 1.25;
 }
