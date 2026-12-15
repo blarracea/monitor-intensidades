@@ -1208,7 +1208,7 @@
     "id": "us7000u6bs",
     "source": "usgs",
     "time": "2026-12-15T13:40:25.172000+00:00",
-    "updated": "2026-12-15T16:34:56.763000+00:00",
+    "updated": "2026-12-15T17:16:26.236000+00:00",
     "lat": 19.772,
     "lon": -156.06,
     "depth_km": 34.328,
@@ -1217,7 +1217,7 @@
     "place": "9 km WNW of Kalaoa, Hawaii",
     "cdi": 2.5,
     "mmi": null,
-    "felt_reports": 7,
+    "felt_reports": 9,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -1227,26 +1227,38 @@
         "responses": 1
       },
       {
-        "lat": 19.6499675,
-        "lon": -155.98936500000002,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
         "lat": 19.722165,
         "lon": -156.00928,
         "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 19.71298,
-        "lon": -156.00007,
-        "intensity": 2,
+        "lat": 19.7133,
+        "lon": -155.98101,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 19.6499675,
+        "lon": -155.98936500000002,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 19.740215,
+        "lon": -155.99104,
+        "intensity": 2.2,
         "responses": 1
       },
       {
         "lat": 19.722324999999998,
         "lon": -155.98118,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 19.71298,
+        "lon": -156.00007,
         "intensity": 2,
         "responses": 1
       },
@@ -1420,6 +1432,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397785.html",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/397794.html",
+    "source": "csn",
+    "time": "2026-12-15T17:12:10+00:00",
+    "updated": "2026-12-15T17:12:10+00:00",
+    "lat": -32.66,
+    "lon": -71.66,
+    "depth_km": 34.0,
+    "magnitude": 2.8,
+    "mag_type": "MLv",
+    "place": "19 km al NO de Quintero, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397794.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397794.html",
     "relevant": false,
     "keywords_matched": []
   }
