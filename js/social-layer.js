@@ -14,7 +14,7 @@ SismosApp.renderSocialFeed = function (mentions, container, options = {}) {
     return;
   }
 
-  container.innerHTML = mentions
+  container.innerHTML = _withoutRepeated(mentions)
     .map((m) => {
       const when = m.published
         ? SismosApp.formatChileDateTime24(new Date(m.published))
@@ -29,6 +29,23 @@ SismosApp.renderSocialFeed = function (mentions, container, options = {}) {
     })
     .join("");
 };
+
+// Google News suele traer la misma nota dos veces. Se considera repetida si coinciden titular y medio y fueron
+// publicadas con menos de 6 horas de diferencia: hay medios que reusan el mismo titular ("Temblor se registra en
+// el norte del pais") para sismos distintos, y esas si se muestran.
+function _withoutRepeated(mentions) {
+  const WINDOW_MS = 6 * 3600 * 1000;
+  const seen = new Map();
+  return mentions.filter((m) => {
+    const key = `${m.title || ""}|${m.source || ""}`.toLowerCase().replace(/\s+/g, " ").trim();
+    const t = m.published ? new Date(m.published).getTime() : 0;
+    const times = seen.get(key) || [];
+    if (times.some((other) => Math.abs(other - t) < WINDOW_MS)) return false;
+    times.push(t);
+    seen.set(key, times);
+    return true;
+  });
+}
 
 SismosApp.buildSocialMapLayer = function (mentions) {
   const withPlace = mentions.filter((m) => m.lat != null && m.lon != null);
