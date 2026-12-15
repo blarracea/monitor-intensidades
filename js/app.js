@@ -874,7 +874,11 @@
   // Selector de periodo (24 h / 7 dias) en el encabezado del mapa.
   document.querySelectorAll(".range-toggle button").forEach((btn) => {
     btn.addEventListener("click", () => {
+      if (Number(btn.dataset.range) === rangeHours) return;
       rangeHours = Number(btn.dataset.range);
+      // Cada periodo es independiente: al cambiar se suelta el sismo elegido (circulo amarillo, detalle,
+      // reportes de "¿Lo sentiste?" y publicaciones asociadas), igual que con "Volver a en vivo".
+      if (currentEvent || traceEvent) clearTrace();
       document.querySelectorAll(".range-toggle button").forEach((other) => {
         const active = other === btn;
         other.classList.toggle("is-active", active);
