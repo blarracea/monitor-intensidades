@@ -68,3 +68,21 @@ jobs:
         run: |
           python3 -c 'import json; json.load(open("manifest.json", encoding="utf-8"))'
           python3 -c 'import xml.etree.ElementTree as ET; ET.parse("sitemap.xml")'
+
+  pruebas:
+    name: Pruebas del backend
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Solo lo liviano: Playwright va simulado en las pruebas y no se instala.
+      - run: pip install "requests>=2.31,<3" "beautifulsoup4>=4.12,<5" tzdata
+
+      - name: Ejecutar pruebas
+        working-directory: backend
+        run: python -m unittest discover -s tests -t . -v
