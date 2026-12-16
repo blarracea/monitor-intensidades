@@ -941,11 +941,7 @@
       </div>
       <button type="button" class="report-cta-btn" aria-expanded="false">
         <span>Reporta un sismo</span>
-        <svg viewBox="0 0 48 48" width="22" height="22" aria-hidden="true" focusable="false">
-          <circle cx="24" cy="24" r="22" fill="none" stroke="#f2b233" stroke-opacity=".35" stroke-width="1.8"/>
-          <circle cx="24" cy="24" r="15" fill="none" stroke="#f2b233" stroke-opacity=".35" stroke-width="1.8"/>
-          <path d="M3 24H14L17.5 17L21 31L25 7L29.5 39L33 19L35.5 24H45" fill="none" stroke="#f5b83a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
+        <img src="img/logo-icon.svg?v=4" alt="" width="24" height="24" />
       </button>`;
     L.DomEvent.disableClickPropagation(box);
     L.DomEvent.disableScrollPropagation(box);
