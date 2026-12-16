@@ -2048,3 +2048,30 @@ textarea,
     flex: 0 0 19vw;
   }
 }
+
+/* ==========================================================================
+   Indicador de foco para quien navega con teclado. Solo :focus-visible: con mouse o dedo no aparece nada.
+   "outline" no ocupa espacio, asi que no mueve ni cambia el tamano de ningun elemento. Azul de la marca sobre
+   fondos claros y dorado sobre fondos oscuros. :where() deja la especificidad baja para poder ajustar casos puntuales.
+   ========================================================================== */
+/* Sin lista de etiquetas: tambien son enfocables los paneles con scroll y algunas figuras del mapa. */
+:focus-visible {
+  outline: 2px solid var(--color-header-bg);
+  outline-offset: 2px;
+}
+
+.app-header :where(a, button):focus-visible,
+.report-cta-btn:focus-visible {
+  outline-color: var(--color-accent);
+}
+
+/* Dentro de contenedores con scroll o recorte, un contorno por fuera quedaria cortado: se dibuja por dentro. */
+.day-table-wrap:focus-visible,
+.help-panel:focus-visible,
+.live-card:focus-visible,
+.social-card:focus-visible,
+.report-picker button:focus-visible,
+.leaflet-container:focus-visible,
+.leaflet-bar a:focus-visible {
+  outline-offset: -2px;
+}
