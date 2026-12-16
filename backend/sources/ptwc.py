@@ -18,6 +18,8 @@ from datetime import datetime, timezone
 
 import requests
 
+import health
+
 FEED_URLS = [
     "https://www.tsunami.gov/events/xml/PHEBAtom.xml",  # PTWC Honolulu (Pacifico, Caribe, Indico)
     "https://www.tsunami.gov/events/xml/PAAQAtom.xml",  # NTWC Palmer (Alaska, Canada, EE.UU.)
@@ -117,7 +119,9 @@ def fetch_new_bulletins(known_keys_numbers):
             response = _get(feed_url)
             response.raise_for_status()
             entries = parse_feed(response.content)
+            health.ok("ptwc")
         except Exception as exc:
+            health.fail("ptwc", exc)
             print(f"Aviso: no se pudo leer el feed de PTWC {feed_url} ({exc}).")
             continue
         for entry in entries:

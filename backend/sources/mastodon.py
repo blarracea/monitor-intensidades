@@ -43,6 +43,7 @@ from html import unescape
 import requests
 
 import comuna_coords
+import health
 import keywords
 
 INSTANCE_DOMAIN = "mastodon.social"
@@ -77,8 +78,10 @@ def fetch_mastodon_mentions():
         try:
             posts = _search_statuses(keyword, access_token) if access_token else _fetch_hashtag_timeline(keyword)
         except Exception as exc:
+            health.fail("mastodon", exc)
             print(f"Aviso: no se pudo consultar Mastodon para '{keyword}' ({exc}).")
             continue
+        health.ok("mastodon")
         for post in posts:
             mentions[post["link"]] = post
     return list(mentions.values())
