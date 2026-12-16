@@ -44,7 +44,9 @@ const INTENSITY_GRADIENT = {
 // ComunaIntensityLayer) las manchas ya no se inflan al superponerse, pero
 // todavia se veian demasiado grandes/amplias sobre el mapa.
 const HEAT_STYLE_BY_SOURCE = {
-  usgs_dyfi: { radius: 32, blur: 24 },
+  // Misma capa que el CSN, con nube algo mas amplia. Antes se usaba Leaflet.heat, que divide la intensidad por
+  // 2^(maxZoom - zoom): con el mapa alejado cualquier reporte quedaba como una neblina gris casi invisible.
+  usgs_dyfi: { sigma: 10 },
   csn: { sigma: 7 }, // px de pantalla: la mancha visible mide ~17 px de radio, como en la version 1.1 (13 + 5)
 };
 
@@ -156,7 +158,9 @@ const ComunaIntensityLayer = L.Layer.extend({
     const sumWV3 = new Float32Array(width * height);
 
     this._points.forEach((point) => {
-      const pt = this._map.latLngToContainerPoint([point.lat, point.lon]);
+     // Tambien en las copias vecinas del mundo, igual que los marcadores (ver WORLD_COPY_OFFSETS).
+     WORLD_COPY_OFFSETS.forEach((offset) => {
+      const pt = this._map.latLngToContainerPoint([point.lat, point.lon + offset]);
       const px = pt.x * dpr;
       const py = pt.y * dpr;
       const x0 = Math.max(0, Math.floor(px - reach));
@@ -178,6 +182,7 @@ const ComunaIntensityLayer = L.Layer.extend({
           sumWV3[idx] += w * v3;
         }
       }
+     });
     });
 
     const palette = this.options.palette;
@@ -212,26 +217,14 @@ SismosApp.buildHeatLayer = function (events) {
       if (event.intensity_source === "csn") {
         csnPoints.push({ lat: p.lat, lon: p.lon, value });
       } else if (event.intensity_source === "usgs_dyfi") {
-        dyfiPoints.push([p.lat, p.lon, value]);
+        dyfiPoints.push({ lat: p.lat, lon: p.lon, value });
       }
     });
   });
 
   const layers = [];
   if (dyfiPoints.length > 0) {
-    layers.push(
-      L.heatLayer(dyfiPoints, {
-        ...HEAT_STYLE_BY_SOURCE.usgs_dyfi,
-        max: 1.0,
-        // Sin minOpacity, Leaflet.heat usa un piso interno de 0.05 -- un
-        // reporte real de intensidad III-V (lo mas comun) queda con una
-        // opacidad maxima de ~13%, practicamente invisible. 0.15 lo hace
-        // visible sin volver a generar un halo marcado donde no hay dato
-        // (el halo grande era con 0.35, ver commit anterior).
-        minOpacity: MIN_OPACITY,
-        gradient: INTENSITY_GRADIENT,
-      })
-    );
+    layers.push(new ComunaIntensityLayer(dyfiPoints, { ...HEAT_STYLE_BY_SOURCE.usgs_dyfi, palette: _getPalette() }));
   }
   if (csnPoints.length > 0) {
     layers.push(new ComunaIntensityLayer(csnPoints, { ...HEAT_STYLE_BY_SOURCE.csn, palette: _getPalette() }));
