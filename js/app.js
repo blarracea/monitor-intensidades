@@ -941,7 +941,7 @@
       </div>
       <button type="button" class="report-cta-btn" aria-expanded="false">
         <span>Reporta un sismo</span>
-        <img src="img/logo-icon.svg?v=4" alt="" width="24" height="24" />
+        <img src="img/logo-reporta.svg?v=1" alt="" width="24" height="24" />
       </button>`;
     L.DomEvent.disableClickPropagation(box);
     L.DomEvent.disableScrollPropagation(box);
