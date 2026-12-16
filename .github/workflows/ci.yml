@@ -1,0 +1,70 @@
+name: CI
+
+# Verificaciones rapidas en cada Pull Request: que nada llegue roto a master. No instala Playwright ni navegadores.
+on:
+  pull_request:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    name: Verificar sintaxis
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sintaxis de todos los .js
+        run: |
+          failed=0
+          while IFS= read -r f; do
+            node -c "$f" || { echo "::error file=$f::No compila"; failed=1; }
+          done < <(git ls-files '*.js')
+          exit $failed
+
+      - name: Sintaxis de todos los .py del backend
+        if: success() || failure()
+        run: |
+          failed=0
+          while IFS= read -r f; do
+            python3 -c 'import ast, sys; ast.parse(open(sys.argv[1], encoding="utf-8").read(), sys.argv[1])' "$f" \
+              || { echo "::error file=$f::No compila"; failed=1; }
+          done < <(git ls-files 'backend/*.py')
+          exit $failed
+
+      - name: Llaves balanceadas en css/style.css
+        if: success() || failure()
+        run: |
+          python3 - <<'PY'
+          import re, sys
+          css = open("css/style.css", encoding="utf-8").read()
+          # Se ignoran comentarios y textos entre comillas, conservando los saltos de linea para informar bien la linea.
+          css = re.sub(r"""/\*.*?\*/|"(?:\\.|[^"\\\n])*"|'(?:\\.|[^'\\\n])*'""", lambda m: "\n" * m.group().count("\n"), css, flags=re.S)
+          open_lines = []
+          for number, line in enumerate(css.split("\n"), 1):
+              for char in line:
+                  if char == "{":
+                      open_lines.append(number)
+                  elif char == "}":
+                      if not open_lines:
+                          sys.exit(f"::error file=css/style.css,line={number}::Sobra una llave de cierre")
+                      open_lines.pop()
+          if open_lines:
+              sys.exit(f"::error file=css/style.css,line={open_lines[-1]}::Falta cerrar la llave abierta en esta linea")
+          PY
+
+      - name: manifest.json y sitemap.xml validos
+        if: success() || failure()
+        run: |
+          python3 -c 'import json; json.load(open("manifest.json", encoding="utf-8"))'
+          python3 -c 'import xml.etree.ElementTree as ET; ET.parse("sitemap.xml")'
