@@ -40,6 +40,7 @@ import os
 from datetime import datetime, timedelta, timezone
 
 import comuna_coords
+import health
 import keywords
 import storage
 from sources import bluesky, csn, gfz, mastodon, ptwc, social, usgs
@@ -242,8 +243,13 @@ def collect_chile_events():
     try:
         recent = csn.fetch_recent_events()
     except Exception as exc:
+        health.fail("csn", exc)
         print(f"Aviso: no se pudo consultar CSN ({exc}), no hay sismos de Chile esta corrida.")
         return []
+    if recent:
+        health.ok("csn")
+    else:
+        health.fail("csn", "La portada del CSN respondio pero no se encontro ningun sismo en ella (puede haber cambiado el sitio).")
 
     events = []
     for item in recent:
@@ -590,8 +596,10 @@ def enrich_with_gfz(events):
     try:
         gfz_events = gfz.fetch_events(now - timedelta(days=LOOKBACK_DAYS + 1), now, MIN_MAGNITUDE)
     except Exception as exc:
+        health.fail("gfz", exc)
         print(f"Aviso: no se pudo consultar GFZ ({exc}).")
         return
+    health.ok("gfz")
 
     apply_gfz(events, gfz_events)
 
@@ -685,7 +693,9 @@ def main():
     # no se pierden: upsert_events solo reemplaza los que llegan en esta corrida.
     try:
         raw_events = usgs.fetch_events(start, now, MIN_MAGNITUDE, BBOX)
+        health.ok("usgs")
     except Exception as exc:
+        health.fail("usgs", exc)
         print(f"Aviso: no se pudo consultar USGS ({exc}); esta corrida solo trae Chile y menciones.")
         raw_events = []
 
@@ -737,6 +747,7 @@ def main():
     storage.update_index()
     collect_social_mentions()
     collect_live_mentions()
+    health.save()
 
     print(f"Procesados {len(events)} eventos ({start.date()} a {now.date()}).")
 

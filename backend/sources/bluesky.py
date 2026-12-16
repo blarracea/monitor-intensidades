@@ -31,6 +31,7 @@ from datetime import datetime, timezone
 import requests
 
 import comuna_coords
+import health
 import keywords
 
 LOGIN_URL = "https://bsky.social/xrpc/com.atproto.server.createSession"
@@ -73,11 +74,14 @@ def fetch_bluesky_mentions():
             posts = _search_posts(keyword, access_jwt)
         except requests.HTTPError as exc:
             detail = exc.response.text[:300] if exc.response is not None else str(exc)
+            health.fail("bluesky", detail)
             print(f"Aviso: no se pudo consultar Bluesky para '{keyword}' ({detail}).")
             continue
         except Exception as exc:
+            health.fail("bluesky", exc)
             print(f"Aviso: no se pudo consultar Bluesky para '{keyword}' ({exc}).")
             continue
+        health.ok("bluesky")
         for post in posts:
             mentions[post["link"]] = post
     return list(mentions.values())
@@ -96,9 +100,11 @@ def _login(handle, app_password):
         # El cuerpo de la respuesta de AT Protocol trae el motivo real (ej.
         # "Invalid identifier or password") sin exponer la credencial en si.
         detail = exc.response.text[:300] if exc.response is not None else str(exc)
+        health.fail("bluesky", detail)
         print(f"Aviso: no se pudo iniciar sesion en Bluesky ({detail}).")
         return None
     except Exception as exc:
+        health.fail("bluesky", exc)
         print(f"Aviso: no se pudo iniciar sesion en Bluesky ({exc}).")
         return None
 

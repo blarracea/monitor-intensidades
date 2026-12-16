@@ -33,6 +33,7 @@ on:
 
 permissions:
   contents: write
+  issues: write # para avisar cuando una fuente de datos deja de responder (backend/alerts.py)
 
 # cancel-in-progress: true porque el disparo externo va cada 5 min -- si
 # una corrida nueva llega antes de que termine la anterior, se cancela la
@@ -120,6 +121,15 @@ jobs:
             sleep $((attempt * 4))
           done
           exit 1
+
+      # Si la alerta misma falla (API de GitHub caida, etc.) la recoleccion no se marca como fallida.
+      - name: Avisar si una fuente lleva varias fallas seguidas
+        if: ${{ !inputs.dry_run }}
+        continue-on-error: true
+        timeout-minutes: 2
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python backend/alerts.py
 
       - name: Resumen de la prueba (dry_run)
         if: ${{ inputs.dry_run }}
