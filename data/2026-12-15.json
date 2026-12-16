@@ -1441,16 +1441,16 @@
     "id": "hv75085072",
     "source": "usgs",
     "time": "2026-12-15T13:40:26.870000+00:00",
-    "updated": "2026-12-15T23:11:43.436000+00:00",
+    "updated": "2026-12-16T08:26:40.423000+00:00",
     "lat": 19.7793333333333,
     "lon": -156.090833333333,
     "depth_km": 11.15,
     "magnitude": 2.96,
     "mag_type": "ml",
     "place": "12 km WNW of Kalaoa, Hawaii",
-    "cdi": 3.4,
+    "cdi": 3.1,
     "mmi": null,
-    "felt_reports": 6,
+    "felt_reports": 8,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -1466,9 +1466,21 @@
         "responses": 1
       },
       {
+        "lat": 19.722324999999998,
+        "lon": -155.98118,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
         "lat": 19.6320775,
         "lon": -155.9795075,
         "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 19.722005,
+        "lon": -156.00024,
+        "intensity": 2,
         "responses": 1
       },
       {
