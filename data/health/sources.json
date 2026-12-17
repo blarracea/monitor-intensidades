@@ -1,6 +1,1 @@
-{
-  "gfz": {
-    "failures": 1,
-    "last_error": "ConnectTimeout: HTTPSConnectionPool(host='geofon.gfz-potsdam.de', port=443): Max retries exceeded with url: /fdsnws/event/1/query?starttime=2026-12-13T11%3A36%3A13&endtime=2026-12-17T11%3A36%3A13&minmagnitude=2.5&format=text&orderby=time (Caused by ConnectTimeoutError(<HTTPSConnection(host='geofon.gfz-potsdam.de', port=443) at 0x7e0ab86e2d20>, 'Connection to geofon.gfz-potsdam.de timed out. (connect timeout=20)'))"
-  }
-}
+{}
