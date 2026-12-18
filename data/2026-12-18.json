@@ -1107,16 +1107,16 @@
   {
     "id": "nc75480136",
     "source": "usgs",
-    "time": "2026-12-18T12:49:37.390000+00:00",
-    "updated": "2026-12-18T18:53:24.926000+00:00",
-    "lat": 35.9936676025391,
-    "lon": -121.477668762207,
-    "depth_km": 8.10999965667725,
+    "time": "2026-12-18T12:49:37.430000+00:00",
+    "updated": "2026-12-18T19:27:00.190000+00:00",
+    "lat": 35.9955,
+    "lon": -121.478666666667,
+    "depth_km": 8.14,
     "magnitude": 3.89,
     "mag_type": "mw",
-    "place": "9 km ESE of Lopez Point, CA",
+    "place": "8 km ESE of Lopez Point, CA",
     "cdi": 3.4,
-    "mmi": 4.031,
+    "mmi": 4.035,
     "felt_reports": 98,
     "tsunami_flag": true,
     "dyfi_points": [
@@ -2328,7 +2328,7 @@
     "id": "nc75480211",
     "source": "usgs",
     "time": "2026-12-18T16:36:57.590000+00:00",
-    "updated": "2026-12-18T19:12:38.298000+00:00",
+    "updated": "2026-12-18T19:28:31.627000+00:00",
     "lat": 37.058666229248,
     "lon": -121.49666595459,
     "depth_km": 3.59999990463257,
@@ -2337,7 +2337,7 @@
     "place": "9 km NE of Gilroy, CA",
     "cdi": 3.1,
     "mmi": null,
-    "felt_reports": 29,
+    "felt_reports": 30,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -2355,8 +2355,8 @@
       {
         "lat": 37.00615,
         "lon": -121.57819,
-        "intensity": 2.4,
-        "responses": 4
+        "intensity": 2.6,
+        "responses": 5
       },
       {
         "lat": 37.01543,
@@ -2383,12 +2383,6 @@
         "responses": 3
       },
       {
-        "lat": 37.0062825,
-        "lon": -121.589425,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
         "lat": 37.04273,
         "lon": -121.6224875,
         "intensity": 2.2,
@@ -2407,6 +2401,12 @@
         "responses": 1
       },
       {
+        "lat": 37.0062825,
+        "lon": -121.589425,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
         "lat": 37.0241725,
         "lon": -121.577855,
         "intensity": 2,
@@ -2419,14 +2419,14 @@
         "responses": 1
       },
       {
-        "lat": 37.0593925,
-        "lon": -121.5097175,
+        "lat": 37.132580000000004,
+        "lon": -121.5983425,
         "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 37.132580000000004,
-        "lon": -121.5983425,
+        "lat": 37.0593925,
+        "lon": -121.5097175,
         "intensity": 2,
         "responses": 1
       }
