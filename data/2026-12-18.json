@@ -1082,7 +1082,7 @@
     "id": "nc75480136",
     "source": "usgs",
     "time": "2026-12-18T12:49:37.390000+00:00",
-    "updated": "2026-12-18T13:40:28.270000+00:00",
+    "updated": "2026-12-18T13:44:46.318000+00:00",
     "lat": 35.9936676025391,
     "lon": -121.477668762207,
     "depth_km": 8.10999965667725,
@@ -1090,21 +1090,21 @@
     "mag_type": "mw",
     "place": "9 km ESE of Lopez Point, CA",
     "cdi": 3.4,
-    "mmi": 3.817,
-    "felt_reports": 32,
+    "mmi": 4.031,
+    "felt_reports": 40,
     "tsunami_flag": true,
     "dyfi_points": [
-      {
-        "lat": 36.2421875,
-        "lon": -121.781345,
-        "intensity": 3.4,
-        "responses": 1
-      },
       {
         "lat": 36.6036,
         "lon": -121.865125,
         "intensity": 3.4,
         "responses": 2
+      },
+      {
+        "lat": 36.2421875,
+        "lon": -121.781345,
+        "intensity": 3.4,
+        "responses": 1
       },
       {
         "lat": 36.973865,
@@ -1125,15 +1125,81 @@
         "responses": 1
       },
       {
+        "lat": 37.046165,
+        "lon": -121.9597775,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
         "lat": 36.557649999999995,
         "lon": -121.776405,
         "intensity": 2.7,
         "responses": 1
       },
       {
-        "lat": 37.046165,
-        "lon": -121.9597775,
+        "lat": 36.521825,
+        "lon": -121.799305,
         "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 35.5659975,
+        "lon": -121.0855,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.01841,
+        "lon": -121.881465,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 36.61229,
+        "lon": -121.83144999999999,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 36.9822525,
+        "lon": -121.87076,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.046642500000004,
+        "lon": -122.0159975,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 36.974630000000005,
+        "lon": -122.02815749999999,
+        "intensity": 2.2,
+        "responses": 2
+      },
+      {
+        "lat": 36.6661475,
+        "lon": -121.8082575,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 36.974157500000004,
+        "lon": -121.9719925,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 36.9743525,
+        "lon": -121.99445750000001,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 36.918949999999995,
+        "lon": -121.8492425,
+        "intensity": 2.2,
         "responses": 1
       },
       {
@@ -1143,8 +1209,8 @@
         "responses": 1
       },
       {
-        "lat": 37.01841,
-        "lon": -121.881465,
+        "lat": 36.6034925,
+        "lon": -121.85394500000001,
         "intensity": 2.2,
         "responses": 1
       },
@@ -1161,62 +1227,20 @@
         "responses": 1
       },
       {
-        "lat": 37.046642500000004,
-        "lon": -122.0159975,
+        "lat": 36.550039999999996,
+        "lon": -121.9217725,
         "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 36.6661475,
-        "lon": -121.8082575,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 36.61229,
-        "lon": -121.83144999999999,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 36.974157500000004,
-        "lon": -121.9719925,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 36.974630000000005,
-        "lon": -122.02815749999999,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 36.6034925,
-        "lon": -121.85394500000001,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 36.918949999999995,
-        "lon": -121.8492425,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 36.9822525,
-        "lon": -121.87076,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 35.5659975,
-        "lon": -121.0855,
-        "intensity": 2.2,
-        "responses": 1
+        "responses": 3
       },
       {
         "lat": 36.594902499999996,
         "lon": -121.8987925,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 35.556985,
+        "lon": -121.0857125,
         "intensity": 2,
         "responses": 1
       },
@@ -1227,10 +1251,10 @@
         "responses": 1
       },
       {
-        "lat": 37.7975275,
-        "lon": -122.4377425,
+        "lat": 36.5408225,
+        "lon": -121.89956000000001,
         "intensity": 2,
-        "responses": 1
+        "responses": 2
       },
       {
         "lat": 36.4960575,
@@ -1239,16 +1263,10 @@
         "responses": 1
       },
       {
-        "lat": 36.5408225,
-        "lon": -121.89956000000001,
+        "lat": 37.7975275,
+        "lon": -122.4377425,
         "intensity": 2,
-        "responses": 2
-      },
-      {
-        "lat": 36.550039999999996,
-        "lon": -121.9217725,
-        "intensity": 2,
-        "responses": 2
+        "responses": 1
       },
       {
         "lat": 37.0567,
@@ -1323,63 +1341,39 @@
     "id": "us7000u727",
     "source": "usgs",
     "time": "2026-12-18T12:54:45.853000+00:00",
-    "updated": "2026-12-18T13:40:53.165000+00:00",
+    "updated": "2026-12-18T13:43:25.128000+00:00",
     "lat": 44.0264,
     "lon": 147.6085,
     "depth_km": 79.744,
     "magnitude": 7.1,
     "mag_type": "mww",
-    "place": "75 km ENE of Shikotan, Russia",
+    "place": "180 km NE of Nemuro, Japan",
     "cdi": 3.4,
     "mmi": 6.622,
     "felt_reports": 4,
     "tsunami_flag": true,
     "dyfi_points": [
       {
-        "lat": 43.330470000000005,
-        "lon": 145.57531,
-        "intensity": 6.8,
-        "responses": 1
-      },
-      {
-        "lat": 42.82419,
-        "lon": 141.654505,
-        "intensity": 3.8,
-        "responses": 1
-      },
-      {
-        "lat": 35.692445,
-        "lon": 139.800815,
+        "lat": 43.42063,
+        "lon": 144.1402775,
         "intensity": 3.4,
         "responses": 1
       },
       {
-        "lat": 43.0506175,
-        "lon": 141.36221749999999,
-        "intensity": 3.4,
+        "lat": 36.30664,
+        "lon": 139.1789175,
+        "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 44.09652,
-        "lon": 145.0198475,
-        "intensity": 3.4,
+        "lat": 35.7549825,
+        "lon": 139.7445725,
+        "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 37.76168,
-        "lon": 140.483425,
-        "intensity": 3.1,
-        "responses": 1
-      },
-      {
-        "lat": 34.7398825,
-        "lon": 137.69247000000001,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 35.6558225,
-        "lon": 139.7461275,
+        "lat": 38.655055000000004,
+        "lon": 141.0287275,
         "intensity": 2,
         "responses": 1
       }
@@ -1469,6 +1463,58 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398258.html",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "us7000u72g",
+    "source": "usgs",
+    "time": "2026-12-18T13:23:51.558000+00:00",
+    "updated": "2026-12-18T13:44:00.040000+00:00",
+    "lat": -2.7961,
+    "lon": 147.7652,
+    "depth_km": 10,
+    "magnitude": 4.9,
+    "mag_type": "mb",
+    "place": "100 km SSE of Lorengau, Papua New Guinea",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72g",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "nc75480151",
+    "source": "usgs",
+    "time": "2026-12-18T13:39:45.620000+00:00",
+    "updated": "2026-12-18T13:44:03.720000+00:00",
+    "lat": 35.9953346252441,
+    "lon": -121.475166320801,
+    "depth_km": 7.59000015258789,
+    "magnitude": 2.54,
+    "mag_type": "md",
+    "place": "9 km ESE of Lopez Point, CA",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480151",
     "relevant": false,
     "keywords_matched": []
   }
