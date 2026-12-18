@@ -1082,33 +1082,45 @@
     "id": "nc75480136",
     "source": "usgs",
     "time": "2026-12-18T12:49:37.390000+00:00",
-    "updated": "2026-12-18T13:24:04.657000+00:00",
+    "updated": "2026-12-18T13:30:39.761000+00:00",
     "lat": 35.9936676025391,
     "lon": -121.477668762207,
     "depth_km": 8.10999965667725,
     "magnitude": 3.92,
     "mag_type": "mw",
     "place": "9 km ESE of Lopez Point, CA",
-    "cdi": 3.1,
+    "cdi": 3.4,
     "mmi": 3.817,
-    "felt_reports": 9,
+    "felt_reports": 21,
     "tsunami_flag": true,
     "dyfi_points": [
       {
-        "lat": 36.603387500000004,
-        "lon": -121.842765,
-        "intensity": 3.1,
+        "lat": 37.046165,
+        "lon": -121.9597775,
+        "intensity": 2.7,
         "responses": 1
       },
       {
-        "lat": 36.487045,
-        "lon": -121.93381,
-        "intensity": 3.1,
+        "lat": 36.557649999999995,
+        "lon": -121.776405,
+        "intensity": 2.7,
         "responses": 1
       },
       {
-        "lat": 36.918949999999995,
-        "lon": -121.8492425,
+        "lat": 36.9822525,
+        "lon": -121.87076,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.01841,
+        "lon": -121.881465,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 36.9835525,
+        "lon": -122.0168075,
         "intensity": 2.2,
         "responses": 1
       },
@@ -1119,14 +1131,32 @@
         "responses": 1
       },
       {
-        "lat": 37.0377225,
-        "lon": -122.027355,
+        "lat": 36.974630000000005,
+        "lon": -122.02815749999999,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 36.755584999999996,
+        "lon": -121.739665,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 36.918949999999995,
+        "lon": -121.8492425,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 36.5408225,
+        "lon": -121.89956000000001,
         "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 36.21585,
-        "lon": -121.136525,
+        "lat": 36.6036,
+        "lon": -121.865125,
         "intensity": 2,
         "responses": 1
       },
@@ -1137,15 +1167,9 @@
         "responses": 1
       },
       {
-        "lat": 36.6571325,
-        "lon": -121.80839499999999,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 36.974630000000005,
-        "lon": -122.02815749999999,
-        "intensity": 2,
+        "lat": 37.0567,
+        "lon": -122.15083,
+        "intensity": 1,
         "responses": 1
       }
     ],
@@ -1215,19 +1239,50 @@
     "id": "us7000u727",
     "source": "usgs",
     "time": "2026-12-18T12:54:45.853000+00:00",
-    "updated": "2026-12-18T13:22:07.068000+00:00",
+    "updated": "2026-12-18T13:28:28.333000+00:00",
     "lat": 44.0264,
     "lon": 147.6085,
     "depth_km": 79.744,
     "magnitude": 7.1,
     "mag_type": "mww",
     "place": "75 km ENE of Shikotan, Russia",
-    "cdi": null,
+    "cdi": 6.8,
     "mmi": 6.622,
-    "felt_reports": 0,
+    "felt_reports": 7,
     "tsunami_flag": true,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 43.330470000000005,
+        "lon": 145.57531,
+        "intensity": 6.8,
+        "responses": 1
+      },
+      {
+        "lat": 35.692445,
+        "lon": 139.800815,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 43.0506175,
+        "lon": 141.36221749999999,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 44.09652,
+        "lon": 145.0198475,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 34.7398825,
+        "lon": 137.69247000000001,
+        "intensity": 2.2,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
@@ -1260,6 +1315,58 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398252.html",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/398257.html",
+    "source": "csn",
+    "time": "2026-12-18T13:13:04+00:00",
+    "updated": "2026-12-18T13:13:04+00:00",
+    "lat": -31.89,
+    "lon": -69.68,
+    "depth_km": 174.0,
+    "magnitude": 2.7,
+    "mag_type": "MLv",
+    "place": "85 km al E de Mina Los Pelambres, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398257.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398257.html",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/398258.html",
+    "source": "csn",
+    "time": "2026-12-18T13:18:13+00:00",
+    "updated": "2026-12-18T13:18:13+00:00",
+    "lat": -21.1,
+    "lon": -69.02,
+    "depth_km": 118.0,
+    "magnitude": 2.9,
+    "mag_type": "MLv",
+    "place": "49 km al SO de Mina Collahuasi, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398258.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398258.html",
     "relevant": false,
     "keywords_matched": []
   }
