@@ -1383,7 +1383,7 @@
     "id": "us7000u727",
     "source": "usgs",
     "time": "2026-12-18T12:54:45.853000+00:00",
-    "updated": "2026-12-18T14:04:06.613000+00:00",
+    "updated": "2026-12-18T14:10:46.007000+00:00",
     "lat": 44.0264,
     "lon": 147.6085,
     "depth_km": 79.744,
@@ -1392,7 +1392,7 @@
     "place": "East of Hokkaido, Japan",
     "cdi": 4.1,
     "mmi": 6.622,
-    "felt_reports": 22,
+    "felt_reports": 25,
     "tsunami_flag": true,
     "dyfi_points": [
       {
@@ -1426,6 +1426,12 @@
         "responses": 1
       },
       {
+        "lat": 43.0596975,
+        "lon": 141.3377125,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
         "lat": 43.05966,
         "lon": 141.349995,
         "intensity": 3.4,
@@ -1450,26 +1456,20 @@
         "responses": 1
       },
       {
-        "lat": 43.041575,
-        "lon": 141.3744425,
-        "intensity": 2.7,
-        "responses": 1
-      },
-      {
         "lat": 43.068664999999996,
         "lon": 141.350045,
         "intensity": 2.7,
         "responses": 1
       },
       {
-        "lat": 36.30664,
-        "lon": 139.1789175,
-        "intensity": 2,
+        "lat": 43.041575,
+        "lon": 141.3744425,
+        "intensity": 2.7,
         "responses": 1
       },
       {
-        "lat": 35.8653575,
-        "lon": 139.9754275,
+        "lat": 36.082522499999996,
+        "lon": 140.0725775,
         "intensity": 2,
         "responses": 1
       },
@@ -1480,14 +1480,26 @@
         "responses": 1
       },
       {
+        "lat": 35.5828825,
+        "lon": 139.67001,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 35.70858,
         "lon": 139.62371000000002,
         "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 35.5828825,
-        "lon": 139.67001,
+        "lat": 36.30664,
+        "lon": 139.1789175,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 35.7096775,
+        "lon": 139.723175,
         "intensity": 2,
         "responses": 1
       },
@@ -1504,8 +1516,8 @@
         "responses": 1
       },
       {
-        "lat": 36.082522499999996,
-        "lon": 140.0725775,
+        "lat": 35.8653575,
+        "lon": 139.9754275,
         "intensity": 2,
         "responses": 1
       },
@@ -1634,19 +1646,56 @@
     "id": "us7000u72i",
     "source": "usgs",
     "time": "2026-12-18T13:33:35.131000+00:00",
-    "updated": "2026-12-18T14:03:20.040000+00:00",
+    "updated": "2026-12-18T14:14:29.887000+00:00",
     "lat": 32.3149,
     "lon": -104.152,
     "depth_km": 8.386,
     "magnitude": 3,
     "mag_type": "ml",
     "place": "6 km WNW of Loving, New Mexico",
-    "cdi": null,
+    "cdi": 2.9,
     "mmi": null,
-    "felt_reports": 0,
+    "felt_reports": 6,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 32.349865,
+        "lon": -104.197625,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 32.28608,
+        "lon": -104.1026125,
+        "intensity": 2.9,
+        "responses": 1
+      },
+      {
+        "lat": 32.340975,
+        "lon": -104.218955,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 32.413205,
+        "lon": -104.2289675,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 32.422225,
+        "lon": -104.2288925,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 32.44935,
+        "lon": -104.2393,
+        "intensity": 1,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
