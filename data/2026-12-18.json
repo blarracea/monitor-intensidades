@@ -1077,5 +1077,50 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ew1797598180",
     "relevant": false,
     "keywords_matched": []
+  },
+  {
+    "id": "nc75480136",
+    "source": "usgs",
+    "time": "2026-12-18T12:49:37.390000+00:00",
+    "updated": "2026-12-18T12:55:00.536000+00:00",
+    "lat": 35.9936676025391,
+    "lon": -121.477668762207,
+    "depth_km": 8.10999965667725,
+    "magnitude": 4.29,
+    "mag_type": "ml",
+    "place": "9 km ESE of Lopez Point, CA",
+    "cdi": 2,
+    "mmi": null,
+    "felt_reports": 3,
+    "tsunami_flag": false,
+    "dyfi_points": [
+      {
+        "lat": 36.178155000000004,
+        "lon": -121.693375,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 36.539275,
+        "lon": -121.74318,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 36.68406,
+        "lon": -121.7967925,
+        "intensity": 2,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480136",
+    "relevant": false,
+    "keywords_matched": []
   }
 ]
