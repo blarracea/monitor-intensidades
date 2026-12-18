@@ -2011,7 +2011,7 @@
     "id": "nc75480151",
     "source": "usgs",
     "time": "2026-12-18T13:39:45.620000+00:00",
-    "updated": "2026-12-18T19:04:23.165000+00:00",
+    "updated": "2026-12-18T19:43:10.049000+00:00",
     "lat": 35.9953346252441,
     "lon": -121.475166320801,
     "depth_km": 7.59000015258789,
@@ -2020,7 +2020,7 @@
     "place": "9 km ESE of Lopez Point, CA",
     "cdi": 2.5,
     "mmi": null,
-    "felt_reports": 8,
+    "felt_reports": 9,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -2030,26 +2030,32 @@
         "responses": 1
       },
       {
-        "lat": 36.594902499999996,
-        "lon": -121.8987925,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 36.9642275,
-        "lon": -121.8710275,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
         "lat": 35.575185000000005,
         "lon": -121.096315,
         "intensity": 2,
         "responses": 1
       },
       {
+        "lat": 36.594902499999996,
+        "lon": -121.8987925,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 36.5485225,
         "lon": -121.765375,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 36.6839475,
+        "lon": -121.7856,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 36.9642275,
+        "lon": -121.8710275,
         "intensity": 2,
         "responses": 1
       }
