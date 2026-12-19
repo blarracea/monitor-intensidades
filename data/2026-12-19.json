@@ -4036,7 +4036,7 @@
     "id": "ci41592224",
     "source": "usgs",
     "time": "2026-12-19T11:34:04.310000+00:00",
-    "updated": "2026-12-19T18:24:56.230000+00:00",
+    "updated": "2026-12-19T22:10:56.945000+00:00",
     "lat": 33.59633,
     "lon": -118.36133,
     "depth_km": 1.9,
@@ -4045,7 +4045,7 @@
     "place": "17 km S of Rancho Palos Verdes, CA",
     "cdi": 3.1,
     "mmi": null,
-    "felt_reports": 18,
+    "felt_reports": 20,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -4067,20 +4067,26 @@
         "responses": 2
       },
       {
-        "lat": 33.7346925,
-        "lon": -118.3007725,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
         "lat": 33.7457,
         "lon": -118.09582,
         "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 34.16388,
-        "lon": -118.61106749999999,
+        "lat": 33.7346925,
+        "lon": -118.3007725,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.797695,
+        "lon": -118.312525,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.8149,
+        "lon": -118.388415,
         "intensity": 2,
         "responses": 1
       },
@@ -4091,14 +4097,20 @@
         "responses": 2
       },
       {
-        "lat": 33.8149,
-        "lon": -118.388415,
+        "lat": 33.6833125,
+        "lon": -118.0087225,
         "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 33.6833125,
-        "lon": -118.0087225,
+        "lat": 34.16388,
+        "lon": -118.61106749999999,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.860105,
+        "lon": -118.37834,
         "intensity": 2,
         "responses": 1
       },
@@ -4106,6 +4118,12 @@
         "lat": 33.7257875,
         "lon": -118.289845,
         "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 34.030285,
+        "lon": -118.478565,
+        "intensity": 1,
         "responses": 1
       },
       {
@@ -4117,12 +4135,6 @@
       {
         "lat": 33.82676,
         "lon": -118.1076575,
-        "intensity": 1,
-        "responses": 1
-      },
-      {
-        "lat": 34.030285,
-        "lon": -118.478565,
         "intensity": 1,
         "responses": 1
       }
@@ -5752,19 +5764,50 @@
     "id": "us7000u7bn",
     "source": "usgs",
     "time": "2026-12-19T21:36:22.332000+00:00",
-    "updated": "2026-12-19T22:09:39.781000+00:00",
+    "updated": "2026-12-19T22:13:33.240000+00:00",
     "lat": 38.91,
     "lon": 43.7259,
     "depth_km": 10,
     "magnitude": 5.8,
     "mag_type": "mww",
     "place": "34 km ESE of Erciş, Turkey",
-    "cdi": null,
+    "cdi": 4.1,
     "mmi": 7.962,
-    "felt_reports": 0,
+    "felt_reports": 5,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 40.177075,
+        "lon": 44.571282499999995,
+        "intensity": 4.1,
+        "responses": 1
+      },
+      {
+        "lat": 39.392395,
+        "lon": 44.390325000000004,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 40.1767925,
+        "lon": 44.5008125,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 40.81636,
+        "lon": 44.484195,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 40.1768425,
+        "lon": 44.5125575,
+        "intensity": 2.2,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
@@ -5778,13 +5821,39 @@
     "id": "us7000u7bp",
     "source": "usgs",
     "time": "2026-12-19T21:39:26.150000+00:00",
-    "updated": "2026-12-19T22:08:31.040000+00:00",
+    "updated": "2026-12-19T22:13:44.164000+00:00",
     "lat": 18.0573,
     "lon": -66.7483,
     "depth_km": 22.978,
     "magnitude": 3.7,
     "mag_type": "ml",
     "place": "0 km SSE of Santo Domingo, Puerto Rico",
+    "cdi": null,
+    "mmi": 3.395,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bp",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "hv75086972",
+    "source": "usgs",
+    "time": "2026-12-19T22:08:29.060000+00:00",
+    "updated": "2026-12-19T22:12:03.390000+00:00",
+    "lat": 19.16233253479,
+    "lon": -155.460662841797,
+    "depth_km": 31.5900001525879,
+    "magnitude": 2.58,
+    "mag_type": "ml",
+    "place": "4 km SSE of Pāhala, Hawaii",
     "cdi": null,
     "mmi": null,
     "felt_reports": 0,
@@ -5796,7 +5865,7 @@
     "usgs_url": null,
     "gfz_url": null,
     "ptwc_url": null,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bp",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75086972",
     "relevant": false,
     "keywords_matched": []
   }
