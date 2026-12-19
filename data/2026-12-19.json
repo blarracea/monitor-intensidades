@@ -4431,16 +4431,42 @@
     "mmi": null,
     "felt_reports": null,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
-    "senapred_url": null,
+    "dyfi_points": [
+      {
+        "lat": -32.4496375,
+        "lon": -71.2316695,
+        "intensity": 3,
+        "responses": null,
+        "comuna": "La Ligua",
+        "region": "Valparaíso"
+      },
+      {
+        "lat": -32.5528294,
+        "lon": -71.4588181,
+        "intensity": 2,
+        "responses": null,
+        "comuna": "Zapallar",
+        "region": "Valparaíso"
+      },
+      {
+        "lat": -33.0246,
+        "lon": -71.5518,
+        "intensity": 2,
+        "responses": null,
+        "comuna": "Viña del Mar",
+        "region": "Valparaíso"
+      }
+    ],
+    "intensity_source": "csn",
+    "senapred_url": "https://senapred.cl/evento/sismo-de-menor-intensidad-en-la-region-de-valparaiso-2026-12-19-11-45-53",
     "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398431.html",
     "usgs_url": null,
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398431.html",
     "relevant": false,
-    "keywords_matched": []
+    "keywords_matched": [],
+    "senapred_match_time": "2026-12-19T11:45:53-03:00"
   },
   {
     "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/398437.html",
@@ -5509,6 +5535,32 @@
     "keywords_matched": []
   },
   {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/398488.html",
+    "source": "csn",
+    "time": "2026-12-19T20:01:31+00:00",
+    "updated": "2026-12-19T20:01:31+00:00",
+    "lat": -21.79,
+    "lon": -68.75,
+    "depth_km": 107.0,
+    "magnitude": 2.6,
+    "mag_type": "MLv",
+    "place": "78 km al N de Calama, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398488.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398488.html",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
     "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/398489.html",
     "source": "csn",
     "time": "2026-12-19T20:06:08+00:00",
@@ -5557,6 +5609,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bd",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/398490.html",
+    "source": "csn",
+    "time": "2026-12-19T20:14:09+00:00",
+    "updated": "2026-12-19T20:14:09+00:00",
+    "lat": -23.74,
+    "lon": -67.3,
+    "depth_km": 239.0,
+    "magnitude": 2.7,
+    "mag_type": "MLv",
+    "place": "62 km al E de Socaire, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398490.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398490.html",
     "relevant": false,
     "keywords_matched": []
   }
