@@ -637,19 +637,32 @@
     "id": "uw714150352",
     "source": "usgs",
     "time": "2026-12-19T09:20:29.650000+00:00",
-    "updated": "2026-12-19T09:22:41.110000+00:00",
+    "updated": "2026-12-19T10:18:41.915000+00:00",
     "lat": 47.8068351745605,
     "lon": -122.781997680664,
     "depth_km": 19.8600006103516,
     "magnitude": 2.74030804634094,
     "mag_type": "ml",
     "place": "7 km ESE of Quilcene, Washington",
-    "cdi": null,
+    "cdi": 2.2,
     "mmi": null,
-    "felt_reports": 0,
+    "felt_reports": 3,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 48.4330825,
+        "lon": -123.35825249999999,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 47.6653625,
+        "lon": -122.10091,
+        "intensity": 2.2,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
