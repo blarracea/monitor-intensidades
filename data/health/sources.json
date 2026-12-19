@@ -1,1 +1,6 @@
-{}
+{
+  "gfz": {
+    "failures": 1,
+    "last_error": "ConnectionError: HTTPSConnectionPool(host='geofon.gfz-potsdam.de', port=443): Max retries exceeded with url: /fdsnws/event/1/query?starttime=2026-12-15T16%3A05%3A46&endtime=2026-12-19T16%3A05%3A46&minmagnitude=2.5&format=text&orderby=time (Caused by NewConnectionError(\"HTTPSConnection(host='geofon.gfz-potsdam.de', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+  }
+}
