@@ -352,6 +352,24 @@ def enforce_single_report_owner(events):
     return stripped
 
 
+def _stored_report_owners(events):
+    """
+    Sismos ya guardados (mismos dias que los de esta corrida, mas el anterior y el siguiente) que tienen
+    un reporte de SENAPRED: {url: [evento, ...]}. Hace falta porque el dueno de un reporte puede no venir en
+    la corrida actual (salio de la portada del CSN), y sin mirarlo otro sismo se quedaba con su reporte.
+    """
+    dates = set()
+    for event in events:
+        day = datetime.fromisoformat(event["time"]).date()
+        dates.update((day + timedelta(days=offset)).isoformat() for offset in (-1, 0, 1))
+    owners = {}
+    for date_str in sorted(dates):
+        for stored in storage.load_day(date_str):
+            if stored.get("intensity_source") == "csn" and stored.get("senapred_url"):
+                owners.setdefault(stored["senapred_url"], []).append(stored)
+    return owners
+
+
 def enrich_with_senapred_archive(events):
     """
     Segunda pasada de intensidad para sismos chilenos sin resolver todavia
@@ -377,6 +395,7 @@ def enrich_with_senapred_archive(events):
     # (por el link directo del CSN o por un match anterior de esta pasada),
     # no se le puede pegar a un segundo.
     claimed_urls = {e["senapred_url"] for e in events if e.get("senapred_url")}
+    stored_owners = _stored_report_owners(pending)
 
     for event in pending:
         usgs_time = datetime.fromisoformat(event["time"])
@@ -395,6 +414,8 @@ def enrich_with_senapred_archive(events):
         for candidate in nearby:
             if candidate["url"] in claimed_urls:
                 continue
+            if any(o["id"] != event["id"] for o in stored_owners.get(candidate["url"], [])):
+                continue  # otro sismo ya guardado es el dueno de ese reporte
             try:
                 report = csn.fetch_senapred_report(candidate["url"])
             except Exception as exc:
@@ -517,11 +538,17 @@ def preserve_existing_csn_data(events):
         if previous and previous.get("intensity_source") == "csn":
             pending.append((event, previous))
     pending.sort(key=lambda pair: pair[1].get("senapred_match_time") is not None)
+    stored_owners = _stored_report_owners([event for event, _ in pending])
 
     for event, previous in pending:
         match_time = previous.get("senapred_match_time")
         if previous.get("senapred_url") in claimed:
             continue  # otro sismo ya es el dueno de ese reporte
+        if match_time is not None and any(
+            o["id"] != event["id"] and not o.get("senapred_match_time")
+            for o in stored_owners.get(previous.get("senapred_url"), [])
+        ):
+            continue  # match adivinado de un reporte que el CSN enlazo directo a otro sismo
         if match_time is not None:
             event_time = datetime.fromisoformat(event["time"])
             if not _report_time_is_plausible(_report_lag_minutes(event_time, datetime.fromisoformat(match_time))):
