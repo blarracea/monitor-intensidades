@@ -29,22 +29,22 @@
     "id": "us7000u7cg",
     "source": "usgs",
     "time": "2026-12-20T00:32:44.682000+00:00",
-    "updated": "2026-12-20T01:24:58.839000+00:00",
+    "updated": "2026-12-20T02:26:14.495000+00:00",
     "lat": 19.8674,
     "lon": -76.6138,
     "depth_km": 10,
     "magnitude": 4.8,
     "mag_type": "mww",
     "place": "43 km S of Guisa, Cuba",
-    "cdi": 2.2,
+    "cdi": 3.8,
     "mmi": null,
-    "felt_reports": 3,
+    "felt_reports": 5,
     "tsunami_flag": false,
     "dyfi_points": [
       {
-        "lat": 19.9368725,
-        "lon": -75.1098875,
-        "intensity": 2.2,
+        "lat": 20.0253875,
+        "lon": -75.817465,
+        "intensity": 3.8,
         "responses": 1
       },
       {
@@ -54,8 +54,20 @@
         "responses": 1
       },
       {
+        "lat": 19.9368725,
+        "lon": -75.1098875,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
         "lat": 20.32825,
         "lon": -76.47994249999999,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 20.956455,
+        "lon": -75.72623,
         "intensity": 2,
         "responses": 1
       }
