@@ -145,3 +145,40 @@ class PuntosDeIntensidad(unittest.TestCase):
         self.assertEqual(collect._max_intensity_distance_km(3.0), 360)
         self.assertEqual(collect._max_intensity_distance_km(9.0), 700)
         self.assertEqual(collect._max_intensity_distance_km(None), 700)
+
+
+class DuenoYaGuardado(unittest.TestCase):
+    """19-12-2026, Pichidangui: el M3.0 de las 11:45 se quedo con el reporte del M4.3 de las 11:38."""
+
+    url = "https://senapred.test/pichidangui"
+
+    def big(self):
+        return event(id="csn:m43", magnitude=4.3, intensity_source="csn", senapred_url=self.url, dyfi_points=[point()])
+
+    def small(self, **extra):
+        return event(id="csn:m30", minutes=7, magnitude=3.0, **extra)
+
+    def test_se_lee_la_magnitud_sin_el_de(self):
+        for text, expected in [("la magnitud del sismo fue 4.3 y se localizó", 4.3), ("La magnitud del sismo fue de 4.6.", 4.6),
+                               ("la magnitud del sismo fue de 5,1", 5.1), ("sin dato", None)]:
+            with self.subTest(text=text):
+                self.assertEqual(collect.csn._parse_magnitude_sentence(text), expected)
+
+    def test_no_toma_el_reporte_de_un_sismo_guardado(self):
+        e = self.small()
+        candidate = {"url": self.url, "local_time": T0 + timedelta(minutes=8)}
+        report = {"magnitude": None, "points": [{"comuna": "Coquimbo", "region": "Coquimbo", "intensity": 4}]}
+        with mock.patch.object(collect.csn, "fetch_senapred_seismic_events", return_value=[candidate]), \
+             mock.patch.object(collect.csn, "fetch_senapred_report", return_value=report), \
+             mock.patch.object(collect.comuna_coords, "get_coords", return_value=COQUIMBO), \
+             mock.patch.object(collect.storage, "load_day", return_value=[self.big()]):
+            collect.enrich_with_senapred_archive([e])
+        self.assertIsNone(e["intensity_source"])
+
+    def test_no_conserva_un_match_adivinado_de_reporte_ajeno(self):
+        e = self.small()
+        wrong = self.small(intensity_source="csn", senapred_url=self.url, dyfi_points=[point()],
+                           senapred_match_time=(T0 + timedelta(minutes=8)).isoformat())
+        with mock.patch.object(collect.storage, "load_day", return_value=[self.big(), wrong]):
+            collect.preserve_existing_csn_data([e])
+        self.assertIsNone(e["intensity_source"])

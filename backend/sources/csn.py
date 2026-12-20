@@ -264,8 +264,9 @@ def _fetch_senapred_text(senapred_url):
 
 
 def _parse_magnitude_sentence(text):
-    match = re.search(r"magnitud del sismo fue de\s+([\d.]+)", text, re.IGNORECASE)
-    return float(match.group(1)) if match else None
+    # SENAPRED escribe "fue de 4.6" o a veces "fue 4.3" (sin el "de").
+    match = re.search(r"magnitud del sismo fue(?:\s+de)?\s+(\d+(?:[.,]\d+)?)", text, re.IGNORECASE)
+    return float(match.group(1).replace(",", ".")) if match else None
 
 
 def _parse_intensity_text(text):
