@@ -5900,7 +5900,7 @@
     "id": "us7000u7bn",
     "source": "usgs",
     "time": "2026-12-19T21:36:22.332000+00:00",
-    "updated": "2026-12-20T02:14:13.584000+00:00",
+    "updated": "2026-12-20T04:55:18.186000+00:00",
     "lat": 38.91,
     "lon": 43.7259,
     "depth_km": 10,
@@ -5909,7 +5909,7 @@
     "place": "34 km ESE of Erciş, Turkey",
     "cdi": 4.2,
     "mmi": 7.962,
-    "felt_reports": 10,
+    "felt_reports": 12,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -5943,9 +5943,27 @@
         "responses": 1
       },
       {
+        "lat": 40.2041875,
+        "lon": 44.5946125,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 40.21288,
+        "lon": 44.5123,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
         "lat": 40.1768425,
         "lon": 44.5125575,
         "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 38.08016,
+        "lon": 46.29413,
+        "intensity": 2,
         "responses": 1
       }
     ],
