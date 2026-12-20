@@ -923,13 +923,16 @@
       });
       renderMapLayers();
       renderRecentList();
+      // La lista abierta era del periodo anterior: se cierra.
+      document.querySelector(".report-picker")?.classList.add("hidden");
+      document.querySelector(".report-cta-btn")?.setAttribute("aria-expanded", "false");
     });
   });
 
   // --- Boton "Reporta un sismo" (abajo a la derecha del mapa) ---
   // Abre una lista corta de los sismos mas recientes que admiten respuesta; al elegir uno se muestra
   // su detalle y se baja hasta el formulario "¿Lo sentiste?". Sigue la misma regla del mapa (reporte de SENAPRED o M5,0+), sin los filtros que elija quien
-  // visita, y mira los ultimos 7 dias (el plazo para responder).
+  // visita, y mira el periodo elegido arriba del mapa (24 h o 7 dias; 7 dias es ademas el plazo para responder).
   const REPORT_PICKER_MAX = 8;
   const reportControl = L.control({ position: "bottomright" });
   reportControl.onAdd = () => {
@@ -953,7 +956,8 @@
       button.setAttribute("aria-expanded", String(open));
     };
     const fill = () => {
-      const oldest = Date.now() - REPORT_WINDOW_HOURS * 3600 * 1000;
+      const windowHours = Math.min(REPORT_WINDOW_HOURS, rangeHours);
+      const oldest = Date.now() - windowHours * 3600 * 1000;
       const recent = lastAllEvents
         .filter((event) => SismosApp.reports.isReportable(event) && isOnMap(event) && new Date(event.time).getTime() >= oldest)
         .sort((a, b) => new Date(b.time) - new Date(a.time))
@@ -965,7 +969,7 @@
                 `<li><button type="button" data-idx="${idx}"><span class="mag-badge">M${_escapeHtmlDetail(fmtMag(event.magnitude))}</span> ${_escapeHtmlDetail(event.place || "-")}<small>${_escapeHtmlDetail(SismosApp.formatChileDateTime24(new Date(event.time)))}</small></button></li>`
             )
             .join("")
-        : '<li class="report-picker-empty">En los últimos 7 días no hay sismos con reporte de SENAPRED ni de magnitud 5,0 o más.</li>';
+        : `<li class="report-picker-empty">${windowHours >= 168 ? "En los últimos 7 días" : "En las últimas 24 horas"} no hay sismos con reporte de SENAPRED ni de magnitud 5,0 o más.</li>`;
       list.querySelectorAll("button[data-idx]").forEach((item) => {
         item.addEventListener("click", () => {
           setOpen(false);
