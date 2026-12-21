@@ -6298,19 +6298,32 @@
     "id": "us7000u7bx",
     "source": "usgs",
     "time": "2026-12-19T22:17:53.262000+00:00",
-    "updated": "2026-12-19T23:03:00.040000+00:00",
+    "updated": "2026-12-21T00:39:24.499000+00:00",
     "lat": -18.1242,
     "lon": 167.9554,
     "depth_km": 35,
     "magnitude": 4.7,
     "mag_type": "mb",
     "place": "57 km SW of Port-Vila, Vanuatu",
-    "cdi": null,
+    "cdi": 2,
     "mmi": null,
-    "felt_reports": 0,
+    "felt_reports": 2,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": -17.731279999999998,
+        "lon": 168.307965,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": -17.76687,
+        "lon": 168.26972999999998,
+        "intensity": 2,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
