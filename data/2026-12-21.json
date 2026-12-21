@@ -3251,18 +3251,18 @@
   {
     "id": "aka2026zfirrz",
     "source": "usgs",
-    "time": "2026-12-21T19:27:29.882000+00:00",
-    "updated": "2026-12-21T19:35:09.411000+00:00",
-    "lat": 58.518,
-    "lon": -137.779,
-    "depth_km": 4.1,
-    "magnitude": 4.1,
+    "time": "2026-12-21T19:27:30.133000+00:00",
+    "updated": "2026-12-21T19:38:31.040000+00:00",
+    "lat": 58.535,
+    "lon": -137.787,
+    "depth_km": 5,
+    "magnitude": 4.2,
     "mag_type": "ml",
-    "place": "91 km WNW of Elfin Cove, Alaska",
+    "place": "92 km WNW of Elfin Cove, Alaska",
     "cdi": 3.1,
     "mmi": 3.623,
     "felt_reports": 5,
-    "tsunami_flag": false,
+    "tsunami_flag": true,
     "dyfi_points": [
       {
         "lat": 58.418375,
@@ -3294,9 +3294,9 @@
     "csn_informe_url": null,
     "usgs_url": null,
     "gfz_url": null,
-    "ptwc_url": null,
+    "ptwc_url": "https://www.tsunami.gov/events/PAAQ/2026/12/21/tqeu1s/1/WEAK53/WEAK53.txt",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfirrz",
-    "relevant": false,
+    "relevant": true,
     "keywords_matched": []
   }
 ]
