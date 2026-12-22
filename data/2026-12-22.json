@@ -2844,19 +2844,98 @@
     "id": "nc75482091",
     "source": "usgs",
     "time": "2026-12-22T19:56:35.810000+00:00",
-    "updated": "2026-12-22T20:05:16.690000+00:00",
+    "updated": "2026-12-22T20:12:38.343000+00:00",
     "lat": 37.7958335876465,
     "lon": -121.949333190918,
     "depth_km": 7.73999977111816,
     "magnitude": 2.65,
     "mag_type": "md",
     "place": "3 km NE of San Ramon, CA",
-    "cdi": null,
+    "cdi": 2.7,
     "mmi": null,
-    "felt_reports": 0,
+    "felt_reports": 17,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 37.767545,
+        "lon": -121.995165,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 37.76684,
+        "lon": -121.9157,
+        "intensity": 2.9,
+        "responses": 1
+      },
+      {
+        "lat": 37.812605,
+        "lon": -121.99456,
+        "intensity": 2.8,
+        "responses": 3
+      },
+      {
+        "lat": 37.803495,
+        "lon": -121.9833225,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 37.821712500000004,
+        "lon": -122.0057975,
+        "intensity": 2.4,
+        "responses": 2
+      },
+      {
+        "lat": 37.794385,
+        "lon": -121.97209000000001,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.812205,
+        "lon": -121.9491225,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.794285,
+        "lon": -121.9607325,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.812505,
+        "lon": -121.9832,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.87616,
+        "lon": -122.050545,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.7764575,
+        "lon": -121.9836925,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.785070000000005,
+        "lon": -121.93815000000001,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.7758525,
+        "lon": -121.91557,
+        "intensity": 2,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
