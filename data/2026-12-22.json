@@ -2976,21 +2976,57 @@
     "id": "nc75482091",
     "source": "usgs",
     "time": "2026-12-22T19:56:35.810000+00:00",
-    "updated": "2026-12-22T23:28:33.541000+00:00",
+    "updated": "2026-12-22T23:33:10.470000+00:00",
     "lat": 37.7958335876465,
     "lon": -121.949333190918,
     "depth_km": 7.73999977111816,
     "magnitude": 2.65,
     "mag_type": "md",
     "place": "3 km NE of San Ramon, CA",
-    "cdi": 3.1,
+    "cdi": 3.8,
     "mmi": null,
-    "felt_reports": 31,
+    "felt_reports": 68,
     "tsunami_flag": false,
     "dyfi_points": [
       {
-        "lat": 37.72114,
-        "lon": -121.84829,
+        "lat": 37.758335,
+        "lon": -121.97259,
+        "intensity": 3.8,
+        "responses": 1
+      },
+      {
+        "lat": 37.802885,
+        "lon": -121.915175,
+        "intensity": 3.6,
+        "responses": 2
+      },
+      {
+        "lat": 37.821417499999995,
+        "lon": -121.97171499999999,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 37.793875,
+        "lon": -121.9153075,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 37.776362500000005,
+        "lon": -121.97233750000001,
+        "intensity": 3.3,
+        "responses": 3
+      },
+      {
+        "lat": 37.812605,
+        "lon": -121.99456,
+        "intensity": 3.2,
+        "responses": 4
+      },
+      {
+        "lat": 37.766735,
+        "lon": -121.90435,
         "intensity": 3.1,
         "responses": 1
       },
@@ -3007,16 +3043,16 @@
         "responses": 1
       },
       {
-        "lat": 37.820805,
-        "lon": -121.9035525,
+        "lat": 37.72114,
+        "lon": -121.84829,
         "intensity": 3.1,
         "responses": 1
       },
       {
-        "lat": 37.812605,
-        "lon": -121.99456,
-        "intensity": 2.8,
-        "responses": 3
+        "lat": 37.794385,
+        "lon": -121.97209000000001,
+        "intensity": 2.9,
+        "responses": 2
       },
       {
         "lat": 37.76684,
@@ -3025,8 +3061,38 @@
         "responses": 2
       },
       {
+        "lat": 37.947972500000006,
+        "lon": -122.01548,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 37.6961,
+        "lon": -122.075535,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
         "lat": 37.803495,
         "lon": -121.9833225,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 37.84064,
+        "lon": -122.1191925,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 37.712875,
+        "lon": -121.927835,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 37.812795,
+        "lon": -122.01728,
         "intensity": 2.7,
         "responses": 1
       },
@@ -3037,32 +3103,26 @@
         "responses": 1
       },
       {
+        "lat": 37.8302325,
+        "lon": -121.948865,
+        "intensity": 2.7,
+        "responses": 2
+      },
+      {
+        "lat": 37.785070000000005,
+        "lon": -121.93815000000001,
+        "intensity": 2.5,
+        "responses": 3
+      },
+      {
         "lat": 37.821712500000004,
         "lon": -122.0057975,
         "intensity": 2.4,
         "responses": 2
       },
       {
-        "lat": 37.8302325,
-        "lon": -121.948865,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 37.794385,
-        "lon": -121.97209000000001,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
         "lat": 37.7764575,
         "lon": -121.9836925,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 37.812205,
-        "lon": -121.9491225,
         "intensity": 2.2,
         "responses": 1
       },
@@ -3079,8 +3139,20 @@
         "responses": 1
       },
       {
-        "lat": 37.812505,
-        "lon": -121.9832,
+        "lat": 37.93942,
+        "lon": -122.072495,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.812205,
+        "lon": -121.9491225,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.992935,
+        "lon": -122.0034875,
         "intensity": 2.2,
         "responses": 1
       },
@@ -3091,20 +3163,26 @@
         "responses": 1
       },
       {
-        "lat": 37.74871,
-        "lon": -121.90462,
-        "intensity": 2,
+        "lat": 37.5510625,
+        "lon": -121.97543999999999,
+        "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 37.785070000000005,
-        "lon": -121.93815000000001,
-        "intensity": 2,
+        "lat": 37.903285,
+        "lon": -122.0615725,
+        "intensity": 2.2,
         "responses": 1
       },
       {
         "lat": 37.7758525,
         "lon": -121.91557,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.9031925,
+        "lon": -122.0501975,
         "intensity": 2,
         "responses": 1
       },
@@ -3117,6 +3195,18 @@
       {
         "lat": 37.767250000000004,
         "lon": -121.96110999999999,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.74871,
+        "lon": -121.90462,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.88517,
+        "lon": -122.05043,
         "intensity": 2,
         "responses": 1
       },
@@ -3146,7 +3236,7 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482091",
-    "relevant": false,
+    "relevant": true,
     "keywords_matched": []
   },
   {
@@ -3407,7 +3497,7 @@
     "id": "nc75482216",
     "source": "usgs",
     "time": "2026-12-22T23:23:33.440000+00:00",
-    "updated": "2026-12-22T23:30:26.486000+00:00",
+    "updated": "2026-12-22T23:32:23.440000+00:00",
     "lat": 37.7931671142578,
     "lon": -121.953330993652,
     "depth_km": 9.14000034332275,
@@ -3415,7 +3505,7 @@
     "mag_type": "ml",
     "place": "3 km NE of San Ramon, CA",
     "cdi": null,
-    "mmi": 3.57,
+    "mmi": 3.752,
     "felt_reports": 0,
     "tsunami_flag": false,
     "dyfi_points": [],
