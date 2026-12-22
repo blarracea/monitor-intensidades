@@ -2627,7 +2627,7 @@
     "id": "us7000u7x6",
     "source": "usgs",
     "time": "2026-12-22T16:32:35.699000+00:00",
-    "updated": "2026-12-22T19:36:42.647000+00:00",
+    "updated": "2026-12-22T20:23:51.301000+00:00",
     "lat": 37.0406,
     "lon": -3.8537,
     "depth_km": 7.412,
@@ -2636,7 +2636,7 @@
     "place": "2 km WNW of Agrón, Spain",
     "cdi": 3.8,
     "mmi": null,
-    "felt_reports": 12,
+    "felt_reports": 13,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -2652,14 +2652,14 @@
         "responses": 1
       },
       {
-        "lat": 36.7392175,
-        "lon": -4.0920575,
+        "lat": 36.830420000000004,
+        "lon": -3.9700025,
         "intensity": 3.8,
         "responses": 1
       },
       {
-        "lat": 36.830420000000004,
-        "lon": -3.9700025,
+        "lat": 36.7392175,
+        "lon": -4.0920575,
         "intensity": 3.8,
         "responses": 1
       },
@@ -2670,14 +2670,20 @@
         "responses": 1
       },
       {
-        "lat": 36.740375,
-        "lon": -3.957665,
+        "lat": 37.4617775,
+        "lon": -3.921565,
         "intensity": 3.1,
         "responses": 1
       },
       {
-        "lat": 37.4617775,
-        "lon": -3.921565,
+        "lat": 36.7332225,
+        "lon": -3.68879,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 36.740375,
+        "lon": -3.957665,
         "intensity": 3.1,
         "responses": 1
       },
@@ -2844,7 +2850,7 @@
     "id": "nc75482091",
     "source": "usgs",
     "time": "2026-12-22T19:56:35.810000+00:00",
-    "updated": "2026-12-22T20:19:17.939000+00:00",
+    "updated": "2026-12-22T20:25:25.795000+00:00",
     "lat": 37.7958335876465,
     "lon": -121.949333190918,
     "depth_km": 7.73999977111816,
@@ -2853,12 +2859,18 @@
     "place": "3 km NE of San Ramon, CA",
     "cdi": 2.7,
     "mmi": null,
-    "felt_reports": 17,
+    "felt_reports": 20,
     "tsunami_flag": false,
     "dyfi_points": [
       {
         "lat": 37.767545,
         "lon": -121.995165,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 37.785175,
+        "lon": -121.9495025,
         "intensity": 3.1,
         "responses": 1
       },
@@ -2881,26 +2893,20 @@
         "responses": 1
       },
       {
+        "lat": 37.776555,
+        "lon": -121.995045,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
         "lat": 37.821712500000004,
         "lon": -122.0057975,
         "intensity": 2.4,
         "responses": 2
       },
       {
-        "lat": 37.7764575,
-        "lon": -121.9836925,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 37.794285,
-        "lon": -121.9607325,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 37.794385,
-        "lon": -121.97209000000001,
+        "lat": 37.812205,
+        "lon": -121.9491225,
         "intensity": 2.2,
         "responses": 1
       },
@@ -2911,14 +2917,32 @@
         "responses": 1
       },
       {
+        "lat": 37.794385,
+        "lon": -121.97209000000001,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.7764575,
+        "lon": -121.9836925,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
         "lat": 37.87616,
         "lon": -122.050545,
         "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 37.812205,
-        "lon": -121.9491225,
+        "lat": 37.794285,
+        "lon": -121.9607325,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.811792499999996,
+        "lon": -121.903685,
         "intensity": 2.2,
         "responses": 1
       },
