@@ -2161,7 +2161,7 @@
     "id": "nc75482006",
     "source": "usgs",
     "time": "2026-12-22T12:58:27.010000+00:00",
-    "updated": "2026-12-22T13:27:22.093000+00:00",
+    "updated": "2026-12-22T14:32:20.040000+00:00",
     "lat": 40.6935005187988,
     "lon": -124.558334350586,
     "depth_km": 22.5300006866455,
@@ -2238,20 +2238,51 @@
   {
     "id": "aka2026zgurkd",
     "source": "usgs",
-    "time": "2026-12-22T14:26:53.631000+00:00",
-    "updated": "2026-12-22T14:30:34.164000+00:00",
-    "lat": 60.095,
-    "lon": -152.912,
-    "depth_km": 131.2,
-    "magnitude": 4,
+    "time": "2026-12-22T14:26:53.778000+00:00",
+    "updated": "2026-12-22T14:35:21.119000+00:00",
+    "lat": 60.108,
+    "lon": -152.927,
+    "depth_km": 128.8,
+    "magnitude": 4.1,
     "mag_type": "ml",
-    "place": "67 km WNW of Happy Valley, Alaska",
-    "cdi": null,
+    "place": "68 km WNW of Happy Valley, Alaska",
+    "cdi": 2.9,
     "mmi": null,
-    "felt_reports": 0,
+    "felt_reports": 5,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 59.6426225,
+        "lon": -151.5543225,
+        "intensity": 2.9,
+        "responses": 1
+      },
+      {
+        "lat": 60.3215375,
+        "lon": -151.2527925,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 59.6597775,
+        "lon": -151.4825875,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 60.555347499999996,
+        "lon": -151.27667250000002,
+        "intensity": 2.5,
+        "responses": 1
+      },
+      {
+        "lat": 59.7119125,
+        "lon": -151.3380075,
+        "intensity": 2.2,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
