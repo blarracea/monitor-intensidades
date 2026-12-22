@@ -3108,8 +3108,21 @@
     "mmi": null,
     "felt_reports": 2,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 43.21274,
+        "lon": -123.350865,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 44.622,
+        "lon": -124.052535,
+        "intensity": 1,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
