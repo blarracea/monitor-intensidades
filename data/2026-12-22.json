@@ -688,19 +688,116 @@
     "id": "ci41593248",
     "source": "usgs",
     "time": "2026-12-22T09:36:23.380000+00:00",
-    "updated": "2026-12-22T09:39:19.826000+00:00",
+    "updated": "2026-12-22T09:44:38.034000+00:00",
     "lat": 34.035,
     "lon": -117.597,
     "depth_km": 3.37,
     "magnitude": 3.08,
     "mag_type": "ml",
     "place": "3 km SE of Ontario, CA",
-    "cdi": null,
+    "cdi": 3.6,
     "mmi": 3.332,
-    "felt_reports": 0,
+    "felt_reports": 16,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 34.10974,
+        "lon": -117.62344,
+        "intensity": 4.1,
+        "responses": 1
+      },
+      {
+        "lat": 33.9566425,
+        "lon": -117.57903,
+        "intensity": 3.8,
+        "responses": 1
+      },
+      {
+        "lat": 34.0827425,
+        "lon": -117.6124025,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 33.92107,
+        "lon": -117.45978500000001,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 34.109207500000004,
+        "lon": -117.721015,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 33.975260000000006,
+        "lon": -117.438425,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 33.929685,
+        "lon": -117.55721,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 33.947955,
+        "lon": -117.503215,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.96571,
+        "lon": -117.568265,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 34.01117,
+        "lon": -117.48193,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.98289,
+        "lon": -117.7307725,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.91197,
+        "lon": -117.48137,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 34.0463875,
+        "lon": -117.66631,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.983594999999994,
+        "lon": -117.6008625,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.920665,
+        "lon": -117.55715000000001,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 34.0101925,
+        "lon": -117.68769,
+        "intensity": 2,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
