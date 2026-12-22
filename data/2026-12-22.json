@@ -2633,7 +2633,7 @@
     "id": "us7000u7x6",
     "source": "usgs",
     "time": "2026-12-22T16:32:35.699000+00:00",
-    "updated": "2026-12-22T20:41:38.402000+00:00",
+    "updated": "2026-12-22T20:47:39.930000+00:00",
     "lat": 37.0406,
     "lon": -3.8537,
     "depth_km": 7.412,
@@ -2642,13 +2642,19 @@
     "place": "2 km WNW of Agrón, Spain",
     "cdi": 3.8,
     "mmi": null,
-    "felt_reports": 14,
+    "felt_reports": 15,
     "tsunami_flag": false,
     "dyfi_points": [
       {
         "lat": 37.1933025,
         "lon": -3.62534,
         "intensity": 4.8,
+        "responses": 1
+      },
+      {
+        "lat": 36.708625,
+        "lon": -4.4274925,
+        "intensity": 3.8,
         "responses": 1
       },
       {
@@ -2664,21 +2670,9 @@
         "responses": 1
       },
       {
-        "lat": 36.708625,
-        "lon": -4.4274925,
-        "intensity": 3.8,
-        "responses": 1
-      },
-      {
         "lat": 36.71777,
         "lon": -4.4164674999999995,
         "intensity": 3.4,
-        "responses": 1
-      },
-      {
-        "lat": 36.7332225,
-        "lon": -3.68879,
-        "intensity": 3.1,
         "responses": 1
       },
       {
@@ -2688,8 +2682,20 @@
         "responses": 1
       },
       {
+        "lat": 36.7332225,
+        "lon": -3.68879,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
         "lat": 37.4617775,
         "lon": -3.921565,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 37.1753925,
+        "lon": -3.602665,
         "intensity": 3.1,
         "responses": 1
       },
