@@ -737,6 +737,32 @@
     "keywords_matched": []
   },
   {
+    "id": "av94561343",
+    "source": "usgs",
+    "time": "2026-12-22T08:43:49.400000+00:00",
+    "updated": "2026-12-22T23:20:50.100000+00:00",
+    "lat": 52.9151666666667,
+    "lon": -169.446333333333,
+    "depth_km": -0.46,
+    "magnitude": 2.65,
+    "mag_type": "ml",
+    "place": "39 km W of Nikolski, Alaska",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94561343",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
     "id": "us7000u7v5",
     "source": "usgs",
     "time": "2026-12-22T09:13:13.443000+00:00",
@@ -2639,7 +2665,7 @@
     "id": "us7000u7x6",
     "source": "usgs",
     "time": "2026-12-22T16:32:35.699000+00:00",
-    "updated": "2026-12-22T22:37:51.974000+00:00",
+    "updated": "2026-12-22T23:23:30.541000+00:00",
     "lat": 37.0406,
     "lon": -3.8537,
     "depth_km": 7.412,
@@ -2648,7 +2674,7 @@
     "place": "2 km WNW of Agrón, Spain",
     "cdi": 6.7,
     "mmi": null,
-    "felt_reports": 18,
+    "felt_reports": 19,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -2670,12 +2696,6 @@
         "responses": 1
       },
       {
-        "lat": 36.708625,
-        "lon": -4.4274925,
-        "intensity": 3.8,
-        "responses": 1
-      },
-      {
         "lat": 36.7392175,
         "lon": -4.0920575,
         "intensity": 3.8,
@@ -2688,20 +2708,26 @@
         "responses": 1
       },
       {
+        "lat": 36.708625,
+        "lon": -4.4274925,
+        "intensity": 3.8,
+        "responses": 1
+      },
+      {
         "lat": 36.71777,
         "lon": -4.4164674999999995,
         "intensity": 3.4,
         "responses": 1
       },
       {
-        "lat": 37.4617775,
-        "lon": -3.921565,
-        "intensity": 3.1,
+        "lat": 36.513025,
+        "lon": -4.88173,
+        "intensity": 3.4,
         "responses": 1
       },
       {
-        "lat": 36.740375,
-        "lon": -3.957665,
+        "lat": 37.1753925,
+        "lon": -3.602665,
         "intensity": 3.1,
         "responses": 1
       },
@@ -2712,8 +2738,14 @@
         "responses": 1
       },
       {
-        "lat": 37.1753925,
-        "lon": -3.602665,
+        "lat": 36.740375,
+        "lon": -3.957665,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 37.4617775,
+        "lon": -3.921565,
         "intensity": 3.1,
         "responses": 1
       },
