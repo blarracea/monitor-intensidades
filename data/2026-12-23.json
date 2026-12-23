@@ -2538,12 +2538,12 @@
     "source": "csn",
     "time": "2026-12-23T15:57:04+00:00",
     "updated": "2026-12-23T15:57:04+00:00",
-    "lat": -27.96,
-    "lon": -70.32,
-    "depth_km": 91.0,
-    "magnitude": 4.9,
+    "lat": -28.01,
+    "lon": -70.2,
+    "depth_km": 86.0,
+    "magnitude": 5.1,
     "mag_type": "MLv",
-    "place": "66 km al S de Copiapó, Chile",
+    "place": "73 km al S de Copiapó, Chile",
     "cdi": null,
     "mmi": null,
     "felt_reports": null,
@@ -2564,17 +2564,24 @@
         "responses": null,
         "comuna": "Tierra Amarilla",
         "region": "Atacama"
+      },
+      {
+        "lat": -28.5086484,
+        "lon": -71.0785719,
+        "intensity": 3,
+        "responses": null,
+        "comuna": "Freirina",
+        "region": "Atacama"
       }
     ],
     "intensity_source": "csn",
     "senapred_url": "https://senapred.cl/evento/sismo-de-mediana-intensidad-en-la-region-de-atacama-2026-12-23-13-01-09",
     "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399149.html",
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026zits",
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399149.html",
-    "relevant": false,
-    "keywords_matched": [],
-    "senapred_match_time": "2026-12-23T13:01:09-03:00"
+    "relevant": true,
+    "keywords_matched": []
   }
 ]
