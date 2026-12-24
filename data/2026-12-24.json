@@ -974,7 +974,7 @@
     "id": "nn00928521",
     "source": "usgs",
     "time": "2026-12-24T02:16:49.814000+00:00",
-    "updated": "2026-12-24T05:31:26.508000+00:00",
+    "updated": "2026-12-24T08:29:17.257000+00:00",
     "lat": 39.3,
     "lon": -119.0737,
     "depth_km": 7.1159,
@@ -983,21 +983,9 @@
     "place": "18 km SE of Silver Springs, Nevada",
     "cdi": 2.5,
     "mmi": 3.83,
-    "felt_reports": 9,
+    "felt_reports": 10,
     "tsunami_flag": false,
     "dyfi_points": [
-      {
-        "lat": 39.30994,
-        "lon": -119.209535,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 39.33695,
-        "lon": -119.2103875,
-        "intensity": 2.2,
-        "responses": 1
-      },
       {
         "lat": 39.3939525,
         "lon": -119.04962499999999,
@@ -1011,8 +999,26 @@
         "responses": 1
       },
       {
+        "lat": 39.33695,
+        "lon": -119.2103875,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 39.30994,
+        "lon": -119.209535,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
         "lat": 38.923355,
         "lon": -119.98177,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 39.33651,
+        "lon": -119.2335775,
         "intensity": 2,
         "responses": 1
       },
@@ -1023,8 +1029,8 @@
         "responses": 1
       },
       {
-        "lat": 39.33651,
-        "lon": -119.2335775,
+        "lat": 38.969525000000004,
+        "lon": -119.93754,
         "intensity": 2,
         "responses": 1
       }
@@ -2129,6 +2135,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkagwh",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/399272.html",
+    "source": "csn",
+    "time": "2026-12-24T08:22:07+00:00",
+    "updated": "2026-12-24T08:22:07+00:00",
+    "lat": -21.89,
+    "lon": -68.65,
+    "depth_km": 110.0,
+    "magnitude": 2.6,
+    "mag_type": "MLv",
+    "place": "71 km al NE de Calama, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399272.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399272.html",
     "relevant": false,
     "keywords_matched": []
   }
