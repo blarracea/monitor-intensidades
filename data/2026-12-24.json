@@ -156,7 +156,7 @@
     "id": "nc75483186",
     "source": "usgs",
     "time": "2026-12-24T00:35:54.960000+00:00",
-    "updated": "2026-12-24T17:51:05.975000+00:00",
+    "updated": "2026-12-24T18:18:07.221000+00:00",
     "lat": 38.8296661376953,
     "lon": -120.004165649414,
     "depth_km": 7.3600001335144,
@@ -165,9 +165,15 @@
     "place": "11 km S of South Lake Tahoe, CA",
     "cdi": 3.8,
     "mmi": null,
-    "felt_reports": 35,
+    "felt_reports": 36,
     "tsunami_flag": false,
     "dyfi_points": [
+      {
+        "lat": 38.942235,
+        "lon": -119.9479525,
+        "intensity": 3.8,
+        "responses": 1
+      },
       {
         "lat": 38.93206,
         "lon": -119.9936675,
@@ -175,9 +181,9 @@
         "responses": 1
       },
       {
-        "lat": 38.942235,
-        "lon": -119.9479525,
-        "intensity": 3.8,
+        "lat": 38.85136,
+        "lon": -120.02123499999999,
+        "intensity": 3.4,
         "responses": 1
       },
       {
@@ -187,20 +193,8 @@
         "responses": 2
       },
       {
-        "lat": 38.85136,
-        "lon": -120.02123499999999,
-        "intensity": 3.4,
-        "responses": 1
-      },
-      {
-        "lat": 38.80052,
-        "lon": -120.14999499999999,
-        "intensity": 3.1,
-        "responses": 1
-      },
-      {
-        "lat": 38.80839,
-        "lon": -120.103625,
+        "lat": 38.905355,
+        "lon": -119.9810125,
         "intensity": 3.1,
         "responses": 1
       },
@@ -211,16 +205,16 @@
         "responses": 1
       },
       {
-        "lat": 38.905355,
-        "lon": -119.9810125,
-        "intensity": 3.1,
-        "responses": 1
-      },
-      {
         "lat": 38.6806625,
         "lon": -120.03982500000001,
         "intensity": 3.1,
         "responses": 2
+      },
+      {
+        "lat": 38.8876525,
+        "lon": -120.0312425,
+        "intensity": 3.1,
+        "responses": 1
       },
       {
         "lat": 38.896945,
@@ -229,8 +223,14 @@
         "responses": 1
       },
       {
-        "lat": 38.8876525,
-        "lon": -120.0312425,
+        "lat": 38.80839,
+        "lon": -120.103625,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 38.80052,
+        "lon": -120.14999499999999,
         "intensity": 3.1,
         "responses": 1
       },
@@ -241,14 +241,20 @@
         "responses": 2
       },
       {
-        "lat": 38.914355,
-        "lon": -120.01859999999999,
+        "lat": 38.932355,
+        "lon": -119.982145,
         "intensity": 2.7,
         "responses": 1
       },
       {
-        "lat": 38.932355,
-        "lon": -119.982145,
+        "lat": 38.942525,
+        "lon": -119.93642750000001,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 38.914355,
+        "lon": -120.01859999999999,
         "intensity": 2.7,
         "responses": 1
       },
@@ -259,8 +265,8 @@
         "responses": 1
       },
       {
-        "lat": 38.923355,
-        "lon": -119.98177,
+        "lat": 38.905945,
+        "lon": -119.9579775,
         "intensity": 2.2,
         "responses": 1
       },
@@ -277,8 +283,8 @@
         "responses": 1
       },
       {
-        "lat": 38.905945,
-        "lon": -119.9579775,
+        "lat": 38.923355,
+        "lon": -119.98177,
         "intensity": 2.2,
         "responses": 1
       },
@@ -295,6 +301,18 @@
         "responses": 2
       },
       {
+        "lat": 38.86036,
+        "lon": -120.0208575,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 38.91406,
+        "lon": -120.00708,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 37.802885,
         "lon": -121.915175,
         "intensity": 2,
@@ -307,20 +325,8 @@
         "responses": 1
       },
       {
-        "lat": 38.91406,
-        "lon": -120.00708,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
         "lat": 38.85077,
         "lon": -119.998215,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 38.86036,
-        "lon": -120.0208575,
         "intensity": 2,
         "responses": 1
       }
@@ -2537,7 +2543,7 @@
     "id": "ci41379807",
     "source": "usgs",
     "time": "2026-12-24T12:48:29.850000+00:00",
-    "updated": "2026-12-24T16:36:54.791000+00:00",
+    "updated": "2026-12-24T18:16:25.489000+00:00",
     "lat": 33.56183,
     "lon": -118.34767,
     "depth_km": 2.05,
@@ -2546,18 +2552,18 @@
     "place": "20 km SSW of San Pedro, CA",
     "cdi": 2.7,
     "mmi": 1.747,
-    "felt_reports": 4,
+    "felt_reports": 5,
     "tsunami_flag": false,
     "dyfi_points": [
       {
-        "lat": 33.6833125,
-        "lon": -118.0087225,
+        "lat": 33.8007175,
+        "lon": -117.9884925,
         "intensity": 2.7,
         "responses": 1
       },
       {
-        "lat": 33.8007175,
-        "lon": -117.9884925,
+        "lat": 33.6833125,
+        "lon": -118.0087225,
         "intensity": 2.7,
         "responses": 1
       },
@@ -2571,6 +2577,12 @@
         "lat": 33.835077500000004,
         "lon": -118.183415,
         "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 33.806005,
+        "lon": -118.37747,
+        "intensity": 1,
         "responses": 1
       }
     ],
