@@ -3,7 +3,7 @@
     "id": "nc75483181",
     "source": "usgs",
     "time": "2026-12-24T00:29:31.880000+00:00",
-    "updated": "2026-12-24T05:56:47.667000+00:00",
+    "updated": "2026-12-24T15:38:29.718000+00:00",
     "lat": 37.7961654663086,
     "lon": -121.957832336426,
     "depth_km": 8.60999965667725,
@@ -12,7 +12,7 @@
     "place": "3 km NE of San Ramon, CA",
     "cdi": 2.7,
     "mmi": null,
-    "felt_reports": 29,
+    "felt_reports": 30,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -34,6 +34,12 @@
         "responses": 2
       },
       {
+        "lat": 37.7400125,
+        "lon": -121.93879,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
         "lat": 37.812605,
         "lon": -121.99456,
         "intensity": 2.7,
@@ -52,32 +58,14 @@
         "responses": 1
       },
       {
-        "lat": 37.7400125,
-        "lon": -121.93879,
-        "intensity": 2.7,
-        "responses": 1
-      },
-      {
         "lat": 37.776362500000005,
         "lon": -121.97233750000001,
         "intensity": 2.6,
         "responses": 2
       },
       {
-        "lat": 37.794485,
-        "lon": -121.9834475,
-        "intensity": 2.2,
-        "responses": 2
-      },
-      {
-        "lat": 37.9934,
-        "lon": -122.060425,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 37.749125,
-        "lon": -121.95001500000001,
+        "lat": 37.71277,
+        "lon": -121.9164925,
         "intensity": 2.2,
         "responses": 1
       },
@@ -88,9 +76,39 @@
         "responses": 1
       },
       {
-        "lat": 37.71277,
-        "lon": -121.9164925,
+        "lat": 37.794485,
+        "lon": -121.9834475,
         "intensity": 2.2,
+        "responses": 2
+      },
+      {
+        "lat": 37.749125,
+        "lon": -121.95001500000001,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.9934,
+        "lon": -122.060425,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.7577225,
+        "lon": -121.904485,
+        "intensity": 2,
+        "responses": 2
+      },
+      {
+        "lat": 37.793875,
+        "lon": -121.9153075,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.766945,
+        "lon": -121.927055,
+        "intensity": 2,
         "responses": 1
       },
       {
@@ -106,22 +124,10 @@
         "responses": 1
       },
       {
-        "lat": 37.802885,
-        "lon": -121.915175,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
         "lat": 37.776555,
         "lon": -121.995045,
         "intensity": 2,
         "responses": 1
-      },
-      {
-        "lat": 37.7577225,
-        "lon": -121.904485,
-        "intensity": 2,
-        "responses": 2
       },
       {
         "lat": 37.794185,
@@ -130,14 +136,8 @@
         "responses": 1
       },
       {
-        "lat": 37.793875,
-        "lon": -121.9153075,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 37.766945,
-        "lon": -121.927055,
+        "lat": 37.802885,
+        "lon": -121.915175,
         "intensity": 2,
         "responses": 1
       }
@@ -1879,7 +1879,7 @@
     "id": "aka2026zjycbx",
     "source": "usgs",
     "time": "2026-12-24T07:08:04.110000+00:00",
-    "updated": "2026-12-24T09:19:54.551000+00:00",
+    "updated": "2026-12-24T15:36:42.282000+00:00",
     "lat": 58.689,
     "lon": -134.621,
     "depth_km": 5,
@@ -1888,7 +1888,7 @@
     "place": "44 km NNW of Juneau, Alaska",
     "cdi": 2.4,
     "mmi": 3.835,
-    "felt_reports": 58,
+    "felt_reports": 59,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -1910,14 +1910,14 @@
         "responses": 2
       },
       {
-        "lat": 58.356854999999996,
-        "lon": -134.6326,
+        "lat": 58.26664,
+        "lon": -134.5142175,
         "intensity": 3.1,
         "responses": 1
       },
       {
-        "lat": 58.26664,
-        "lon": -134.5142175,
+        "lat": 58.356854999999996,
+        "lon": -134.6326,
         "intensity": 3.1,
         "responses": 1
       },
@@ -1952,14 +1952,14 @@
         "responses": 1
       },
       {
-        "lat": 58.39262,
-        "lon": -134.5809075,
+        "lat": 58.383695,
+        "lon": -134.5981175,
         "intensity": 2.5,
         "responses": 2
       },
       {
-        "lat": 58.383695,
-        "lon": -134.5981175,
+        "lat": 58.39262,
+        "lon": -134.5809075,
         "intensity": 2.5,
         "responses": 2
       },
@@ -1970,14 +1970,8 @@
         "responses": 2
       },
       {
-        "lat": 58.4015425,
-        "lon": -134.5636925,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 58.3746575,
-        "lon": -134.5811225,
+        "lat": 58.3564525,
+        "lon": -134.51298500000001,
         "intensity": 2.2,
         "responses": 1
       },
@@ -1988,8 +1982,14 @@
         "responses": 1
       },
       {
-        "lat": 58.3564525,
-        "lon": -134.51298500000001,
+        "lat": 58.3746575,
+        "lon": -134.5811225,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 58.4015425,
+        "lon": -134.5636925,
         "intensity": 2.2,
         "responses": 1
       },
@@ -1997,7 +1997,7 @@
         "lat": 58.3021375,
         "lon": -134.4113575,
         "intensity": 2.2,
-        "responses": 7
+        "responses": 8
       },
       {
         "lat": 58.4016,
@@ -2018,6 +2018,12 @@
         "responses": 1
       },
       {
+        "lat": 58.365674999999996,
+        "lon": -134.58123,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 58.401655000000005,
         "lon": -134.597915,
         "intensity": 2,
@@ -2028,12 +2034,6 @@
         "lon": -134.42842,
         "intensity": 2,
         "responses": 5
-      },
-      {
-        "lat": 58.365674999999996,
-        "lon": -134.58123,
-        "intensity": 2,
-        "responses": 1
       },
       {
         "lat": 58.392775,
@@ -2627,6 +2627,12 @@
         "lat": 6.1158,
         "lon": 125.191145,
         "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 9.761894999999999,
+        "lon": 126.05159,
+        "intensity": 1,
         "responses": 1
       }
     ],
