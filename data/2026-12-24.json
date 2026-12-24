@@ -144,7 +144,7 @@
     "id": "nc75483186",
     "source": "usgs",
     "time": "2026-12-24T00:35:54.960000+00:00",
-    "updated": "2026-12-24T01:41:32.455000+00:00",
+    "updated": "2026-12-24T01:46:40.484000+00:00",
     "lat": 38.8296661376953,
     "lon": -120.004165649414,
     "depth_km": 7.3600001335144,
@@ -153,18 +153,18 @@
     "place": "11 km S of South Lake Tahoe, CA",
     "cdi": 3.8,
     "mmi": null,
-    "felt_reports": 30,
+    "felt_reports": 31,
     "tsunami_flag": false,
     "dyfi_points": [
       {
-        "lat": 38.93206,
-        "lon": -119.9936675,
+        "lat": 38.942235,
+        "lon": -119.9479525,
         "intensity": 3.8,
         "responses": 1
       },
       {
-        "lat": 38.942235,
-        "lon": -119.9479525,
+        "lat": 38.93206,
+        "lon": -119.9936675,
         "intensity": 3.8,
         "responses": 1
       },
@@ -175,14 +175,20 @@
         "responses": 2
       },
       {
-        "lat": 38.896945,
-        "lon": -119.957605,
+        "lat": 38.869065000000006,
+        "lon": -120.00897,
         "intensity": 3.1,
         "responses": 1
       },
       {
-        "lat": 38.80839,
-        "lon": -120.103625,
+        "lat": 38.80052,
+        "lon": -120.14999499999999,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 38.896945,
+        "lon": -119.957605,
         "intensity": 3.1,
         "responses": 1
       },
@@ -193,8 +199,8 @@
         "responses": 2
       },
       {
-        "lat": 38.869065000000006,
-        "lon": -120.00897,
+        "lat": 38.905355,
+        "lon": -119.9810125,
         "intensity": 3.1,
         "responses": 1
       },
@@ -205,8 +211,8 @@
         "responses": 1
       },
       {
-        "lat": 38.80052,
-        "lon": -120.14999499999999,
+        "lat": 38.80839,
+        "lon": -120.103625,
         "intensity": 3.1,
         "responses": 1
       },
@@ -223,12 +229,6 @@
         "responses": 1
       },
       {
-        "lat": 38.923355,
-        "lon": -119.98177,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
         "lat": 38.92306,
         "lon": -119.99329,
         "intensity": 2.2,
@@ -237,6 +237,12 @@
       {
         "lat": 38.86877,
         "lon": -119.9974575,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 38.923355,
+        "lon": -119.98177,
         "intensity": 2.2,
         "responses": 1
       },
@@ -259,18 +265,6 @@
         "responses": 1
       },
       {
-        "lat": 37.802885,
-        "lon": -121.915175,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 38.91406,
-        "lon": -120.00708,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
         "lat": 38.8870625,
         "lon": -119.991775,
         "intensity": 2,
@@ -283,14 +277,26 @@
         "responses": 1
       },
       {
-        "lat": 38.90506,
-        "lon": -120.00746,
+        "lat": 38.91406,
+        "lon": -120.00708,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.802885,
+        "lon": -121.915175,
         "intensity": 2,
         "responses": 1
       },
       {
         "lat": 38.86036,
         "lon": -120.0208575,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 38.90506,
+        "lon": -120.00746,
         "intensity": 2,
         "responses": 1
       }
