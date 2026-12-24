@@ -443,7 +443,7 @@
     "id": "us7000u88x",
     "source": "usgs",
     "time": "2026-12-24T01:53:34.740000+00:00",
-    "updated": "2026-12-24T16:20:35.070000+00:00",
+    "updated": "2026-12-24T16:30:22.448000+00:00",
     "lat": 39.2647,
     "lon": -83.3773,
     "depth_km": 2.634,
@@ -452,7 +452,7 @@
     "place": "9 km S of Greenfield, Ohio",
     "cdi": 3.3,
     "mmi": null,
-    "felt_reports": 108,
+    "felt_reports": 109,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -1897,7 +1897,7 @@
     "id": "aka2026zjycbx",
     "source": "usgs",
     "time": "2026-12-24T07:08:04.110000+00:00",
-    "updated": "2026-12-24T15:36:42.282000+00:00",
+    "updated": "2026-12-24T16:26:03.089000+00:00",
     "lat": 58.689,
     "lon": -134.621,
     "depth_km": 5,
@@ -1906,7 +1906,7 @@
     "place": "44 km NNW of Juneau, Alaska",
     "cdi": 2.4,
     "mmi": 3.835,
-    "felt_reports": 59,
+    "felt_reports": 60,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -1922,14 +1922,20 @@
         "responses": 1
       },
       {
+        "lat": 58.26664,
+        "lon": -134.5142175,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
         "lat": 58.401705,
         "lon": -134.6150225,
         "intensity": 3.1,
         "responses": 2
       },
       {
-        "lat": 58.26664,
-        "lon": -134.5142175,
+        "lat": 58.680695,
+        "lon": -134.93963250000002,
         "intensity": 3.1,
         "responses": 1
       },
@@ -1940,10 +1946,10 @@
         "responses": 1
       },
       {
-        "lat": 58.383845,
-        "lon": -134.6494175,
+        "lat": 58.38364,
+        "lon": -134.58101499999998,
         "intensity": 2.7,
-        "responses": 1
+        "responses": 5
       },
       {
         "lat": 58.500875,
@@ -1952,10 +1958,10 @@
         "responses": 1
       },
       {
-        "lat": 58.38364,
-        "lon": -134.58101499999998,
+        "lat": 58.383845,
+        "lon": -134.6494175,
         "intensity": 2.7,
-        "responses": 5
+        "responses": 1
       },
       {
         "lat": 58.356315,
@@ -1970,14 +1976,14 @@
         "responses": 1
       },
       {
-        "lat": 58.383695,
-        "lon": -134.5981175,
+        "lat": 58.39262,
+        "lon": -134.5809075,
         "intensity": 2.5,
         "responses": 2
       },
       {
-        "lat": 58.39262,
-        "lon": -134.5809075,
+        "lat": 58.383695,
+        "lon": -134.5981175,
         "intensity": 2.5,
         "responses": 2
       },
@@ -1994,8 +2000,8 @@
         "responses": 1
       },
       {
-        "lat": 58.356385,
-        "lon": -134.4958975,
+        "lat": 58.4015425,
+        "lon": -134.5636925,
         "intensity": 2.2,
         "responses": 1
       },
@@ -2006,8 +2012,8 @@
         "responses": 1
       },
       {
-        "lat": 58.4015425,
-        "lon": -134.5636925,
+        "lat": 58.356385,
+        "lon": -134.4958975,
         "intensity": 2.2,
         "responses": 1
       },
@@ -2036,6 +2042,12 @@
         "responses": 1
       },
       {
+        "lat": 58.36573,
+        "lon": -134.5983225,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 58.365674999999996,
         "lon": -134.58123,
         "intensity": 2,
@@ -2056,12 +2068,6 @@
       {
         "lat": 58.392775,
         "lon": -134.63222249999998,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 58.36573,
-        "lon": -134.5983225,
         "intensity": 2,
         "responses": 1
       },
