@@ -1121,19 +1121,26 @@
     "id": "us7000u899",
     "source": "usgs",
     "time": "2026-12-24T03:02:07.579000+00:00",
-    "updated": "2026-12-24T05:01:49.040000+00:00",
+    "updated": "2026-12-24T07:34:23.528000+00:00",
     "lat": 16.7213,
     "lon": -98.3367,
     "depth_km": 40.422,
     "magnitude": 4.2,
     "mag_type": "mb",
     "place": "1 km S of Cumbre de Barranca Honda, Mexico",
-    "cdi": null,
+    "cdi": 2,
     "mmi": null,
-    "felt_reports": 0,
+    "felt_reports": 1,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 19.367505,
+        "lon": -99.157115,
+        "intensity": 2,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
@@ -1695,16 +1702,16 @@
     "id": "aka2026zjycbx",
     "source": "usgs",
     "time": "2026-12-24T07:08:04.110000+00:00",
-    "updated": "2026-12-24T07:29:08.514000+00:00",
+    "updated": "2026-12-24T07:31:10.827000+00:00",
     "lat": 58.689,
     "lon": -134.621,
     "depth_km": 5,
     "magnitude": 3.9,
     "mag_type": "ml",
     "place": "44 km NNW of Juneau, Alaska",
-    "cdi": 2.6,
+    "cdi": 2.5,
     "mmi": 3.835,
-    "felt_reports": 44,
+    "felt_reports": 47,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -1722,14 +1729,8 @@
       {
         "lat": 58.38364,
         "lon": -134.58101499999998,
-        "intensity": 3.4,
-        "responses": 2
-      },
-      {
-        "lat": 58.356695,
-        "lon": -134.58133750000002,
-        "intensity": 3.1,
-        "responses": 1
+        "intensity": 3.2,
+        "responses": 3
       },
       {
         "lat": 58.26664,
@@ -1740,6 +1741,12 @@
       {
         "lat": 58.356854999999996,
         "lon": -134.6326,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 58.356695,
+        "lon": -134.58133750000002,
         "intensity": 3.1,
         "responses": 1
       },
@@ -1786,12 +1793,6 @@
         "responses": 2
       },
       {
-        "lat": 58.3564525,
-        "lon": -134.51298500000001,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
         "lat": 58.3746575,
         "lon": -134.5811225,
         "intensity": 2.2,
@@ -1804,10 +1805,16 @@
         "responses": 1
       },
       {
-        "lat": 58.3021375,
-        "lon": -134.4113575,
+        "lat": 58.4015425,
+        "lon": -134.5636925,
         "intensity": 2.2,
-        "responses": 5
+        "responses": 1
+      },
+      {
+        "lat": 58.3564525,
+        "lon": -134.51298500000001,
+        "intensity": 2.2,
+        "responses": 1
       },
       {
         "lat": 58.39256,
@@ -1822,10 +1829,16 @@
         "responses": 4
       },
       {
-        "lat": 58.338355,
-        "lon": -134.479075,
+        "lat": 58.3021375,
+        "lon": -134.4113575,
+        "intensity": 2.1,
+        "responses": 6
+      },
+      {
+        "lat": 58.4016,
+        "lon": -134.5808025,
         "intensity": 2,
-        "responses": 1
+        "responses": 2
       },
       {
         "lat": 58.401655000000005,
@@ -1840,10 +1853,10 @@
         "responses": 1
       },
       {
-        "lat": 58.4016,
-        "lon": -134.5808025,
+        "lat": 58.338355,
+        "lon": -134.479075,
         "intensity": 2,
-        "responses": 2
+        "responses": 1
       }
     ],
     "intensity_source": "usgs_dyfi",
