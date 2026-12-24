@@ -1260,7 +1260,7 @@
     "id": "us7000u89s",
     "source": "usgs",
     "time": "2026-12-24T05:23:15.754000+00:00",
-    "updated": "2026-12-24T06:08:27.748000+00:00",
+    "updated": "2026-12-24T06:16:38.029000+00:00",
     "lat": 25.0111,
     "lon": 90.7791,
     "depth_km": 10,
@@ -1269,12 +1269,18 @@
     "place": "15 km NNE of Netrakona, Bangladesh",
     "cdi": 4.3,
     "mmi": null,
-    "felt_reports": 30,
+    "felt_reports": 34,
     "tsunami_flag": false,
     "dyfi_points": [
       {
         "lat": 24.1959725,
         "lon": 90.917715,
+        "intensity": 4.3,
+        "responses": 1
+      },
+      {
+        "lat": 24.052345,
+        "lon": 90.9790275,
         "intensity": 4.3,
         "responses": 1
       },
@@ -1285,8 +1291,8 @@
         "responses": 2
       },
       {
-        "lat": 23.7538525,
-        "lon": 90.34617,
+        "lat": 23.7814225,
+        "lon": 90.375035,
         "intensity": 3.8,
         "responses": 1
       },
@@ -1297,14 +1303,14 @@
         "responses": 1
       },
       {
-        "lat": 23.8721525,
-        "lon": 90.40265500000001,
+        "lat": 23.7538525,
+        "lon": 90.34617,
         "intensity": 3.8,
         "responses": 1
       },
       {
-        "lat": 23.7814225,
-        "lon": 90.375035,
+        "lat": 23.8721525,
+        "lon": 90.40265500000001,
         "intensity": 3.8,
         "responses": 1
       },
@@ -1327,6 +1333,12 @@
         "responses": 1
       },
       {
+        "lat": 23.7642025,
+        "lon": 90.4244175,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
         "lat": 23.908077499999997,
         "lon": 90.3921175,
         "intensity": 3.1,
@@ -1345,20 +1357,20 @@
         "responses": 1
       },
       {
-        "lat": 23.7642025,
-        "lon": 90.4244175,
-        "intensity": 3.1,
-        "responses": 1
-      },
-      {
-        "lat": 23.78192,
-        "lon": 90.40445,
-        "intensity": 2.7,
+        "lat": 23.863127499999997,
+        "lon": 90.40283500000001,
+        "intensity": 2.9,
         "responses": 1
       },
       {
         "lat": 23.7461575,
         "lon": 90.4247725,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 23.78192,
+        "lon": 90.40445,
         "intensity": 2.7,
         "responses": 1
       },
@@ -1393,20 +1405,8 @@
         "responses": 1
       },
       {
-        "lat": 23.69298,
-        "lon": 90.48463000000001,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
         "lat": 23.8178475,
         "lon": 90.393925,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 25.6768,
-        "lon": 89.057515,
         "intensity": 2,
         "responses": 1
       },
@@ -1419,6 +1419,30 @@
       {
         "lat": 23.781755,
         "lon": 90.394645,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 23.8001325,
+        "lon": 90.41390000000001,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 23.69298,
+        "lon": 90.48463000000001,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 23.7640375,
+        "lon": 90.4146125,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 25.6768,
+        "lon": 89.057515,
         "intensity": 2,
         "responses": 1
       },
@@ -1437,6 +1461,32 @@
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89s",
     "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "us7000u89z",
+    "source": "usgs",
+    "time": "2026-12-24T05:55:15.373000+00:00",
+    "updated": "2026-12-24T06:17:39.561000+00:00",
+    "lat": -56.6385,
+    "lon": -141.7883,
+    "depth_km": 10,
+    "magnitude": 5.4,
+    "mag_type": "mb",
+    "place": "Pacific-Antarctic Ridge",
+    "cdi": null,
+    "mmi": 0,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026zjvq",
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89z",
+    "relevant": true,
     "keywords_matched": []
   }
 ]
