@@ -1442,18 +1442,24 @@
     "id": "us7000u89g",
     "source": "usgs",
     "time": "2026-12-24T04:06:29.632000+00:00",
-    "updated": "2026-12-24T04:52:33.968000+00:00",
+    "updated": "2026-12-24T23:07:29.609000+00:00",
     "lat": 34.6553,
     "lon": 141.0788,
     "depth_km": 42.351,
     "magnitude": 5.1,
     "mag_type": "mb",
     "place": "88 km SE of Shinmachi, Japan",
-    "cdi": 2,
+    "cdi": 4.3,
     "mmi": null,
-    "felt_reports": 1,
+    "felt_reports": 2,
     "tsunami_flag": false,
     "dyfi_points": [
+      {
+        "lat": 35.71025,
+        "lon": 139.7784375,
+        "intensity": 4.3,
+        "responses": 1
+      },
       {
         "lat": 37.050675,
         "lon": 140.89315249999999,
