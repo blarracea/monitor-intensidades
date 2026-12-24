@@ -437,7 +437,7 @@
     "id": "us7000u88x",
     "source": "usgs",
     "time": "2026-12-24T01:53:34.740000+00:00",
-    "updated": "2026-12-24T04:43:20.814000+00:00",
+    "updated": "2026-12-24T04:48:42.641000+00:00",
     "lat": 39.2647,
     "lon": -83.3773,
     "depth_km": 2.634,
@@ -446,7 +446,7 @@
     "place": "9 km S of Greenfield, Ohio",
     "cdi": 3.3,
     "mmi": null,
-    "felt_reports": 67,
+    "felt_reports": 68,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -456,26 +456,26 @@
         "responses": 1
       },
       {
-        "lat": 39.2365675,
-        "lon": -83.276745,
-        "intensity": 4.1,
-        "responses": 1
-      },
-      {
         "lat": 39.28067,
         "lon": -83.3245425,
         "intensity": 4.1,
         "responses": 1
       },
       {
-        "lat": 39.2889725,
-        "lon": -83.3595975,
-        "intensity": 3.8,
+        "lat": 39.2365675,
+        "lon": -83.276745,
+        "intensity": 4.1,
         "responses": 1
       },
       {
         "lat": 39.3125775,
         "lon": -83.522755,
+        "intensity": 3.8,
+        "responses": 1
+      },
+      {
+        "lat": 39.2889725,
+        "lon": -83.3595975,
         "intensity": 3.8,
         "responses": 1
       },
@@ -492,20 +492,20 @@
         "responses": 2
       },
       {
-        "lat": 39.1405275,
-        "lon": -84.437115,
-        "intensity": 3.4,
-        "responses": 2
-      },
-      {
         "lat": 39.279970000000006,
         "lon": -83.359295,
         "intensity": 3.4,
         "responses": 1
       },
       {
-        "lat": 39.22549,
-        "lon": -83.78604,
+        "lat": 39.1405275,
+        "lon": -84.437115,
+        "intensity": 3.4,
+        "responses": 2
+      },
+      {
+        "lat": 39.30651,
+        "lon": -83.38338,
         "intensity": 3.1,
         "responses": 1
       },
@@ -516,26 +516,14 @@
         "responses": 1
       },
       {
-        "lat": 39.30651,
-        "lon": -83.38338,
+        "lat": 39.22549,
+        "lon": -83.78604,
         "intensity": 3.1,
         "responses": 1
       },
       {
         "lat": 39.34252,
         "lon": -83.3846025,
-        "intensity": 3.1,
-        "responses": 1
-      },
-      {
-        "lat": 39.32031,
-        "lon": -83.58103,
-        "intensity": 3.1,
-        "responses": 1
-      },
-      {
-        "lat": 39.3429925,
-        "lon": -83.361415,
         "intensity": 3.1,
         "responses": 1
       },
@@ -552,6 +540,18 @@
         "responses": 1
       },
       {
+        "lat": 39.32031,
+        "lon": -83.58103,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 39.3429925,
+        "lon": -83.361415,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
         "lat": 39.27902,
         "lon": -83.4056325,
         "intensity": 3,
@@ -564,8 +564,26 @@
         "responses": 2
       },
       {
+        "lat": 39.23634,
+        "lon": -83.28832249999999,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
         "lat": 39.303574999999995,
         "lon": -83.522435,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 39.29606,
+        "lon": -83.4525975,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 39.4803475,
+        "lon": -84.750195,
         "intensity": 2.7,
         "responses": 1
       },
@@ -580,18 +598,6 @@
         "lon": -83.396505,
         "intensity": 2.7,
         "responses": 2
-      },
-      {
-        "lat": 39.29606,
-        "lon": -83.4525975,
-        "intensity": 2.7,
-        "responses": 1
-      },
-      {
-        "lat": 39.23634,
-        "lon": -83.28832249999999,
-        "intensity": 2.7,
-        "responses": 1
       },
       {
         "lat": 39.35176,
@@ -630,32 +636,8 @@
         "responses": 1
       },
       {
-        "lat": 39.169287499999996,
-        "lon": -83.482905,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 39.296302499999996,
-        "lon": -83.44101,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
         "lat": 39.3344575,
         "lon": -83.337925,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 39.2127975,
-        "lon": -83.55392499999999,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 39.361000000000004,
-        "lon": -83.36202,
         "intensity": 2.2,
         "responses": 1
       },
@@ -666,8 +648,32 @@
         "responses": 1
       },
       {
+        "lat": 39.2127975,
+        "lon": -83.55392499999999,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
         "lat": 39.2982125,
         "lon": -83.348315,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 39.361000000000004,
+        "lon": -83.36202,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 39.296302499999996,
+        "lon": -83.44101,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 39.169287499999996,
+        "lon": -83.482905,
         "intensity": 2.2,
         "responses": 1
       },
@@ -678,32 +684,20 @@
         "responses": 1
       },
       {
-        "lat": 39.3092725,
-        "lon": -83.24431,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
         "lat": 39.799475,
         "lon": -83.8908275,
         "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 39.114275,
-        "lon": -83.52723,
+        "lat": 39.218785,
+        "lon": -83.2645875,
         "intensity": 2,
         "responses": 1
       },
       {
         "lat": 39.70861,
         "lon": -84.077975,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 39.218785,
-        "lon": -83.2645875,
         "intensity": 2,
         "responses": 1
       },
@@ -720,8 +714,20 @@
         "responses": 1
       },
       {
+        "lat": 39.3092725,
+        "lon": -83.24431,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 39.04493,
         "lon": -84.1979575,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 39.114275,
+        "lon": -83.52723,
         "intensity": 2,
         "responses": 1
       },
@@ -732,32 +738,14 @@
         "responses": 1
       },
       {
-        "lat": 39.15462,
-        "lon": -84.6796025,
-        "intensity": 1,
-        "responses": 1
-      },
-      {
-        "lat": 41.5010425,
-        "lon": -81.4972325,
-        "intensity": 1,
-        "responses": 1
-      },
-      {
-        "lat": 39.8795675,
-        "lon": -83.0990925,
-        "intensity": 1,
-        "responses": 1
-      },
-      {
         "lat": 38.231735,
         "lon": -85.56608,
         "intensity": 1,
         "responses": 1
       },
       {
-        "lat": 39.692634999999996,
-        "lon": -84.16027,
+        "lat": 41.5010425,
+        "lon": -81.4972325,
         "intensity": 1,
         "responses": 1
       },
@@ -774,14 +762,14 @@
         "responses": 1
       },
       {
-        "lat": 41.33961,
-        "lon": -80.707175,
+        "lat": 39.187045,
+        "lon": -83.495105,
         "intensity": 1,
         "responses": 1
       },
       {
-        "lat": 39.187045,
-        "lon": -83.495105,
+        "lat": 39.629639999999995,
+        "lon": -84.1628475,
         "intensity": 1,
         "responses": 1
       },
@@ -792,8 +780,26 @@
         "responses": 1
       },
       {
-        "lat": 39.629639999999995,
-        "lon": -84.1628475,
+        "lat": 41.33961,
+        "lon": -80.707175,
+        "intensity": 1,
+        "responses": 1
+      },
+      {
+        "lat": 39.15462,
+        "lon": -84.6796025,
+        "intensity": 1,
+        "responses": 1
+      },
+      {
+        "lat": 39.8795675,
+        "lon": -83.0990925,
+        "intensity": 1,
+        "responses": 1
+      },
+      {
+        "lat": 39.692634999999996,
+        "lon": -84.16027,
         "intensity": 1,
         "responses": 1
       }
@@ -1129,6 +1135,32 @@
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89g",
     "relevant": true,
+    "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/399245.html",
+    "source": "csn",
+    "time": "2026-12-24T04:39:21+00:00",
+    "updated": "2026-12-24T04:39:21+00:00",
+    "lat": -21.7,
+    "lon": -68.55,
+    "depth_km": 135.0,
+    "magnitude": 2.5,
+    "mag_type": "MLv",
+    "place": "62 km al SO de Ollagüe, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399245.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399245.html",
+    "relevant": false,
     "keywords_matched": []
   }
 ]
