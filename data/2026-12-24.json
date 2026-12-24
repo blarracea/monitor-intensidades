@@ -1284,7 +1284,7 @@
     "id": "us7000u89s",
     "source": "usgs",
     "time": "2026-12-24T05:23:15.754000+00:00",
-    "updated": "2026-12-24T06:58:49.431000+00:00",
+    "updated": "2026-12-24T07:06:23.218000+00:00",
     "lat": 25.0111,
     "lon": 90.7791,
     "depth_km": 10,
@@ -1293,18 +1293,18 @@
     "place": "15 km NNE of Netrakona, Bangladesh",
     "cdi": 4.3,
     "mmi": null,
-    "felt_reports": 41,
+    "felt_reports": 42,
     "tsunami_flag": false,
     "dyfi_points": [
       {
-        "lat": 24.052345,
-        "lon": 90.9790275,
+        "lat": 24.1959725,
+        "lon": 90.917715,
         "intensity": 4.3,
         "responses": 1
       },
       {
-        "lat": 24.1959725,
-        "lon": 90.917715,
+        "lat": 24.052345,
+        "lon": 90.9790275,
         "intensity": 4.3,
         "responses": 1
       },
@@ -1315,8 +1315,8 @@
         "responses": 1
       },
       {
-        "lat": 23.7538525,
-        "lon": 90.34617,
+        "lat": 23.72778,
+        "lon": 90.4055225,
         "intensity": 3.8,
         "responses": 1
       },
@@ -1333,20 +1333,20 @@
         "responses": 1
       },
       {
-        "lat": 23.72778,
-        "lon": 90.4055225,
+        "lat": 23.7538525,
+        "lon": 90.34617,
         "intensity": 3.8,
-        "responses": 1
-      },
-      {
-        "lat": 23.5688,
-        "lon": 90.624105,
-        "intensity": 3.4,
         "responses": 1
       },
       {
         "lat": 24.8923025,
         "lon": 91.86635000000001,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 23.5688,
+        "lon": 90.624105,
         "intensity": 3.4,
         "responses": 1
       },
@@ -1369,12 +1369,6 @@
         "responses": 1
       },
       {
-        "lat": 23.8276925,
-        "lon": 90.4427875,
-        "intensity": 3.1,
-        "responses": 1
-      },
-      {
         "lat": 23.7999675,
         "lon": 90.40409500000001,
         "intensity": 3.1,
@@ -1384,6 +1378,24 @@
         "lat": 23.7642025,
         "lon": 90.4244175,
         "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 23.8276925,
+        "lon": 90.4427875,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 23.8517275,
+        "lon": 90.2656725,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 24.88834,
+        "lon": 90.7281225,
+        "intensity": 2.9,
         "responses": 1
       },
       {
@@ -1399,14 +1411,14 @@
         "responses": 1
       },
       {
-        "lat": 23.6211075,
-        "lon": 90.5056,
+        "lat": 23.78192,
+        "lon": 90.40445,
         "intensity": 2.7,
         "responses": 1
       },
       {
-        "lat": 23.78192,
-        "lon": 90.40445,
+        "lat": 23.6211075,
+        "lon": 90.5056,
         "intensity": 2.7,
         "responses": 1
       },
@@ -1423,14 +1435,14 @@
         "responses": 3
       },
       {
-        "lat": 23.7730625,
-        "lon": 90.414435,
+        "lat": 23.7911075,
+        "lon": 90.4140775,
         "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 23.7911075,
-        "lon": 90.4140775,
+        "lat": 23.7730625,
+        "lon": 90.414435,
         "intensity": 2.2,
         "responses": 1
       },
@@ -1447,14 +1459,8 @@
         "responses": 1
       },
       {
-        "lat": 23.83025,
-        "lon": 91.2769475,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 23.781755,
-        "lon": 90.394645,
+        "lat": 25.6768,
+        "lon": 89.057515,
         "intensity": 2,
         "responses": 1
       },
@@ -1465,8 +1471,14 @@
         "responses": 1
       },
       {
-        "lat": 23.69298,
-        "lon": 90.48463000000001,
+        "lat": 23.835225,
+        "lon": 90.3543275,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 23.781755,
+        "lon": 90.394645,
         "intensity": 2,
         "responses": 1
       },
@@ -1477,26 +1489,26 @@
         "responses": 1
       },
       {
-        "lat": 25.6768,
-        "lon": 89.057515,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 23.7640375,
-        "lon": 90.4146125,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
         "lat": 23.8001325,
         "lon": 90.41390000000001,
         "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 23.835225,
-        "lon": 90.3543275,
+        "lat": 23.69298,
+        "lon": 90.48463000000001,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 23.83025,
+        "lon": 91.2769475,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 23.7640375,
+        "lon": 90.4146125,
         "intensity": 2,
         "responses": 1
       },
@@ -1592,6 +1604,58 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399259.html",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/399260.html",
+    "source": "csn",
+    "time": "2026-12-24T06:52:24+00:00",
+    "updated": "2026-12-24T06:52:24+00:00",
+    "lat": -38.53,
+    "lon": -75.14,
+    "depth_km": 10.0,
+    "magnitude": 3.2,
+    "mag_type": "MLv",
+    "place": "145 km al O de Tirúa, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399260.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399260.html",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "aka2026zjycbx",
+    "source": "usgs",
+    "time": "2026-12-24T07:08:03.386000+00:00",
+    "updated": "2026-12-24T07:10:14.054000+00:00",
+    "lat": 58.706,
+    "lon": -134.569,
+    "depth_km": 5,
+    "magnitude": 4,
+    "mag_type": "ml",
+    "place": "45 km N of Juneau, Alaska",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjycbx",
     "relevant": false,
     "keywords_matched": []
   }
