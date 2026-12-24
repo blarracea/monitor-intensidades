@@ -156,7 +156,7 @@
     "id": "nc75483186",
     "source": "usgs",
     "time": "2026-12-24T00:35:54.960000+00:00",
-    "updated": "2026-12-24T04:34:32.865000+00:00",
+    "updated": "2026-12-24T06:41:29.342000+00:00",
     "lat": 38.8296661376953,
     "lon": -120.004165649414,
     "depth_km": 7.3600001335144,
@@ -165,7 +165,7 @@
     "place": "11 km S of South Lake Tahoe, CA",
     "cdi": 3.8,
     "mmi": null,
-    "felt_reports": 32,
+    "felt_reports": 33,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -187,6 +187,12 @@
         "responses": 2
       },
       {
+        "lat": 38.85136,
+        "lon": -120.02123499999999,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
         "lat": 38.869065000000006,
         "lon": -120.00897,
         "intensity": 3.1,
@@ -199,20 +205,14 @@
         "responses": 1
       },
       {
-        "lat": 38.8876525,
-        "lon": -120.0312425,
+        "lat": 38.905355,
+        "lon": -119.9810125,
         "intensity": 3.1,
         "responses": 1
       },
       {
-        "lat": 38.6806625,
-        "lon": -120.03982500000001,
-        "intensity": 3.1,
-        "responses": 2
-      },
-      {
-        "lat": 38.905355,
-        "lon": -119.9810125,
+        "lat": 38.8876525,
+        "lon": -120.0312425,
         "intensity": 3.1,
         "responses": 1
       },
@@ -221,6 +221,12 @@
         "lon": -120.103625,
         "intensity": 3.1,
         "responses": 1
+      },
+      {
+        "lat": 38.6806625,
+        "lon": -120.03982500000001,
+        "intensity": 3.1,
+        "responses": 2
       },
       {
         "lat": 38.896945,
@@ -247,14 +253,20 @@
         "responses": 1
       },
       {
-        "lat": 38.87364,
-        "lon": -119.8068125,
+        "lat": 38.92306,
+        "lon": -119.99329,
+        "intensity": 2.2,
+        "responses": 2
+      },
+      {
+        "lat": 38.86877,
+        "lon": -119.9974575,
         "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 38.93206,
-        "lon": -120.0063225,
+        "lat": 38.87364,
+        "lon": -119.8068125,
         "intensity": 2.2,
         "responses": 1
       },
@@ -265,14 +277,8 @@
         "responses": 1
       },
       {
-        "lat": 38.92306,
-        "lon": -119.99329,
-        "intensity": 2.2,
-        "responses": 2
-      },
-      {
-        "lat": 38.86877,
-        "lon": -119.9974575,
+        "lat": 38.93206,
+        "lon": -120.0063225,
         "intensity": 2.2,
         "responses": 1
       },
@@ -289,8 +295,20 @@
         "responses": 1
       },
       {
-        "lat": 38.85077,
-        "lon": -119.998215,
+        "lat": 38.90506,
+        "lon": -120.00746,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 38.8870625,
+        "lon": -119.991775,
+        "intensity": 2,
+        "responses": 2
+      },
+      {
+        "lat": 38.86036,
+        "lon": -120.0208575,
         "intensity": 2,
         "responses": 1
       },
@@ -301,22 +319,10 @@
         "responses": 1
       },
       {
-        "lat": 38.90506,
-        "lon": -120.00746,
+        "lat": 38.85077,
+        "lon": -119.998215,
         "intensity": 2,
         "responses": 1
-      },
-      {
-        "lat": 38.86036,
-        "lon": -120.0208575,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 38.8870625,
-        "lon": -119.991775,
-        "intensity": 2,
-        "responses": 2
       }
     ],
     "intensity_source": "usgs_dyfi",
@@ -1272,7 +1278,7 @@
     "id": "us7000u89s",
     "source": "usgs",
     "time": "2026-12-24T05:23:15.754000+00:00",
-    "updated": "2026-12-24T06:39:37.724000+00:00",
+    "updated": "2026-12-24T06:43:08.123000+00:00",
     "lat": 25.0111,
     "lon": 90.7791,
     "depth_km": 10,
@@ -1281,7 +1287,7 @@
     "place": "15 km NNE of Netrakona, Bangladesh",
     "cdi": 4.3,
     "mmi": null,
-    "felt_reports": 37,
+    "felt_reports": 39,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -1297,14 +1303,14 @@
         "responses": 1
       },
       {
-        "lat": 23.7538525,
-        "lon": 90.34617,
-        "intensity": 3.8,
+        "lat": 23.75485,
+        "lon": 90.40499,
+        "intensity": 4,
         "responses": 1
       },
       {
-        "lat": 23.72778,
-        "lon": 90.4055225,
+        "lat": 23.7538525,
+        "lon": 90.34617,
         "intensity": 3.8,
         "responses": 1
       },
@@ -1317,6 +1323,12 @@
       {
         "lat": 23.8721525,
         "lon": 90.40265500000001,
+        "intensity": 3.8,
+        "responses": 1
+      },
+      {
+        "lat": 23.72778,
+        "lon": 90.4055225,
         "intensity": 3.8,
         "responses": 1
       },
@@ -1369,8 +1381,8 @@
         "responses": 1
       },
       {
-        "lat": 23.78192,
-        "lon": 90.40445,
+        "lat": 23.7461575,
+        "lon": 90.4247725,
         "intensity": 2.7,
         "responses": 1
       },
@@ -1381,8 +1393,8 @@
         "responses": 1
       },
       {
-        "lat": 23.7461575,
-        "lon": 90.4247725,
+        "lat": 23.78192,
+        "lon": 90.40445,
         "intensity": 2.7,
         "responses": 1
       },
@@ -1399,14 +1411,14 @@
         "responses": 3
       },
       {
-        "lat": 23.7911075,
-        "lon": 90.4140775,
+        "lat": 23.7730625,
+        "lon": 90.414435,
         "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 23.7730625,
-        "lon": 90.414435,
+        "lat": 23.7911075,
+        "lon": 90.4140775,
         "intensity": 2.2,
         "responses": 1
       },
@@ -1435,20 +1447,8 @@
         "responses": 1
       },
       {
-        "lat": 23.69298,
-        "lon": 90.48463000000001,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
         "lat": 23.8001325,
         "lon": 90.41390000000001,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 23.83025,
-        "lon": 91.2769475,
         "intensity": 2,
         "responses": 1
       },
@@ -1459,8 +1459,26 @@
         "responses": 1
       },
       {
+        "lat": 23.835225,
+        "lon": 90.3543275,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 23.8178475,
         "lon": 90.393925,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 23.69298,
+        "lon": 90.48463000000001,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 23.83025,
+        "lon": 91.2769475,
         "intensity": 2,
         "responses": 1
       },
