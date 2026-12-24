@@ -2428,7 +2428,7 @@
     "id": "ci41379807",
     "source": "usgs",
     "time": "2026-12-24T12:48:29.880000+00:00",
-    "updated": "2026-12-24T13:00:22.937000+00:00",
+    "updated": "2026-12-24T13:39:40.785000+00:00",
     "lat": 33.563,
     "lon": -118.35667,
     "depth_km": 0.57,
@@ -2437,12 +2437,18 @@
     "place": "20 km SSW of San Pedro, CA",
     "cdi": 2.7,
     "mmi": null,
-    "felt_reports": 2,
+    "felt_reports": 3,
     "tsunami_flag": false,
     "dyfi_points": [
       {
         "lat": 33.6833125,
         "lon": -118.0087225,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 33.8007175,
+        "lon": -117.9884925,
         "intensity": 2.7,
         "responses": 1
       },
