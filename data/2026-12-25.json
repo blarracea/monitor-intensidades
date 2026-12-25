@@ -296,7 +296,7 @@
     "id": "us7000u8ek",
     "source": "usgs",
     "time": "2026-12-25T02:47:09.136000+00:00",
-    "updated": "2026-12-25T04:38:37.575000+00:00",
+    "updated": "2026-12-25T04:46:27.366000+00:00",
     "lat": -27.0567,
     "lon": 26.5181,
     "depth_km": 10,
@@ -305,7 +305,7 @@
     "place": "17 km WSW of Orkney, South Africa",
     "cdi": 4.5,
     "mmi": null,
-    "felt_reports": 5,
+    "felt_reports": 6,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -327,14 +327,20 @@
         "responses": 1
       },
       {
-        "lat": -26.982165000000002,
-        "lon": 26.682555,
-        "intensity": 2.7,
+        "lat": -27.09971,
+        "lon": 26.773015,
+        "intensity": 2.9,
         "responses": 1
       },
       {
         "lat": -26.2022175,
         "lon": 28.045945,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": -26.982165000000002,
+        "lon": 26.682555,
         "intensity": 2.7,
         "responses": 1
       }
@@ -483,22 +489,22 @@
     "id": "nc75483806",
     "source": "usgs",
     "time": "2026-12-25T03:54:25.430000+00:00",
-    "updated": "2026-12-25T04:34:05.076000+00:00",
+    "updated": "2026-12-25T04:48:04.200000+00:00",
     "lat": 36.4063339233398,
     "lon": -120.960998535156,
     "depth_km": 9.84000015258789,
     "magnitude": 3.59,
     "mag_type": "mw",
     "place": "21 km SE of Pinnacles, CA",
-    "cdi": 2,
+    "cdi": 2.2,
     "mmi": 3.914,
     "felt_reports": 1,
     "tsunami_flag": false,
     "dyfi_points": [
       {
-        "lat": 36.215675000000005,
-        "lon": -121.1254075,
-        "intensity": 2,
+        "lat": 37.7885125,
+        "lon": -122.43781,
+        "intensity": 2.2,
         "responses": 1
       }
     ],
