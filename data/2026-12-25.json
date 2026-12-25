@@ -519,7 +519,7 @@
     "id": "nc75483806",
     "source": "usgs",
     "time": "2026-12-25T03:54:25.430000+00:00",
-    "updated": "2026-12-25T05:57:45.799000+00:00",
+    "updated": "2026-12-25T17:04:22.818000+00:00",
     "lat": 36.4063339233398,
     "lon": -120.960998535156,
     "depth_km": 9.84000015258789,
@@ -528,9 +528,15 @@
     "place": "21 km SE of Pinnacles, CA",
     "cdi": 2.2,
     "mmi": 3.914,
-    "felt_reports": 1,
+    "felt_reports": 2,
     "tsunami_flag": false,
     "dyfi_points": [
+      {
+        "lat": 37.091984999999994,
+        "lon": -122.0491675,
+        "intensity": 2.2,
+        "responses": 1
+      },
       {
         "lat": 37.7885125,
         "lon": -122.43781,
@@ -1670,6 +1676,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484056",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "aka2026zmnweh",
+    "source": "usgs",
+    "time": "2026-12-25T17:00:22.378000+00:00",
+    "updated": "2026-12-25T17:03:21.946000+00:00",
+    "lat": 61.549,
+    "lon": -149.667,
+    "depth_km": 27.9,
+    "magnitude": 2.7,
+    "mag_type": "ml",
+    "place": "5 km NW of Knik-Fairview, Alaska",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmnweh",
     "relevant": false,
     "keywords_matched": []
   }
