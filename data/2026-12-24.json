@@ -3568,7 +3568,7 @@
     "id": "us7000u8dl",
     "source": "usgs",
     "time": "2026-12-24T23:00:23.005000+00:00",
-    "updated": "2026-12-25T00:26:12.633000+00:00",
+    "updated": "2026-12-25T04:21:22.594000+00:00",
     "lat": 35.4465,
     "lon": 139.4503,
     "depth_km": 106.938,
@@ -3577,9 +3577,15 @@
     "place": "2 km S of Yamato, Japan",
     "cdi": 2.7,
     "mmi": null,
-    "felt_reports": 6,
+    "felt_reports": 7,
     "tsunami_flag": false,
     "dyfi_points": [
+      {
+        "lat": 35.751915,
+        "lon": 139.479185,
+        "intensity": 2.7,
+        "responses": 1
+      },
       {
         "lat": 35.68332,
         "lon": 139.7899,
@@ -3593,14 +3599,14 @@
         "responses": 1
       },
       {
-        "lat": 35.751915,
-        "lon": 139.479185,
-        "intensity": 2.7,
+        "lat": 35.3108,
+        "lon": 139.5314875,
+        "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 35.3108,
-        "lon": 139.5314875,
+        "lat": 35.683095,
+        "lon": 139.767805,
         "intensity": 2.2,
         "responses": 1
       },
@@ -3611,9 +3617,9 @@
         "responses": 1
       },
       {
-        "lat": 35.683095,
-        "lon": 139.767805,
-        "intensity": 2.2,
+        "lat": 35.7103625,
+        "lon": 139.7894925,
+        "intensity": 2,
         "responses": 1
       }
     ],
