@@ -296,7 +296,7 @@
     "id": "us7000u8ek",
     "source": "usgs",
     "time": "2026-12-25T02:47:09.136000+00:00",
-    "updated": "2026-12-25T10:23:44.198000+00:00",
+    "updated": "2026-12-25T11:36:18.911000+00:00",
     "lat": -27.0567,
     "lon": 26.5181,
     "depth_km": 10,
@@ -305,7 +305,7 @@
     "place": "17 km WSW of Orkney, South Africa",
     "cdi": 6,
     "mmi": null,
-    "felt_reports": 10,
+    "felt_reports": 11,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -333,6 +333,12 @@
         "responses": 1
       },
       {
+        "lat": -26.8286325,
+        "lon": 26.662855,
+        "intensity": 3.8,
+        "responses": 1
+      },
+      {
         "lat": -26.982142500000002,
         "lon": 26.6724775,
         "intensity": 3.8,
@@ -351,14 +357,14 @@
         "responses": 1
       },
       {
-        "lat": -26.2022175,
-        "lon": 28.045945,
+        "lat": -26.982165000000002,
+        "lon": 26.682555,
         "intensity": 2.7,
         "responses": 1
       },
       {
-        "lat": -26.982165000000002,
-        "lon": 26.682555,
+        "lat": -26.2022175,
+        "lon": 28.045945,
         "intensity": 2.7,
         "responses": 1
       },
@@ -1092,6 +1098,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399438.html",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/399446.html",
+    "source": "csn",
+    "time": "2026-12-25T11:35:27+00:00",
+    "updated": "2026-12-25T11:35:27+00:00",
+    "lat": -21.02,
+    "lon": -69.11,
+    "depth_km": 112.0,
+    "magnitude": 2.7,
+    "mag_type": "MLv",
+    "place": "52 km al SO de Mina Collahuasi, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399446.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399446.html",
     "relevant": false,
     "keywords_matched": []
   }
