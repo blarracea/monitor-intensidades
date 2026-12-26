@@ -698,7 +698,7 @@
     "id": "nm60629736",
     "source": "usgs",
     "time": "2026-12-26T10:10:51.170000+00:00",
-    "updated": "2026-12-26T15:02:03.650000+00:00",
+    "updated": "2026-12-26T15:09:37.710000+00:00",
     "lat": 36.2435,
     "lon": -89.4801666666667,
     "depth_km": 9.96,
@@ -706,7 +706,7 @@
     "mag_type": "mw",
     "place": "2 km SSE of Ridgely, Tennessee",
     "cdi": 4.6,
-    "mmi": 4.845,
+    "mmi": 4.833,
     "felt_reports": 182,
     "tsunami_flag": false,
     "dyfi_points": [
@@ -1755,7 +1755,7 @@
     "id": "nc75484381",
     "source": "usgs",
     "time": "2026-12-26T14:39:12.260000+00:00",
-    "updated": "2026-12-26T14:52:25.277000+00:00",
+    "updated": "2026-12-26T15:07:26.348000+00:00",
     "lat": 36.6326675415039,
     "lon": -121.272331237793,
     "depth_km": 7.51999998092651,
@@ -1780,27 +1780,77 @@
   {
     "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/399626.html",
     "source": "csn",
-    "time": "2026-12-26T14:57:29+00:00",
-    "updated": "2026-12-26T14:57:29+00:00",
-    "lat": -26.19,
-    "lon": -71.18,
-    "depth_km": 10.0,
-    "magnitude": 5.5,
+    "time": "2026-12-26T14:57:32+00:00",
+    "updated": "2026-12-26T14:57:32+00:00",
+    "lat": -26.26,
+    "lon": -70.77,
+    "depth_km": 43.0,
+    "magnitude": 5.4,
     "mag_type": "MLv",
-    "place": "59 km al O de Chañaral, Chile",
+    "place": "17 km al NO de Chañaral, Chile",
     "cdi": null,
     "mmi": null,
     "felt_reports": null,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
-    "senapred_url": null,
+    "dyfi_points": [
+      {
+        "lat": -25.4078293,
+        "lon": -70.4858424,
+        "intensity": 3,
+        "responses": null,
+        "comuna": "Taltal",
+        "region": "Antofagasta"
+      },
+      {
+        "lat": -27.3668,
+        "lon": -70.3323,
+        "intensity": 5,
+        "responses": null,
+        "comuna": "Copiapó",
+        "region": "Atacama"
+      },
+      {
+        "lat": -27.4680505,
+        "lon": -70.2649307,
+        "intensity": 5,
+        "responses": null,
+        "comuna": "Tierra Amarilla",
+        "region": "Atacama"
+      },
+      {
+        "lat": -26.347934,
+        "lon": -70.6223617,
+        "intensity": 5,
+        "responses": null,
+        "comuna": "Chañaral",
+        "region": "Atacama"
+      },
+      {
+        "lat": -27.0675545,
+        "lon": -70.8222047,
+        "intensity": 5,
+        "responses": null,
+        "comuna": "Caldera",
+        "region": "Atacama"
+      },
+      {
+        "lat": -26.3910794,
+        "lon": -70.0459281,
+        "intensity": 4,
+        "responses": null,
+        "comuna": "Diego de Almagro",
+        "region": "Atacama"
+      }
+    ],
+    "intensity_source": "csn",
+    "senapred_url": "https://senapred.cl/evento/sismo-de-mediana-intensidad-en-la-region-de-atacama-2026-12-26-12-01-02",
     "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399626.html",
     "usgs_url": null,
     "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026zofu",
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399626.html",
     "relevant": true,
-    "keywords_matched": []
+    "keywords_matched": [],
+    "senapred_match_time": "2026-12-26T12:01:02-03:00"
   }
 ]
