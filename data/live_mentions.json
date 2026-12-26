@@ -1,6 +1,22 @@
 [
   {
     "platform": "mastodon",
+    "link": "https://flipboard.com/@thehindu/the-hindu-f6nlh2c8z/-/a-ggGeKXScSbaTDsqrP2g3qw%3Aa%3A2437248393-%2F0",
+    "text": "Floral tributes, prayers mark tsunami anniversary https://www. thehindu.com/news/cities/Tiruc hirapalli/floral-tributes-prayers-mark-tsunami-anniversary/article71859100.ece?utm_source=flipboard&utm_medium=activitypub Posted into The Hindu @ the-hindu-TheHindu",
+    "author_handle": "TheHindu@flipboard.com",
+    "author_name": "The Hindu Group",
+    "author_avatar": "https://files.mastodon.social/cache/accounts/avatars/113/443/732/891/815/441/original/ab002d159d11861d.png",
+    "published": "2026-12-26T12:42:33+00:00",
+    "like_count": 0,
+    "keywords_matched": [
+      "tsunami"
+    ],
+    "place": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "platform": "mastodon",
     "link": "https://welley.social/g/hndigest/@best/posts/pt_01mas4qjdge55rbf9qckm1d4z7",
     "text": "How to influence your coworker's agents sitong.dev · 10 points · 1 comments · HN thread TL;DR Sitong Peng argues that rules in AGENTS.md either micromanage agents or bloat their context, so teams should steer coworkers' agents through the codebase itself and CI static analysis instead. As a case study, she removed 24,000 TypeScript test type assertions (growing by 3,000 a month) to zero using codebase refactors and static-analysis gates, while normal work continued. AGENTS.md rules are either ineffective micromanagement or context bloat when many people's agents ship to the same repo. Agents, like humans, copy nearby patterns and cut corners, so the right choice should be the easy choice. Trust in agent output starts in the codebase: opinionated architecture with many good examples and no bad ones. Static analysis in CI (tsc and lint-style gates) can steer agents away from unwanted patterns across a whole team. Case study: 24,000 type assertions in TypeScript tests, growing 3,000 per month, were driven to zero in four phases. Phases included replacing assertions with typed mocks, building a library of reusable well-typed mocks for frequently tested systems, and adding gates to block regressions. Discussion The thread is a single short comment, so there is little discussion. The one commenter agrees they use the same approach but says the volume of agent-generated changes is overwhelming and they only have one bucket to keep up, a mood of practical agreement tinged with frustration about scale. Same approach works, but volume overwhelms a single person (a few): moltar says they do the same thing, but the flood of agent-generated code is like a tsunami and one person cannot keep up with it alone. # AIAgents # CodeQuality # TypeScript # StaticAnalysis # CodeGardening",
     "author_handle": "hndigest_best@welley.social",
