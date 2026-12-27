@@ -1787,7 +1787,7 @@
     "id": "pr2026361000",
     "source": "usgs",
     "time": "2026-12-27T18:14:28.550000+00:00",
-    "updated": "2026-12-27T20:38:08.443000+00:00",
+    "updated": "2026-12-27T20:59:29.399000+00:00",
     "lat": 18.255,
     "lon": -66.1336,
     "depth_km": 48,
@@ -1796,7 +1796,7 @@
     "place": "3 km W of Aguas Buenas, Puerto Rico",
     "cdi": 3.8,
     "mmi": 3.658,
-    "felt_reports": 7,
+    "felt_reports": 9,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -1824,6 +1824,18 @@
         "responses": 1
       },
       {
+        "lat": 18.4053425,
+        "lon": -66.0895725,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 18.206325,
+        "lon": -66.064555,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
         "lat": 18.3081575,
         "lon": -66.2330025,
         "intensity": 2.2,
@@ -1836,9 +1848,9 @@
         "responses": 1
       },
       {
-        "lat": 18.206325,
-        "lon": -66.064555,
-        "intensity": 2.2,
+        "lat": 18.3967475,
+        "lon": -66.11809,
+        "intensity": 2,
         "responses": 1
       }
     ],
@@ -2045,22 +2057,40 @@
     "id": "nc75484811",
     "source": "usgs",
     "time": "2026-12-27T20:47:09.530000+00:00",
-    "updated": "2026-12-27T20:54:20.860000+00:00",
+    "updated": "2026-12-27T20:57:14.853000+00:00",
     "lat": 40.4496650695801,
     "lon": -124.228164672852,
     "depth_km": 27.7000007629395,
     "magnitude": 3.4,
     "mag_type": "ml",
     "place": "12 km WSW of Rio Dell, CA",
-    "cdi": 3.4,
+    "cdi": 3.2,
     "mmi": null,
-    "felt_reports": 2,
+    "felt_reports": 5,
     "tsunami_flag": false,
     "dyfi_points": [
+      {
+        "lat": 40.595435,
+        "lon": -124.1640975,
+        "intensity": 3.3,
+        "responses": 2
+      },
       {
         "lat": 40.5957875,
         "lon": -124.12865,
         "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 40.5059425,
+        "lon": -124.103535,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.78846,
+        "lon": -122.426455,
+        "intensity": 1,
         "responses": 1
       }
     ],
@@ -2071,6 +2101,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484811",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/399808.html",
+    "source": "csn",
+    "time": "2026-12-27T20:53:20+00:00",
+    "updated": "2026-12-27T20:53:20+00:00",
+    "lat": -30.68,
+    "lon": -71.65,
+    "depth_km": 27.0,
+    "magnitude": 2.6,
+    "mag_type": "MLv",
+    "place": "3 km al SE de Parque Fray Jorge, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399808.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399808.html",
     "relevant": false,
     "keywords_matched": []
   }
