@@ -1793,7 +1793,7 @@
     "id": "pr2026361000",
     "source": "usgs",
     "time": "2026-12-27T18:14:28.550000+00:00",
-    "updated": "2026-12-27T20:59:29.399000+00:00",
+    "updated": "2026-12-27T21:47:27.512000+00:00",
     "lat": 18.255,
     "lon": -66.1336,
     "depth_km": 48,
@@ -1802,7 +1802,7 @@
     "place": "3 km W of Aguas Buenas, Puerto Rico",
     "cdi": 3.8,
     "mmi": 3.658,
-    "felt_reports": 9,
+    "felt_reports": 10,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -1812,14 +1812,14 @@
         "responses": 1
       },
       {
-        "lat": 18.3454875,
-        "lon": -66.317515,
+        "lat": 18.2233525,
+        "lon": -65.9981325,
         "intensity": 3.1,
         "responses": 1
       },
       {
-        "lat": 18.2233525,
-        "lon": -65.9981325,
+        "lat": 18.3454875,
+        "lon": -66.317515,
         "intensity": 3.1,
         "responses": 1
       },
@@ -1836,14 +1836,20 @@
         "responses": 1
       },
       {
-        "lat": 18.206325,
-        "lon": -66.064555,
-        "intensity": 2.2,
+        "lat": 18.26927,
+        "lon": -66.7062775,
+        "intensity": 2.7,
         "responses": 1
       },
       {
         "lat": 18.3081575,
         "lon": -66.2330025,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 18.206325,
+        "lon": -66.064555,
         "intensity": 2.2,
         "responses": 1
       },
@@ -2222,6 +2228,32 @@
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wi",
     "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "us7000u8wj",
+    "source": "usgs",
+    "time": "2026-12-27T21:29:20.311000+00:00",
+    "updated": "2026-12-27T21:50:39.784000+00:00",
+    "lat": -3.4136,
+    "lon": 148.6694,
+    "depth_km": 10,
+    "magnitude": 5.8,
+    "mag_type": "mww",
+    "place": "217 km SE of Lorengau, Papua New Guinea",
+    "cdi": null,
+    "mmi": 0,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026zqow",
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj",
+    "relevant": true,
     "keywords_matched": []
   }
 ]
