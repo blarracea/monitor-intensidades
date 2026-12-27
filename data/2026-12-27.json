@@ -1538,7 +1538,7 @@
     "id": "us7000u8v8",
     "source": "usgs",
     "time": "2026-12-27T18:14:27.745000+00:00",
-    "updated": "2026-12-27T18:42:25.237000+00:00",
+    "updated": "2026-12-27T18:49:38.588000+00:00",
     "lat": 18.2744,
     "lon": -66.1284,
     "depth_km": 45.403,
@@ -1547,18 +1547,24 @@
     "place": "3 km NW of Aguas Buenas, Puerto Rico",
     "cdi": 3.8,
     "mmi": 3.658,
-    "felt_reports": 21,
+    "felt_reports": 33,
     "tsunami_flag": false,
     "dyfi_points": [
       {
-        "lat": 18.371215,
-        "lon": -66.2225425,
+        "lat": 18.216495000000002,
+        "lon": -66.13997,
         "intensity": 3.8,
         "responses": 1
       },
       {
-        "lat": 18.35992,
-        "lon": -66.0714225,
+        "lat": 18.323082499999998,
+        "lon": -66.0247775,
+        "intensity": 3.8,
+        "responses": 1
+      },
+      {
+        "lat": 18.371215,
+        "lon": -66.2225425,
         "intensity": 3.8,
         "responses": 1
       },
@@ -1569,8 +1575,8 @@
         "responses": 1
       },
       {
-        "lat": 18.216495000000002,
-        "lon": -66.13997,
+        "lat": 18.35992,
+        "lon": -66.0714225,
         "intensity": 3.8,
         "responses": 1
       },
@@ -1599,15 +1605,33 @@
         "responses": 1
       },
       {
+        "lat": 18.3864125,
+        "lon": -66.0331475,
+        "intensity": 3.3,
+        "responses": 1
+      },
+      {
+        "lat": 18.2418475,
+        "lon": -66.0261625,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
         "lat": 18.4816725,
         "lon": -67.1294925,
         "intensity": 3.1,
         "responses": 1
       },
       {
-        "lat": 18.369525,
-        "lon": -66.109085,
-        "intensity": 2.7,
+        "lat": 18.34468,
+        "lon": -66.26078749999999,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 18.3606425,
+        "lon": -66.11869,
+        "intensity": 3,
         "responses": 1
       },
       {
@@ -1617,8 +1641,20 @@
         "responses": 1
       },
       {
-        "lat": 17.99928,
-        "lon": -65.89424249999999,
+        "lat": 18.369525,
+        "lon": -66.109085,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 18.3140575,
+        "lon": -66.02493,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 18.415655,
+        "lon": -66.1745325,
         "intensity": 2.2,
         "responses": 1
       },
@@ -1629,21 +1665,27 @@
         "responses": 1
       },
       {
-        "lat": 18.415655,
-        "lon": -66.1745325,
+        "lat": 18.3542475,
+        "lon": -66.298465,
         "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 18.4050525,
-        "lon": -66.07066,
-        "intensity": 2,
+        "lat": 18.3973175,
+        "lon": -66.1559125,
+        "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 18.2508725,
-        "lon": -66.02601,
-        "intensity": 2,
+        "lat": 18.360065,
+        "lon": -66.0808775,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 17.99928,
+        "lon": -65.89424249999999,
+        "intensity": 2.2,
         "responses": 1
       },
       {
@@ -1653,8 +1695,26 @@
         "responses": 1
       },
       {
+        "lat": 18.4050525,
+        "lon": -66.07066,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 18.030137500000002,
+        "lon": -66.36953249999999,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 18.23326,
         "lon": -66.054655,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 18.2508725,
+        "lon": -66.02601,
         "intensity": 2,
         "responses": 1
       },
