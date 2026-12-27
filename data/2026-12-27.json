@@ -1272,7 +1272,7 @@
     "id": "nc75484716",
     "source": "usgs",
     "time": "2026-12-27T13:40:57.420000+00:00",
-    "updated": "2026-12-27T16:25:04.397000+00:00",
+    "updated": "2026-12-27T18:51:42.062000+00:00",
     "lat": 37.7934989929199,
     "lon": -121.954002380371,
     "depth_km": 8.15999984741211,
@@ -1281,13 +1281,19 @@
     "place": "3 km NE of San Ramon, CA",
     "cdi": 2,
     "mmi": null,
-    "felt_reports": 1,
+    "felt_reports": 2,
     "tsunami_flag": false,
     "dyfi_points": [
       {
         "lat": 37.794485,
         "lon": -121.9834475,
         "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.748605,
+        "lon": -121.89327,
+        "intensity": 1,
         "responses": 1
       }
     ],
