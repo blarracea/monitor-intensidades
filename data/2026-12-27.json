@@ -1787,7 +1787,7 @@
     "id": "pr2026361000",
     "source": "usgs",
     "time": "2026-12-27T18:14:28.550000+00:00",
-    "updated": "2026-12-27T20:35:18.328000+00:00",
+    "updated": "2026-12-27T20:38:08.443000+00:00",
     "lat": 18.255,
     "lon": -66.1336,
     "depth_km": 48,
@@ -1796,7 +1796,7 @@
     "place": "3 km W of Aguas Buenas, Puerto Rico",
     "cdi": 3.8,
     "mmi": 3.658,
-    "felt_reports": 6,
+    "felt_reports": 7,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -1812,9 +1812,21 @@
         "responses": 1
       },
       {
+        "lat": 18.2233525,
+        "lon": -65.9981325,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
         "lat": 18.3508925,
         "lon": -66.0715775,
         "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 18.3081575,
+        "lon": -66.2330025,
+        "intensity": 2.2,
         "responses": 1
       },
       {
@@ -1824,8 +1836,8 @@
         "responses": 1
       },
       {
-        "lat": 18.3081575,
-        "lon": -66.2330025,
+        "lat": 18.206325,
+        "lon": -66.064555,
         "intensity": 2.2,
         "responses": 1
       }
