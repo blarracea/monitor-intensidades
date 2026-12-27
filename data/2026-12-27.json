@@ -2057,16 +2057,16 @@
     "id": "nc75484811",
     "source": "usgs",
     "time": "2026-12-27T20:47:09.530000+00:00",
-    "updated": "2026-12-27T20:57:14.853000+00:00",
+    "updated": "2026-12-27T21:03:09.762000+00:00",
     "lat": 40.4496650695801,
     "lon": -124.228164672852,
     "depth_km": 27.7000007629395,
     "magnitude": 3.4,
     "mag_type": "ml",
     "place": "12 km WSW of Rio Dell, CA",
-    "cdi": 3.2,
+    "cdi": 3.1,
     "mmi": null,
-    "felt_reports": 5,
+    "felt_reports": 10,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -2076,14 +2076,44 @@
         "responses": 2
       },
       {
+        "lat": 40.533515,
+        "lon": -124.044955,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 40.57643,
+        "lon": -124.258285,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
         "lat": 40.5957875,
         "lon": -124.12865,
         "intensity": 3.1,
         "responses": 1
       },
       {
+        "lat": 40.595555,
+        "lon": -124.1522825,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 40.58518,
+        "lon": -124.28208,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 40.5059425,
         "lon": -124.103535,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 40.594315,
+        "lon": -124.27044,
         "intensity": 2,
         "responses": 1
       },
