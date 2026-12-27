@@ -208,7 +208,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026zpcx",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ra",
     "relevant": true,
@@ -543,7 +543,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026zpfz",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rs",
     "relevant": true,
@@ -647,7 +647,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026zphn",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ry",
     "relevant": false,
@@ -907,7 +907,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026zppg",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8sg",
     "relevant": true,
@@ -1115,7 +1115,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026zpvl",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tj",
     "relevant": true,
@@ -1236,7 +1236,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026zpww",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tp",
     "relevant": false,
@@ -1781,7 +1781,7 @@
     "id": "pr2026361000",
     "source": "usgs",
     "time": "2026-12-27T18:14:28.550000+00:00",
-    "updated": "2026-12-27T19:03:47.297000+00:00",
+    "updated": "2026-12-27T19:06:20.583000+00:00",
     "lat": 18.255,
     "lon": -66.1336,
     "depth_km": 48,
@@ -1790,12 +1790,12 @@
     "place": "3 km W of Aguas Buenas, Puerto Rico",
     "cdi": 3.8,
     "mmi": 3.658,
-    "felt_reports": 39,
+    "felt_reports": 40,
     "tsunami_flag": false,
     "dyfi_points": [
       {
-        "lat": 18.323082499999998,
-        "lon": -66.0247775,
+        "lat": 18.1259425,
+        "lon": -66.122555,
         "intensity": 3.8,
         "responses": 1
       },
@@ -1806,20 +1806,20 @@
         "responses": 1
       },
       {
-        "lat": 18.216495000000002,
-        "lon": -66.13997,
-        "intensity": 3.8,
-        "responses": 1
-      },
-      {
         "lat": 18.371215,
         "lon": -66.2225425,
         "intensity": 3.8,
         "responses": 1
       },
       {
-        "lat": 18.1259425,
-        "lon": -66.122555,
+        "lat": 18.216495000000002,
+        "lon": -66.13997,
+        "intensity": 3.8,
+        "responses": 1
+      },
+      {
+        "lat": 18.323082499999998,
+        "lon": -66.0247775,
         "intensity": 3.8,
         "responses": 1
       },
@@ -1836,14 +1836,14 @@
         "responses": 2
       },
       {
-        "lat": 18.2516025,
-        "lon": -66.073245,
+        "lat": 18.370935,
+        "lon": -66.2036325,
         "intensity": 3.4,
         "responses": 1
       },
       {
-        "lat": 18.370935,
-        "lon": -66.2036325,
+        "lat": 18.2516025,
+        "lon": -66.073245,
         "intensity": 3.4,
         "responses": 1
       },
@@ -1854,8 +1854,8 @@
         "responses": 1
       },
       {
-        "lat": 18.2418475,
-        "lon": -66.0261625,
+        "lat": 18.34468,
+        "lon": -66.26078749999999,
         "intensity": 3.1,
         "responses": 1
       },
@@ -1866,8 +1866,8 @@
         "responses": 1
       },
       {
-        "lat": 18.34468,
-        "lon": -66.26078749999999,
+        "lat": 18.2418475,
+        "lon": -66.0261625,
         "intensity": 3.1,
         "responses": 1
       },
@@ -1875,18 +1875,6 @@
         "lat": 18.3606425,
         "lon": -66.11869,
         "intensity": 3,
-        "responses": 1
-      },
-      {
-        "lat": 18.3140575,
-        "lon": -66.02493,
-        "intensity": 2.7,
-        "responses": 1
-      },
-      {
-        "lat": 18.09928,
-        "lon": -66.15132,
-        "intensity": 2.7,
         "responses": 1
       },
       {
@@ -1902,14 +1890,20 @@
         "responses": 1
       },
       {
-        "lat": 18.45921,
-        "lon": -66.0697425,
-        "intensity": 2.2,
+        "lat": 18.3140575,
+        "lon": -66.02493,
+        "intensity": 2.7,
         "responses": 1
       },
       {
-        "lat": 18.3973175,
-        "lon": -66.1559125,
+        "lat": 18.09928,
+        "lon": -66.15132,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 18.26878,
+        "lon": -66.01625250000001,
         "intensity": 2.2,
         "responses": 1
       },
@@ -1920,26 +1914,14 @@
         "responses": 1
       },
       {
-        "lat": 18.307045000000002,
-        "lon": -66.15738999999999,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 18.26878,
-        "lon": -66.01625250000001,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
         "lat": 17.99928,
         "lon": -65.89424249999999,
         "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 18.415655,
-        "lon": -66.1745325,
+        "lat": 18.4139325,
+        "lon": -66.0610525,
         "intensity": 2.2,
         "responses": 1
       },
@@ -1950,33 +1932,33 @@
         "responses": 1
       },
       {
-        "lat": 18.3542475,
-        "lon": -66.298465,
+        "lat": 18.3973175,
+        "lon": -66.1559125,
         "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 18.098435000000002,
-        "lon": -65.905305,
-        "intensity": 2,
+        "lat": 18.45921,
+        "lon": -66.0697425,
+        "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 18.4050525,
-        "lon": -66.07066,
-        "intensity": 2,
+        "lat": 18.307045000000002,
+        "lon": -66.15738999999999,
+        "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 18.34084,
-        "lon": -65.994425,
-        "intensity": 2,
+        "lat": 18.415655,
+        "lon": -66.1745325,
+        "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 18.4229575,
-        "lon": -66.06089750000001,
-        "intensity": 2,
+        "lat": 18.3542475,
+        "lon": -66.298465,
+        "intensity": 2.2,
         "responses": 1
       },
       {
@@ -1992,8 +1974,32 @@
         "responses": 1
       },
       {
+        "lat": 18.34084,
+        "lon": -65.994425,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 18.23326,
         "lon": -66.054655,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 18.4229575,
+        "lon": -66.06089750000001,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 18.098435000000002,
+        "lon": -65.905305,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 18.4050525,
+        "lon": -66.07066,
         "intensity": 2,
         "responses": 1
       },
@@ -2063,6 +2069,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399793.html",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "uu80168836",
+    "source": "usgs",
+    "time": "2026-12-27T18:38:55.900000+00:00",
+    "updated": "2026-12-27T19:07:50.100000+00:00",
+    "lat": 37.7051666666667,
+    "lon": -112.677666666667,
+    "depth_km": 7.95,
+    "magnitude": 2.57,
+    "mag_type": "ml",
+    "place": "15 km E of Brian Head, Utah",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80168836",
     "relevant": false,
     "keywords_matched": []
   }
