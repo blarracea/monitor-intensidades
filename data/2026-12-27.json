@@ -1099,19 +1099,38 @@
     "id": "us7000u8tp",
     "source": "usgs",
     "time": "2026-12-27T12:29:03.508000+00:00",
-    "updated": "2026-12-27T13:15:41.040000+00:00",
+    "updated": "2026-12-27T13:33:58.688000+00:00",
     "lat": 32.9329,
     "lon": 76.3612,
     "depth_km": 10,
     "magnitude": 4.9,
     "mag_type": "mb",
     "place": "47 km NNE of Chamba, India",
-    "cdi": null,
+    "cdi": 3.4,
     "mmi": null,
-    "felt_reports": 0,
+    "felt_reports": 3,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 32.52763,
+        "lon": 76.14466999999999,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 32.2159575,
+        "lon": 77.20174,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 33.145015,
+        "lon": 75.552195,
+        "intensity": 2.7,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
