@@ -1170,7 +1170,7 @@ h2.live-feed-title {
      como una lista con scroll propio, en vez de una pagina kilometrica. */
   #live-feed-body,
   #social-feed-body {
-    max-height: 60vh; /* la lista ocupa hasta 60% del alto de la pantalla y se desplaza por dentro */
+    max-height: 300px; /* la lista llega hasta 300px y se desplaza por dentro */
   }
 
   /* El "flex: 3 1 0; min-height: 140px" de ".stack-column .week-chart-panel"
