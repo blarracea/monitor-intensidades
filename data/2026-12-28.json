@@ -1658,7 +1658,7 @@
     "id": "tx2026zntsph",
     "source": "usgs",
     "time": "2026-12-28T14:22:26.726000+00:00",
-    "updated": "2026-12-28T17:37:21.210000+00:00",
+    "updated": "2026-12-28T20:29:33.813000+00:00",
     "lat": 31.902,
     "lon": -102.054,
     "depth_km": 8.4473,
@@ -1667,7 +1667,7 @@
     "place": "10 km SSE of Midland, Texas",
     "cdi": 4.3,
     "mmi": null,
-    "felt_reports": 25,
+    "felt_reports": 26,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -1677,14 +1677,14 @@
         "responses": 1
       },
       {
-        "lat": 31.932479999999998,
-        "lon": -102.149405,
+        "lat": 32.01189,
+        "lon": -102.07287,
         "intensity": 4.3,
         "responses": 1
       },
       {
-        "lat": 32.01189,
-        "lon": -102.07287,
+        "lat": 31.932479999999998,
+        "lon": -102.149405,
         "intensity": 4.3,
         "responses": 1
       },
@@ -1695,16 +1695,16 @@
         "responses": 1
       },
       {
-        "lat": 31.94833,
-        "lon": -102.05374,
-        "intensity": 3.8,
-        "responses": 1
-      },
-      {
         "lat": 31.912535,
         "lon": -102.06545249999999,
         "intensity": 3.8,
         "responses": 2
+      },
+      {
+        "lat": 31.94833,
+        "lon": -102.05374,
+        "intensity": 3.8,
+        "responses": 1
       },
       {
         "lat": 31.93319,
@@ -1713,20 +1713,20 @@
         "responses": 2
       },
       {
-        "lat": 31.957585,
-        "lon": -102.06402,
+        "lat": 31.8908825,
+        "lon": -102.30922,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 31.92982,
+        "lon": -102.033185,
         "intensity": 3.1,
         "responses": 1
       },
       {
         "lat": 31.941015,
         "lon": -102.127995,
-        "intensity": 3.1,
-        "responses": 1
-      },
-      {
-        "lat": 31.8908825,
-        "lon": -102.30922,
         "intensity": 3.1,
         "responses": 1
       },
@@ -1743,6 +1743,12 @@
         "responses": 1
       },
       {
+        "lat": 31.957585,
+        "lon": -102.06402,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
         "lat": 31.8730825,
         "lon": -102.32031,
         "intensity": 2.9,
@@ -1755,14 +1761,14 @@
         "responses": 2
       },
       {
-        "lat": 32.020160000000004,
-        "lon": -102.040855,
+        "lat": 32.012855,
+        "lon": -102.11517,
         "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 32.012855,
-        "lon": -102.11517,
+        "lat": 32.020160000000004,
+        "lon": -102.040855,
         "intensity": 2.2,
         "responses": 1
       },
@@ -1773,14 +1779,14 @@
         "responses": 1
       },
       {
-        "lat": 31.986305,
-        "lon": -102.13716,
+        "lat": 31.993380000000002,
+        "lon": -102.0523,
         "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 31.993380000000002,
-        "lon": -102.0523,
+        "lat": 31.986305,
+        "lon": -102.13716,
         "intensity": 2,
         "responses": 1
       },
@@ -2441,6 +2447,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399967.html",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/399968.html",
+    "source": "csn",
+    "time": "2026-12-28T20:22:21+00:00",
+    "updated": "2026-12-28T20:22:21+00:00",
+    "lat": -21.36,
+    "lon": -68.85,
+    "depth_km": 123.0,
+    "magnitude": 2.8,
+    "mag_type": "MLv",
+    "place": "62 km al S de Mina Collahuasi, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399968.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399968.html",
     "relevant": false,
     "keywords_matched": []
   }
