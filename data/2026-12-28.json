@@ -1626,18 +1626,54 @@
     "id": "us7000u90l",
     "source": "usgs",
     "time": "2026-12-28T14:22:27.286000+00:00",
-    "updated": "2026-12-28T14:34:42.576000+00:00",
+    "updated": "2026-12-28T14:43:31.375000+00:00",
     "lat": 31.9037,
     "lon": -102.0507,
     "depth_km": 5,
     "magnitude": 3.1,
     "mag_type": "mb_lg",
     "place": "10 km SSE of Midland, Texas",
-    "cdi": 5,
+    "cdi": 4.3,
     "mmi": null,
-    "felt_reports": 4,
+    "felt_reports": 13,
     "tsunami_flag": false,
     "dyfi_points": [
+      {
+        "lat": 31.93319,
+        "lon": -102.18110250000001,
+        "intensity": 5,
+        "responses": 1
+      },
+      {
+        "lat": 31.994115,
+        "lon": -102.084015,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 31.950025,
+        "lon": -102.127715,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 31.921545000000002,
+        "lon": -102.06516500000001,
+        "intensity": 3.4,
+        "responses": 2
+      },
+      {
+        "lat": 31.950975,
+        "lon": -102.169985,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 32.066919999999996,
+        "lon": -102.11347,
+        "intensity": 3.3,
+        "responses": 1
+      },
       {
         "lat": 32.020160000000004,
         "lon": -102.040855,
@@ -1645,14 +1681,26 @@
         "responses": 1
       },
       {
-        "lat": 31.993380000000002,
-        "lon": -102.0523,
+        "lat": 31.912775,
+        "lon": -102.076015,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 32.003125000000004,
+        "lon": -102.08373,
         "intensity": 2,
         "responses": 1
       },
       {
         "lat": 31.986305,
         "lon": -102.13716,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 31.993380000000002,
+        "lon": -102.0523,
         "intensity": 2,
         "responses": 1
       }
@@ -1664,6 +1712,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u90l",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "us7000u90m",
+    "source": "usgs",
+    "time": "2026-12-28T14:25:23.613000+00:00",
+    "updated": "2026-12-28T14:41:24.040000+00:00",
+    "lat": -21.0791,
+    "lon": -178.5066,
+    "depth_km": 535.469,
+    "magnitude": 4.9,
+    "mag_type": "mb",
+    "place": "Fiji region",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u90m",
     "relevant": false,
     "keywords_matched": []
   }
