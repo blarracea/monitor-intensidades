@@ -887,7 +887,7 @@
     "id": "us7000u8z1",
     "source": "usgs",
     "time": "2026-12-28T07:08:44.591000+00:00",
-    "updated": "2026-12-28T07:30:51.081000+00:00",
+    "updated": "2026-12-28T07:31:38.189000+00:00",
     "lat": -17.9939,
     "lon": -177.8961,
     "depth_km": 618.708,
@@ -926,6 +926,14 @@
     "tsunami_flag": false,
     "dyfi_points": [
       {
+        "lat": -30.3667,
+        "lon": -70.9833,
+        "intensity": 4,
+        "responses": null,
+        "comuna": "Río Hurtado",
+        "region": "Coquimbo"
+      },
+      {
         "lat": -29.5,
         "lon": -71.15,
         "intensity": 3,
@@ -939,6 +947,30 @@
         "intensity": 3,
         "responses": null,
         "comuna": "La Serena",
+        "region": "Coquimbo"
+      },
+      {
+        "lat": -30.2333,
+        "lon": -71.0833,
+        "intensity": 3,
+        "responses": null,
+        "comuna": "Andacollo",
+        "region": "Coquimbo"
+      },
+      {
+        "lat": -30.2578,
+        "lon": -71.4864,
+        "intensity": 2,
+        "responses": null,
+        "comuna": "Tongoy",
+        "region": "Coquimbo"
+      },
+      {
+        "lat": -30.0319,
+        "lon": -70.7081,
+        "intensity": 2,
+        "responses": null,
+        "comuna": "Vicuña",
         "region": "Coquimbo"
       }
     ],
@@ -975,6 +1007,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zriqla",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "aka2026zrizcp",
+    "source": "usgs",
+    "time": "2026-12-28T07:32:02.425000+00:00",
+    "updated": "2026-12-28T07:33:42.731000+00:00",
+    "lat": 56.879,
+    "lon": -156.08,
+    "depth_km": 0.5,
+    "magnitude": 2.5,
+    "mag_type": "ml",
+    "place": "106 km SE of Ugashik, Alaska",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zrizcp",
     "relevant": false,
     "keywords_matched": []
   }
