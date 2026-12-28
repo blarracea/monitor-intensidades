@@ -1625,17 +1625,17 @@
   {
     "id": "tx2026zntsph",
     "source": "usgs",
-    "time": "2026-12-28T14:22:27.084000+00:00",
-    "updated": "2026-12-28T15:34:29.418000+00:00",
-    "lat": 31.909,
-    "lon": -102.064,
-    "depth_km": 10.083,
-    "magnitude": 3.2,
+    "time": "2026-12-28T14:22:26.726000+00:00",
+    "updated": "2026-12-28T15:36:44.636000+00:00",
+    "lat": 31.902,
+    "lon": -102.054,
+    "depth_km": 8.4473,
+    "magnitude": 3.1,
     "mag_type": "ml",
-    "place": "9 km S of Midland, Texas",
+    "place": "10 km SSE of Midland, Texas",
     "cdi": 4.5,
     "mmi": null,
-    "felt_reports": 16,
+    "felt_reports": 17,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -1657,14 +1657,14 @@
         "responses": 1
       },
       {
-        "lat": 32.011645,
-        "lon": -102.062295,
+        "lat": 31.957585,
+        "lon": -102.06402,
         "intensity": 3.1,
         "responses": 1
       },
       {
-        "lat": 31.957585,
-        "lon": -102.06402,
+        "lat": 32.011645,
+        "lon": -102.062295,
         "intensity": 3.1,
         "responses": 1
       },
@@ -1675,20 +1675,26 @@
         "responses": 1
       },
       {
+        "lat": 31.912535,
+        "lon": -102.06545249999999,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
         "lat": 32.002880000000005,
         "lon": -102.07315750000001,
         "intensity": 2.6,
         "responses": 2
       },
       {
-        "lat": 32.012855,
-        "lon": -102.11517,
+        "lat": 32.020160000000004,
+        "lon": -102.040855,
         "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 32.020160000000004,
-        "lon": -102.040855,
+        "lat": 32.012855,
+        "lon": -102.11517,
         "intensity": 2.2,
         "responses": 1
       },
@@ -1699,8 +1705,8 @@
         "responses": 1
       },
       {
-        "lat": 31.986305,
-        "lon": -102.13716,
+        "lat": 32.012135,
+        "lon": -102.0834425,
         "intensity": 2,
         "responses": 1
       },
@@ -1711,14 +1717,14 @@
         "responses": 1
       },
       {
-        "lat": 31.993380000000002,
-        "lon": -102.0523,
+        "lat": 31.986305,
+        "lon": -102.13716,
         "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 32.012135,
-        "lon": -102.0834425,
+        "lat": 31.993380000000002,
+        "lon": -102.0523,
         "intensity": 2,
         "responses": 1
       }
@@ -1905,6 +1911,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399917.html",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/399924.html",
+    "source": "csn",
+    "time": "2026-12-28T15:33:18+00:00",
+    "updated": "2026-12-28T15:33:18+00:00",
+    "lat": -24.06,
+    "lon": -69.68,
+    "depth_km": 79.0,
+    "magnitude": 3.4,
+    "mag_type": "MLv",
+    "place": "67 km al O de Mina La Escondida, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399924.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399924.html",
     "relevant": false,
     "keywords_matched": []
   }
