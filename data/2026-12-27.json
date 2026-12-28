@@ -1837,7 +1837,7 @@
     "id": "pr2026361000",
     "source": "usgs",
     "time": "2026-12-27T18:14:28.550000+00:00",
-    "updated": "2026-12-28T01:19:18.341000+00:00",
+    "updated": "2026-12-28T10:56:08.988000+00:00",
     "lat": 18.255,
     "lon": -66.1336,
     "depth_km": 48,
@@ -1846,7 +1846,7 @@
     "place": "3 km W of Aguas Buenas, Puerto Rico",
     "cdi": 3.1,
     "mmi": 3.658,
-    "felt_reports": 19,
+    "felt_reports": 20,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -1858,6 +1858,18 @@
       {
         "lat": 18.2233525,
         "lon": -65.9981325,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 18.3604975,
+        "lon": -66.1092375,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 18.2603375,
+        "lon": -66.05420000000001,
         "intensity": 3.1,
         "responses": 1
       },
@@ -1874,9 +1886,9 @@
         "responses": 1
       },
       {
-        "lat": 18.2603375,
-        "lon": -66.05420000000001,
-        "intensity": 3.1,
+        "lat": 18.26927,
+        "lon": -66.7062775,
+        "intensity": 2.7,
         "responses": 1
       },
       {
@@ -1892,14 +1904,14 @@
         "responses": 1
       },
       {
-        "lat": 18.26927,
-        "lon": -66.7062775,
-        "intensity": 2.7,
+        "lat": 18.3081575,
+        "lon": -66.2330025,
+        "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 18.3081575,
-        "lon": -66.2330025,
+        "lat": 18.2601925,
+        "lon": -66.04475,
         "intensity": 2.2,
         "responses": 1
       },
@@ -1916,12 +1928,6 @@
         "responses": 1
       },
       {
-        "lat": 18.2601925,
-        "lon": -66.04475,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
         "lat": 18.3880075,
         "lon": -66.13714999999999,
         "intensity": 2.1,
@@ -1934,14 +1940,8 @@
         "responses": 1
       },
       {
-        "lat": 18.3967475,
-        "lon": -66.11809,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 18.153305,
-        "lon": -65.8589925,
+        "lat": 18.2084275,
+        "lon": -66.9150175,
         "intensity": 2,
         "responses": 1
       },
@@ -1952,8 +1952,14 @@
         "responses": 1
       },
       {
-        "lat": 18.2084275,
-        "lon": -66.9150175,
+        "lat": 18.153305,
+        "lon": -65.8589925,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 18.3967475,
+        "lon": -66.11809,
         "intensity": 2,
         "responses": 1
       },
