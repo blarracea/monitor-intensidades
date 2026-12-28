@@ -3,22 +3,34 @@
     "id": "nc75484881",
     "source": "usgs",
     "time": "2026-12-28T00:10:02.730000+00:00",
-    "updated": "2026-12-28T00:17:10.100000+00:00",
+    "updated": "2026-12-28T00:22:23.990000+00:00",
     "lat": 37.7936668395996,
     "lon": -121.954002380371,
     "depth_km": 9.1899995803833,
     "magnitude": 2.93,
     "mag_type": "md",
     "place": "3 km NE of San Ramon, CA",
-    "cdi": 3.6,
+    "cdi": 3.4,
     "mmi": null,
-    "felt_reports": 6,
+    "felt_reports": 27,
     "tsunami_flag": false,
     "dyfi_points": [
+      {
+        "lat": 37.76684,
+        "lon": -121.9157,
+        "intensity": 3.8,
+        "responses": 1
+      },
       {
         "lat": 37.749025,
         "lon": -121.938665,
         "intensity": 3.6,
+        "responses": 1
+      },
+      {
+        "lat": 37.793662499999996,
+        "lon": -121.8925975,
+        "intensity": 3.4,
         "responses": 1
       },
       {
@@ -34,8 +46,38 @@
         "responses": 1
       },
       {
-        "lat": 37.8118975,
-        "lon": -121.91504499999999,
+        "lat": 37.7673475,
+        "lon": -121.9724625,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 37.812405,
+        "lon": -121.97184,
+        "intensity": 2.9,
+        "responses": 1
+      },
+      {
+        "lat": 37.839445,
+        "lon": -121.971465,
+        "intensity": 2.7,
+        "responses": 2
+      },
+      {
+        "lat": 37.758135,
+        "lon": -121.94989,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 37.830625,
+        "lon": -121.99431,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 37.75953,
+        "lon": -122.1201525,
         "intensity": 2.2,
         "responses": 1
       },
@@ -46,8 +88,62 @@
         "responses": 1
       },
       {
+        "lat": 37.8118975,
+        "lon": -121.91504499999999,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
         "lat": 37.821712500000004,
         "lon": -122.0057975,
+        "intensity": 2.2,
+        "responses": 2
+      },
+      {
+        "lat": 37.776362500000005,
+        "lon": -121.97233750000001,
+        "intensity": 2.2,
+        "responses": 2
+      },
+      {
+        "lat": 37.80278,
+        "lon": -121.9038175,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.930589999999995,
+        "lon": -122.095365,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.80257,
+        "lon": -121.8811025,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.730895,
+        "lon": -121.927575,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.830725,
+        "lon": -122.005675,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.793875,
+        "lon": -121.9153075,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.749125,
+        "lon": -121.95001500000001,
         "intensity": 2,
         "responses": 1
       }
