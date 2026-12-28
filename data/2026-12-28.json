@@ -300,7 +300,7 @@
     "id": "nc75484906",
     "source": "usgs",
     "time": "2026-12-28T00:25:09.140000+00:00",
-    "updated": "2026-12-28T01:27:23.410000+00:00",
+    "updated": "2026-12-28T01:53:39.669000+00:00",
     "lat": 37.7923316955566,
     "lon": -121.956169128418,
     "depth_km": 8.67000007629395,
@@ -309,15 +309,9 @@
     "place": "2 km NE of San Ramon, CA",
     "cdi": 3.1,
     "mmi": null,
-    "felt_reports": 10,
+    "felt_reports": 11,
     "tsunami_flag": false,
     "dyfi_points": [
-      {
-        "lat": 37.7673475,
-        "lon": -121.9724625,
-        "intensity": 3.1,
-        "responses": 1
-      },
       {
         "lat": 37.830725,
         "lon": -122.005675,
@@ -325,27 +319,15 @@
         "responses": 1
       },
       {
+        "lat": 37.7673475,
+        "lon": -121.9724625,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
         "lat": 37.748605,
         "lon": -121.89327,
         "intensity": 2.7,
-        "responses": 1
-      },
-      {
-        "lat": 37.7036525,
-        "lon": -121.9052825,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 37.787507500000004,
-        "lon": -122.256105,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 37.80257,
-        "lon": -121.8811025,
-        "intensity": 2.2,
         "responses": 1
       },
       {
@@ -358,6 +340,30 @@
         "lat": 37.776362500000005,
         "lon": -121.97233750000001,
         "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.7036525,
+        "lon": -121.9052825,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.80257,
+        "lon": -121.8811025,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.787507500000004,
+        "lon": -122.256105,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 37.92131,
+        "lon": -122.0613425,
+        "intensity": 2,
         "responses": 1
       },
       {
@@ -478,6 +484,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399829.html",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/399830.html",
+    "source": "csn",
+    "time": "2026-12-28T01:47:09+00:00",
+    "updated": "2026-12-28T01:47:09+00:00",
+    "lat": -24.22,
+    "lon": -67.19,
+    "depth_km": 168.0,
+    "magnitude": 3.9,
+    "mag_type": "MLv",
+    "place": "88 km al O de San Antonio de los Cobres, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399830.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399830.html",
     "relevant": false,
     "keywords_matched": []
   }
