@@ -1626,7 +1626,7 @@
     "id": "tx2026zntsph",
     "source": "usgs",
     "time": "2026-12-28T14:22:27.084000+00:00",
-    "updated": "2026-12-28T15:03:15.089000+00:00",
+    "updated": "2026-12-28T15:09:23.015000+00:00",
     "lat": 31.909,
     "lon": -102.064,
     "depth_km": 10.083,
@@ -1635,13 +1635,25 @@
     "place": "9 km S of Midland, Texas",
     "cdi": 5,
     "mmi": null,
-    "felt_reports": 8,
+    "felt_reports": 10,
     "tsunami_flag": false,
     "dyfi_points": [
       {
         "lat": 31.93319,
         "lon": -102.18110250000001,
         "intensity": 5,
+        "responses": 1
+      },
+      {
+        "lat": 31.930555,
+        "lon": -102.0648775,
+        "intensity": 4.7,
+        "responses": 1
+      },
+      {
+        "lat": 32.002880000000005,
+        "lon": -102.07315750000001,
+        "intensity": 3.4,
         "responses": 1
       },
       {
@@ -1653,12 +1665,6 @@
       {
         "lat": 32.003125000000004,
         "lon": -102.08373,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 32.012135,
-        "lon": -102.0834425,
         "intensity": 2,
         "responses": 1
       },
@@ -1677,6 +1683,12 @@
       {
         "lat": 31.993380000000002,
         "lon": -102.0523,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 32.012135,
+        "lon": -102.0834425,
         "intensity": 2,
         "responses": 1
       }
