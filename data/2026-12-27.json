@@ -1793,7 +1793,7 @@
     "id": "pr2026361000",
     "source": "usgs",
     "time": "2026-12-27T18:14:28.550000+00:00",
-    "updated": "2026-12-28T00:52:44.459000+00:00",
+    "updated": "2026-12-28T01:19:18.341000+00:00",
     "lat": 18.255,
     "lon": -66.1336,
     "depth_km": 48,
@@ -1802,25 +1802,13 @@
     "place": "3 km W of Aguas Buenas, Puerto Rico",
     "cdi": 3.1,
     "mmi": 3.658,
-    "felt_reports": 16,
+    "felt_reports": 19,
     "tsunami_flag": false,
     "dyfi_points": [
       {
         "lat": 18.2514575,
         "lon": -66.0638,
         "intensity": 3.8,
-        "responses": 1
-      },
-      {
-        "lat": 18.2603375,
-        "lon": -66.05420000000001,
-        "intensity": 3.1,
-        "responses": 1
-      },
-      {
-        "lat": 18.3157925,
-        "lon": -66.13834,
-        "intensity": 3.1,
         "responses": 1
       },
       {
@@ -1836,9 +1824,15 @@
         "responses": 1
       },
       {
-        "lat": 18.4053425,
-        "lon": -66.0895725,
-        "intensity": 2.7,
+        "lat": 18.3157925,
+        "lon": -66.13834,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": 18.2603375,
+        "lon": -66.05420000000001,
+        "intensity": 3.1,
         "responses": 1
       },
       {
@@ -1848,9 +1842,21 @@
         "responses": 1
       },
       {
+        "lat": 18.4053425,
+        "lon": -66.0895725,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
         "lat": 18.26927,
         "lon": -66.7062775,
         "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 18.3081575,
+        "lon": -66.2330025,
+        "intensity": 2.2,
         "responses": 1
       },
       {
@@ -1872,12 +1878,6 @@
         "responses": 1
       },
       {
-        "lat": 18.3081575,
-        "lon": -66.2330025,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
         "lat": 18.3880075,
         "lon": -66.13714999999999,
         "intensity": 2.1,
@@ -1890,15 +1890,33 @@
         "responses": 1
       },
       {
+        "lat": 18.3967475,
+        "lon": -66.11809,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 18.153305,
+        "lon": -65.8589925,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 18.012207500000002,
         "lon": -66.3792375,
         "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 18.3967475,
-        "lon": -66.11809,
+        "lat": 18.2084275,
+        "lon": -66.9150175,
         "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 18.278100000000002,
+        "lon": -66.0349975,
+        "intensity": 1,
         "responses": 1
       }
     ],
@@ -2457,7 +2475,7 @@
     "id": "us7000u8wt",
     "source": "usgs",
     "time": "2026-12-27T22:11:38.834000+00:00",
-    "updated": "2026-12-28T00:51:56.040000+00:00",
+    "updated": "2026-12-28T01:17:29+00:00",
     "lat": 36.5095,
     "lon": 71.2612,
     "depth_km": 223.919,
@@ -2466,7 +2484,7 @@
     "place": "31 km SW of Ashkāsham, Afghanistan",
     "cdi": 2.5,
     "mmi": null,
-    "felt_reports": 3,
+    "felt_reports": 4,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -2478,6 +2496,12 @@
       {
         "lat": 33.71699,
         "lon": 73.04122,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.4919025,
+        "lon": 71.55069,
         "intensity": 2,
         "responses": 1
       }
