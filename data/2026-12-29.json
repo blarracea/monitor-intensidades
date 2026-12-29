@@ -2016,7 +2016,7 @@
     "id": "aka2026zttvne",
     "source": "usgs",
     "time": "2026-12-29T14:57:21.076000+00:00",
-    "updated": "2026-12-29T15:06:14.562000+00:00",
+    "updated": "2026-12-29T18:30:30.639000+00:00",
     "lat": 60.97,
     "lon": -149.713,
     "depth_km": 27.7,
@@ -2025,7 +2025,7 @@
     "place": "7 km NW of Hope, Alaska",
     "cdi": 2.2,
     "mmi": null,
-    "felt_reports": 2,
+    "felt_reports": 4,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -2035,9 +2035,21 @@
         "responses": 1
       },
       {
+        "lat": 61.31464,
+        "lon": -149.5494675,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 61.20969,
         "lon": -149.8575625,
         "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 61.14412,
+        "lon": -149.98173500000001,
+        "intensity": 1,
         "responses": 1
       }
     ],
