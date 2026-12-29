@@ -517,5 +517,49 @@
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400030.html",
     "relevant": false,
     "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/400034.html",
+    "source": "csn",
+    "time": "2026-12-29T07:33:27+00:00",
+    "updated": "2026-12-29T07:33:27+00:00",
+    "lat": -33.68,
+    "lon": -70.46,
+    "depth_km": 76.0,
+    "magnitude": 4.1,
+    "mag_type": "MLv",
+    "place": "11 km al O de San José de Maipo, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [
+      {
+        "lat": -33.442282,
+        "lon": -70.5432729,
+        "intensity": 3,
+        "responses": null,
+        "comuna": "La Reina",
+        "region": "Metropolitana de Santiago"
+      },
+      {
+        "lat": -34.1701,
+        "lon": -70.7444,
+        "intensity": 4,
+        "responses": null,
+        "comuna": "Rancagua",
+        "region": "Libertador Bernardo O'Higgins"
+      }
+    ],
+    "intensity_source": "csn",
+    "senapred_url": "https://senapred.cl/evento/sismo-de-menor-intensidad-en-las-regiones-metropolitana-y--ohiggins-2026-12-29-04-37-58",
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400034.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400034.html",
+    "relevant": false,
+    "keywords_matched": [],
+    "senapred_match_time": "2026-12-29T04:37:58-03:00"
   }
 ]
