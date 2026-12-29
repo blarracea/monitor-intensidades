@@ -1753,16 +1753,16 @@
     "id": "ci41381847",
     "source": "usgs",
     "time": "2026-12-29T09:36:52.340000+00:00",
-    "updated": "2026-12-29T15:09:52.020000+00:00",
+    "updated": "2026-12-29T23:26:35.209000+00:00",
     "lat": 31.978,
     "lon": -116.16683,
     "depth_km": 18.18,
     "magnitude": 3.43,
     "mag_type": "ml",
     "place": "44 km ENE of Ensenada, B.C., MX",
-    "cdi": 2.5,
+    "cdi": 2.1,
     "mmi": null,
-    "felt_reports": 2,
+    "felt_reports": 3,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -1775,6 +1775,12 @@
         "lat": 32.5234,
         "lon": -116.67523249999999,
         "intensity": 2.1,
+        "responses": 1
+      },
+      {
+        "lat": 31.855575,
+        "lon": -116.593035,
+        "intensity": 2,
         "responses": 1
       }
     ],
