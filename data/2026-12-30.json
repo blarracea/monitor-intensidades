@@ -2529,7 +2529,7 @@
     "id": "nm60629806",
     "source": "usgs",
     "time": "2026-12-30T18:00:56.710000+00:00",
-    "updated": "2026-12-30T21:41:23.100000+00:00",
+    "updated": "2026-12-30T23:18:11.799000+00:00",
     "lat": 36.3071666666667,
     "lon": -89.4788333333333,
     "depth_km": 7.33,
@@ -2538,7 +2538,7 @@
     "place": "4 km N of Ridgely, Tennessee",
     "cdi": 3.9,
     "mmi": null,
-    "felt_reports": 36,
+    "felt_reports": 38,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -2548,8 +2548,8 @@
         "responses": 1
       },
       {
-        "lat": 36.2592625,
-        "lon": -89.45436,
+        "lat": 36.26758,
+        "lon": -89.4880075,
         "intensity": 3.8,
         "responses": 1
       },
@@ -2560,20 +2560,20 @@
         "responses": 1
       },
       {
-        "lat": 36.26758,
-        "lon": -89.4880075,
+        "lat": 36.2592625,
+        "lon": -89.45436,
         "intensity": 3.8,
-        "responses": 1
-      },
-      {
-        "lat": 36.334424999999996,
-        "lon": -89.3007575,
-        "intensity": 3.4,
         "responses": 1
       },
       {
         "lat": 36.36145,
         "lon": -89.30155500000001,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 36.334424999999996,
+        "lon": -89.3007575,
         "intensity": 3.4,
         "responses": 1
       },
@@ -2596,6 +2596,12 @@
         "responses": 1
       },
       {
+        "lat": 36.3502425,
+        "lon": -89.412645,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
         "lat": 36.258805,
         "lon": -89.4766,
         "intensity": 3,
@@ -2608,8 +2614,8 @@
         "responses": 2
       },
       {
-        "lat": 36.325630000000004,
-        "lon": -89.2893625,
+        "lat": 36.5903875,
+        "lon": -87.3745,
         "intensity": 2.7,
         "responses": 1
       },
@@ -2620,14 +2626,26 @@
         "responses": 1
       },
       {
+        "lat": 36.34407,
+        "lon": -89.26762,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
         "lat": 36.3758975,
         "lon": -89.48031,
         "intensity": 2.7,
         "responses": 2
       },
       {
-        "lat": 36.5903875,
-        "lon": -87.3745,
+        "lat": 36.325630000000004,
+        "lon": -89.2893625,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 34.770815,
+        "lon": -84.97294,
         "intensity": 2.7,
         "responses": 1
       },
@@ -2638,20 +2656,8 @@
         "responses": 1
       },
       {
-        "lat": 36.34407,
-        "lon": -89.26762,
-        "intensity": 2.7,
-        "responses": 1
-      },
-      {
         "lat": 36.354124999999996,
         "lon": -89.21219500000001,
-        "intensity": 2.2,
-        "responses": 1
-      },
-      {
-        "lat": 35.8912275,
-        "lon": -89.7973925,
         "intensity": 2.2,
         "responses": 1
       },
@@ -2662,32 +2668,20 @@
         "responses": 1
       },
       {
+        "lat": 35.8912275,
+        "lon": -89.7973925,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
         "lat": 36.2655325,
         "lon": -86.537985,
         "intensity": 2.1,
         "responses": 1
       },
       {
-        "lat": 36.33299,
-        "lon": -88.86625,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 36.40692,
-        "lon": -89.2805925,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
         "lat": 36.25071,
         "lon": -89.4318375,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 37.63769,
-        "lon": -89.0004025,
         "intensity": 2,
         "responses": 1
       },
@@ -2698,14 +2692,32 @@
         "responses": 1
       },
       {
-        "lat": 36.3768125,
-        "lon": -89.43576,
+        "lat": 37.63769,
+        "lon": -89.0004025,
         "intensity": 2,
         "responses": 1
       },
       {
         "lat": 35.2231225,
         "lon": -88.24717,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 36.3768125,
+        "lon": -89.43576,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 36.40692,
+        "lon": -89.2805925,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 36.33299,
+        "lon": -88.86625,
         "intensity": 2,
         "responses": 1
       }
@@ -3156,7 +3168,7 @@
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
-    "gfz_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026zwcu",
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fv",
     "relevant": false,
