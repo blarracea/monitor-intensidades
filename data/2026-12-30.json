@@ -2172,7 +2172,7 @@
     "id": "nm60629806",
     "source": "usgs",
     "time": "2026-12-30T18:00:56.680000+00:00",
-    "updated": "2026-12-30T18:09:04.011000+00:00",
+    "updated": "2026-12-30T18:15:24.272000+00:00",
     "lat": 36.3105010986328,
     "lon": -89.4783325195312,
     "depth_km": 8.19999980926514,
@@ -2181,13 +2181,25 @@
     "place": "5 km N of Ridgely, Tennessee",
     "cdi": 4.2,
     "mmi": null,
-    "felt_reports": 5,
+    "felt_reports": 13,
     "tsunami_flag": false,
     "dyfi_points": [
       {
         "lat": 36.269175000000004,
         "lon": -89.4101475,
         "intensity": 5,
+        "responses": 1
+      },
+      {
+        "lat": 36.39391,
+        "lon": -89.480885,
+        "intensity": 3.8,
+        "responses": 1
+      },
+      {
+        "lat": 36.26758,
+        "lon": -89.4880075,
+        "intensity": 3.8,
         "responses": 1
       },
       {
@@ -2203,14 +2215,38 @@
         "responses": 1
       },
       {
+        "lat": 36.2585725,
+        "lon": -89.4877225,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 36.258805,
+        "lon": -89.4766,
+        "intensity": 2.6,
+        "responses": 3
+      },
+      {
+        "lat": 36.26781,
+        "lon": -89.476885,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
         "lat": 36.354124999999996,
         "lon": -89.21219500000001,
         "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": 36.258805,
-        "lon": -89.4766,
+        "lat": 36.3758975,
+        "lon": -89.48031,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 35.2231225,
+        "lon": -88.24717,
         "intensity": 2,
         "responses": 1
       }
