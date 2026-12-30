@@ -2178,7 +2178,7 @@
     "id": "nm60629806",
     "source": "usgs",
     "time": "2026-12-30T18:00:56.710000+00:00",
-    "updated": "2026-12-30T19:17:21.522000+00:00",
+    "updated": "2026-12-30T19:26:16.587000+00:00",
     "lat": 36.3071666666667,
     "lon": -89.4788333333333,
     "depth_km": 7.33,
@@ -2187,13 +2187,19 @@
     "place": "4 km N of Ridgely, Tennessee",
     "cdi": 4.2,
     "mmi": null,
-    "felt_reports": 29,
+    "felt_reports": 30,
     "tsunami_flag": false,
     "dyfi_points": [
       {
         "lat": 36.269175000000004,
         "lon": -89.4101475,
         "intensity": 5,
+        "responses": 1
+      },
+      {
+        "lat": 36.2592625,
+        "lon": -89.45436,
+        "intensity": 3.8,
         "responses": 1
       },
       {
@@ -2205,12 +2211,6 @@
       {
         "lat": 36.26758,
         "lon": -89.4880075,
-        "intensity": 3.8,
-        "responses": 1
-      },
-      {
-        "lat": 36.2592625,
-        "lon": -89.45436,
         "intensity": 3.8,
         "responses": 1
       },
@@ -2251,16 +2251,16 @@
         "responses": 1
       },
       {
-        "lat": 36.5903875,
-        "lon": -87.3745,
-        "intensity": 2.7,
-        "responses": 1
-      },
-      {
         "lat": 36.3758975,
         "lon": -89.48031,
         "intensity": 2.7,
         "responses": 2
+      },
+      {
+        "lat": 36.230855,
+        "lon": -89.52021500000001,
+        "intensity": 2.7,
+        "responses": 1
       },
       {
         "lat": 36.34407,
@@ -2269,8 +2269,8 @@
         "responses": 1
       },
       {
-        "lat": 36.230855,
-        "lon": -89.52021500000001,
+        "lat": 36.5903875,
+        "lon": -87.3745,
         "intensity": 2.7,
         "responses": 1
       },
@@ -2287,6 +2287,18 @@
         "responses": 1
       },
       {
+        "lat": 35.8912275,
+        "lon": -89.7973925,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 35.2231225,
+        "lon": -88.24717,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 36.33299,
         "lon": -88.86625,
         "intensity": 2,
@@ -2299,18 +2311,6 @@
         "responses": 1
       },
       {
-        "lat": 35.2231225,
-        "lon": -88.24717,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 37.63769,
-        "lon": -89.0004025,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
         "lat": 36.22346,
         "lon": -89.442115,
         "intensity": 2,
@@ -2319,6 +2319,12 @@
       {
         "lat": 36.40692,
         "lon": -89.2805925,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 37.63769,
+        "lon": -89.0004025,
         "intensity": 2,
         "responses": 1
       }
