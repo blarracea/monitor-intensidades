@@ -1762,19 +1762,32 @@
     "id": "us7000u9d9",
     "source": "usgs",
     "time": "2026-12-30T14:11:07.320000+00:00",
-    "updated": "2026-12-30T15:32:37.040000+00:00",
+    "updated": "2026-12-30T21:23:51.684000+00:00",
     "lat": 9.3879,
     "lon": 126.1867,
     "depth_km": 78.414,
     "magnitude": 4.6,
     "mag_type": "mb",
     "place": "11 km N of Cortes, Philippines",
-    "cdi": null,
+    "cdi": 3.4,
     "mmi": null,
-    "felt_reports": 0,
+    "felt_reports": 2,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
+    "dyfi_points": [
+      {
+        "lat": 9.7898525,
+        "lon": 126.15152499999999,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
+        "lat": 8.7155025,
+        "lon": 125.74902,
+        "intensity": 2.2,
+        "responses": 1
+      }
+    ],
+    "intensity_source": "usgs_dyfi",
     "senapred_url": null,
     "csn_informe_url": null,
     "usgs_url": null,
@@ -2282,7 +2295,7 @@
     "id": "nm60629806",
     "source": "usgs",
     "time": "2026-12-30T18:00:56.710000+00:00",
-    "updated": "2026-12-30T21:11:19.744000+00:00",
+    "updated": "2026-12-30T21:25:23.810000+00:00",
     "lat": 36.3071666666667,
     "lon": -89.4788333333333,
     "depth_km": 7.33,
@@ -2291,7 +2304,7 @@
     "place": "4 km N of Ridgely, Tennessee",
     "cdi": 3.9,
     "mmi": null,
-    "felt_reports": 33,
+    "felt_reports": 34,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -2307,14 +2320,14 @@
         "responses": 1
       },
       {
-        "lat": 36.26758,
-        "lon": -89.4880075,
+        "lat": 36.39391,
+        "lon": -89.480885,
         "intensity": 3.8,
         "responses": 1
       },
       {
-        "lat": 36.39391,
-        "lon": -89.480885,
+        "lat": 36.26758,
+        "lon": -89.4880075,
         "intensity": 3.8,
         "responses": 1
       },
@@ -2337,6 +2350,12 @@
         "responses": 1
       },
       {
+        "lat": 36.3855925,
+        "lon": -89.44718,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
         "lat": 36.258805,
         "lon": -89.4766,
         "intensity": 3,
@@ -2349,14 +2368,20 @@
         "responses": 2
       },
       {
+        "lat": 36.26193,
+        "lon": -89.3208875,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
         "lat": 36.3758975,
         "lon": -89.48031,
         "intensity": 2.7,
         "responses": 2
       },
       {
-        "lat": 36.26193,
-        "lon": -89.3208875,
+        "lat": 36.325630000000004,
+        "lon": -89.2893625,
         "intensity": 2.7,
         "responses": 1
       },
@@ -2373,21 +2398,9 @@
         "responses": 1
       },
       {
-        "lat": 36.325630000000004,
-        "lon": -89.2893625,
-        "intensity": 2.7,
-        "responses": 1
-      },
-      {
         "lat": 36.5903875,
         "lon": -87.3745,
         "intensity": 2.7,
-        "responses": 1
-      },
-      {
-        "lat": 36.354124999999996,
-        "lon": -89.21219500000001,
-        "intensity": 2.2,
         "responses": 1
       },
       {
@@ -2403,8 +2416,14 @@
         "responses": 1
       },
       {
-        "lat": 37.63769,
-        "lon": -89.0004025,
+        "lat": 36.354124999999996,
+        "lon": -89.21219500000001,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 35.2231225,
+        "lon": -88.24717,
         "intensity": 2,
         "responses": 1
       },
@@ -2415,20 +2434,20 @@
         "responses": 1
       },
       {
+        "lat": 36.22346,
+        "lon": -89.442115,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 36.25071,
         "lon": -89.4318375,
         "intensity": 2,
         "responses": 1
       },
       {
-        "lat": 35.2231225,
-        "lon": -88.24717,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": 36.3768125,
-        "lon": -89.43576,
+        "lat": 37.63769,
+        "lon": -89.0004025,
         "intensity": 2,
         "responses": 1
       },
@@ -2439,8 +2458,8 @@
         "responses": 1
       },
       {
-        "lat": 36.22346,
-        "lon": -89.442115,
+        "lat": 36.3768125,
+        "lon": -89.43576,
         "intensity": 2,
         "responses": 1
       }
