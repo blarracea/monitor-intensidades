@@ -1506,6 +1506,32 @@
     "keywords_matched": []
   },
   {
+    "id": "us7000u9jm",
+    "source": "usgs",
+    "time": "2026-12-31T06:05:34.897000+00:00",
+    "updated": "2026-12-31T06:41:43.040000+00:00",
+    "lat": 37.6731,
+    "lon": 23.2284,
+    "depth_km": 121.73,
+    "magnitude": 4.3,
+    "mag_type": "mb",
+    "place": "7 km ENE of Palaiá Epídavros, Greece",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": "https://geofon.gfz.de/eqinfo/event.php?id=gfz2026zwud",
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9jm",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
     "id": "csn:https://www.sismologia.cl/sismicidad/informes/2026/12/400342.html",
     "source": "csn",
     "time": "2026-12-31T06:30:25+00:00",
@@ -1535,7 +1561,7 @@
     "id": "aka2026zwvbpq",
     "source": "usgs",
     "time": "2026-12-31T06:32:58.593000+00:00",
-    "updated": "2026-12-31T06:40:09.122000+00:00",
+    "updated": "2026-12-31T06:43:35.365000+00:00",
     "lat": 61.453,
     "lon": -146.57,
     "depth_km": 19.9,
@@ -1543,8 +1569,8 @@
     "mag_type": "ml",
     "place": "37 km NNW of Valdez, Alaska",
     "cdi": 3.4,
-    "mmi": 3.765,
-    "felt_reports": 4,
+    "mmi": 3.726,
+    "felt_reports": 11,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -1554,9 +1580,15 @@
         "responses": 1
       },
       {
-        "lat": 61.1477,
-        "lon": -149.8147825,
-        "intensity": 2.2,
+        "lat": 61.056625,
+        "lon": -146.00903499999998,
+        "intensity": 2.9,
+        "responses": 1
+      },
+      {
+        "lat": 61.593154999999996,
+        "lon": -149.006835,
+        "intensity": 2.7,
         "responses": 1
       },
       {
@@ -1566,9 +1598,45 @@
         "responses": 1
       },
       {
+        "lat": 61.1210175,
+        "lon": -146.248315,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 61.1477,
+        "lon": -149.8147825,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 61.093765,
+        "lon": -146.19332500000002,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
         "lat": 61.29876,
         "lon": -149.43613249999999,
         "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 61.96692,
+        "lon": -147.10489,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 61.578465,
+        "lon": -149.3638475,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 61.199535,
+        "lon": -149.9125,
+        "intensity": 2,
         "responses": 1
       }
     ],
