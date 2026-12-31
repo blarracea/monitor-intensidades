@@ -589,7 +589,7 @@
     "id": "nc75486026",
     "source": "usgs",
     "time": "2026-12-31T02:27:49.260000+00:00",
-    "updated": "2026-12-31T02:57:16.358000+00:00",
+    "updated": "2026-12-31T21:13:48.262000+00:00",
     "lat": 38.7641677856445,
     "lon": -122.729835510254,
     "depth_km": 2.79999995231628,
@@ -598,7 +598,7 @@
     "place": "3 km ESE of The Geysers, CA",
     "cdi": 3.7,
     "mmi": null,
-    "felt_reports": 6,
+    "felt_reports": 7,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -617,6 +617,12 @@
         "lat": 38.871055,
         "lon": -122.740625,
         "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 38.19742,
+        "lon": -121.71521,
+        "intensity": 1,
         "responses": 1
       }
     ],
