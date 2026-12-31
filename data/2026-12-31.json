@@ -2600,22 +2600,34 @@
     "id": "ci41382551",
     "source": "usgs",
     "time": "2026-12-31T18:26:20.270000+00:00",
-    "updated": "2026-12-31T18:32:20.239000+00:00",
+    "updated": "2026-12-31T18:37:29.966000+00:00",
     "lat": 33.83917,
     "lon": -118.51667,
     "depth_km": 11.62,
     "magnitude": 2.98,
     "mag_type": "ml",
     "place": "11 km WSW of Manhattan Beach, CA",
-    "cdi": 3.4,
+    "cdi": 3.3,
     "mmi": 2.497,
-    "felt_reports": 8,
+    "felt_reports": 23,
     "tsunami_flag": false,
     "dyfi_points": [
       {
         "lat": 33.9586675,
         "lon": -118.434035,
-        "intensity": 3.4,
+        "intensity": 3.3,
+        "responses": 2
+      },
+      {
+        "lat": 33.79711,
+        "lon": -118.366525,
+        "intensity": 2.7,
+        "responses": 1
+      },
+      {
+        "lat": 33.84195,
+        "lon": -118.3888525,
+        "intensity": 2.7,
         "responses": 1
       },
       {
@@ -2625,16 +2637,16 @@
         "responses": 2
       },
       {
+        "lat": 33.77859,
+        "lon": -118.40942749999999,
+        "intensity": 2.5,
+        "responses": 1
+      },
+      {
         "lat": 33.869,
         "lon": -118.3892925,
         "intensity": 2.4,
         "responses": 2
-      },
-      {
-        "lat": 33.904695000000004,
-        "lon": -118.42232,
-        "intensity": 2.2,
-        "responses": 1
       },
       {
         "lat": 34.012119999999996,
@@ -2643,8 +2655,62 @@
         "responses": 1
       },
       {
+        "lat": 33.869479999999996,
+        "lon": -118.346055,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.86924,
+        "lon": -118.36767499999999,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.833529999999996,
+        "lon": -118.33468500000001,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.8337625,
+        "lon": -118.31307749999999,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 33.904695000000004,
+        "lon": -118.42232,
+        "intensity": 2.2,
+        "responses": 1
+      },
+      {
+        "lat": 34.003235000000004,
+        "lon": -118.4780975,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 34.030795,
+        "lon": -118.43525,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
         "lat": 33.88691,
         "lon": -118.4003975,
+        "intensity": 2,
+        "responses": 2
+      },
+      {
+        "lat": 33.8239175,
+        "lon": -118.3885625,
+        "intensity": 2,
+        "responses": 2
+      },
+      {
+        "lat": 33.9679325,
+        "lon": -118.412545,
         "intensity": 2,
         "responses": 1
       }
