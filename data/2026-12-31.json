@@ -252,27 +252,33 @@
     "id": "us7000u9hv",
     "source": "usgs",
     "time": "2026-12-31T02:17:00.127000+00:00",
-    "updated": "2026-12-31T03:46:37.308000+00:00",
+    "updated": "2026-12-31T03:56:53.256000+00:00",
     "lat": -9.4194,
     "lon": 111.8264,
     "depth_km": 67,
     "magnitude": 6,
     "mag_type": "mww",
     "place": "144 km S of Boyolangu, Indonesia",
-    "cdi": 4.1,
+    "cdi": 4.6,
     "mmi": 0,
-    "felt_reports": 39,
+    "felt_reports": 40,
     "tsunami_flag": false,
     "dyfi_points": [
       {
-        "lat": -7.9108475,
-        "lon": 113.8249725,
-        "intensity": 4.1,
+        "lat": -7.9533675,
+        "lon": 112.637535,
+        "intensity": 4.6,
         "responses": 1
       },
       {
         "lat": -7.9445,
         "lon": 112.59215499999999,
+        "intensity": 4.1,
+        "responses": 1
+      },
+      {
+        "lat": -7.9108475,
+        "lon": 113.8249725,
         "intensity": 4.1,
         "responses": 1
       },
@@ -289,8 +295,8 @@
         "responses": 1
       },
       {
-        "lat": -8.126575,
-        "lon": 112.2389525,
+        "lat": -8.06415,
+        "lon": 111.90301,
         "intensity": 3.4,
         "responses": 1
       },
@@ -301,20 +307,8 @@
         "responses": 1
       },
       {
-        "lat": -8.06415,
-        "lon": 111.90301,
-        "intensity": 3.4,
-        "responses": 1
-      },
-      {
         "lat": -7.8837025,
         "lon": 110.3332225,
-        "intensity": 3.4,
-        "responses": 1
-      },
-      {
-        "lat": -7.7572725,
-        "lon": 110.47852,
         "intensity": 3.4,
         "responses": 1
       },
@@ -325,15 +319,21 @@
         "responses": 1
       },
       {
+        "lat": -8.126575,
+        "lon": 112.2389525,
+        "intensity": 3.4,
+        "responses": 1
+      },
+      {
         "lat": -7.639695,
         "lon": 111.5122575,
         "intensity": 3.4,
         "responses": 1
       },
       {
-        "lat": -7.5857225,
-        "lon": 110.9592,
-        "intensity": 3.1,
+        "lat": -7.7572725,
+        "lon": 110.47852,
+        "intensity": 3.4,
         "responses": 1
       },
       {
@@ -345,6 +345,12 @@
       {
         "lat": -7.77528,
         "lon": 110.41502,
+        "intensity": 3.1,
+        "responses": 1
+      },
+      {
+        "lat": -7.5857225,
+        "lon": 110.9592,
         "intensity": 3.1,
         "responses": 1
       },
@@ -373,14 +379,14 @@
         "responses": 2
       },
       {
-        "lat": -7.528155,
-        "lon": 112.69932,
+        "lat": -7.78426,
+        "lon": 110.36966,
         "intensity": 2.2,
         "responses": 1
       },
       {
-        "lat": -7.78426,
-        "lon": 110.36966,
+        "lat": -7.528155,
+        "lon": 112.69932,
         "intensity": 2.2,
         "responses": 1
       },
@@ -397,8 +403,14 @@
         "responses": 1
       },
       {
-        "lat": -8.69434,
-        "lon": 115.25941750000001,
+        "lat": -8.65753,
+        "lon": 115.12330750000001,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": -6.8348825,
+        "lon": 110.823505,
         "intensity": 2,
         "responses": 1
       },
@@ -409,26 +421,8 @@
         "responses": 2
       },
       {
-        "lat": -6.8348825,
-        "lon": 110.823505,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": -8.65753,
-        "lon": 115.12330750000001,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": -7.1420975,
-        "lon": 110.4068,
-        "intensity": 2,
-        "responses": 1
-      },
-      {
-        "lat": -6.28931,
-        "lon": 106.722015,
+        "lat": -8.69434,
+        "lon": 115.25941750000001,
         "intensity": 2,
         "responses": 1
       },
@@ -439,8 +433,8 @@
         "responses": 1
       },
       {
-        "lat": -8.811440000000001,
-        "lon": 115.1679825,
+        "lat": -7.1420975,
+        "lon": 110.4068,
         "intensity": 2,
         "responses": 1
       },
@@ -451,14 +445,26 @@
         "responses": 1
       },
       {
-        "lat": -6.9093225,
-        "lon": 107.5835,
-        "intensity": 1,
+        "lat": -8.811440000000001,
+        "lon": 115.1679825,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": -6.28931,
+        "lon": 106.722015,
+        "intensity": 2,
         "responses": 1
       },
       {
         "lat": -7.265485,
         "lon": 112.8160275,
+        "intensity": 1,
+        "responses": 1
+      },
+      {
+        "lat": -6.9093225,
+        "lon": 107.5835,
         "intensity": 1,
         "responses": 1
       }
@@ -515,6 +521,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486026",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "pr71542618",
+    "source": "usgs",
+    "time": "2026-12-31T03:16:04.520000+00:00",
+    "updated": "2026-12-31T03:57:01.590000+00:00",
+    "lat": 17.977,
+    "lon": -66.8573333333333,
+    "depth_km": 10.83,
+    "magnitude": 3.34,
+    "mag_type": "md",
+    "place": "3 km E of Maria Antonia, Puerto Rico",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542618",
     "relevant": false,
     "keywords_matched": []
   }
