@@ -3021,6 +3021,32 @@
     "keywords_matched": []
   },
   {
+    "id": "aka2026zvzqno",
+    "source": "usgs",
+    "time": "2026-12-30T19:50:29.306000+00:00",
+    "updated": "2026-12-31T08:21:37.843000+00:00",
+    "lat": 51.316,
+    "lon": -176.131,
+    "depth_km": 19.9,
+    "magnitude": 2.6,
+    "mag_type": "ml",
+    "place": "71 km SSE of Adak, Alaska",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvzqno",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
     "id": "us7000u9ey",
     "source": "usgs",
     "time": "2026-12-30T19:56:50.098000+00:00",
@@ -3154,7 +3180,7 @@
     "id": "us7000u9fb",
     "source": "usgs",
     "time": "2026-12-30T20:41:46.170000+00:00",
-    "updated": "2026-12-31T01:40:36.763000+00:00",
+    "updated": "2026-12-31T08:23:26.296000+00:00",
     "lat": 18.0594,
     "lon": -99.496,
     "depth_km": 72.831,
@@ -3163,9 +3189,15 @@
     "place": "5 km N of Ahuehuepan, Mexico",
     "cdi": 2,
     "mmi": null,
-    "felt_reports": 1,
+    "felt_reports": 2,
     "tsunami_flag": false,
     "dyfi_points": [
+      {
+        "lat": 19.692795,
+        "lon": -99.205135,
+        "intensity": 2,
+        "responses": 1
+      },
       {
         "lat": 17.5502525,
         "lon": -99.5041,
