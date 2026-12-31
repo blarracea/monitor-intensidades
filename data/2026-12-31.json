@@ -14,14 +14,73 @@
     "mmi": null,
     "felt_reports": null,
     "tsunami_flag": false,
-    "dyfi_points": [],
-    "intensity_source": null,
-    "senapred_url": null,
+    "dyfi_points": [
+      {
+        "lat": -32.8811,
+        "lon": -71.2492,
+        "intensity": 4,
+        "responses": null,
+        "comuna": "Quillota",
+        "region": "Valparaíso"
+      },
+      {
+        "lat": -32.4496375,
+        "lon": -71.2316695,
+        "intensity": 4,
+        "responses": null,
+        "comuna": "La Ligua",
+        "region": "Valparaíso"
+      },
+      {
+        "lat": -33.0472,
+        "lon": -71.6127,
+        "intensity": 3,
+        "responses": null,
+        "comuna": "Valparaíso",
+        "region": "Valparaíso"
+      },
+      {
+        "lat": -33.0246,
+        "lon": -71.5518,
+        "intensity": 3,
+        "responses": null,
+        "comuna": "Viña del Mar",
+        "region": "Valparaíso"
+      }
+    ],
+    "intensity_source": "csn",
+    "senapred_url": "https://www.senapred.cl/evento/sismo-de-menor-intensidad-en-la-region-de-valparaiso-2026-12-30-21-21-04",
     "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400303.html",
     "usgs_url": null,
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400303.html",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "hv75091952",
+    "source": "usgs",
+    "time": "2026-12-31T00:17:48.630000+00:00",
+    "updated": "2026-12-31T00:21:38.940000+00:00",
+    "lat": 19.1873340606689,
+    "lon": -155.5,
+    "depth_km": 33.0699996948242,
+    "magnitude": 2.9,
+    "mag_type": "md",
+    "place": "2 km SW of Pāhala, Hawaii",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": 0,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": null,
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75091952",
     "relevant": false,
     "keywords_matched": []
   }
