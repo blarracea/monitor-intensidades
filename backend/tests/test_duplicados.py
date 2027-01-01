@@ -50,3 +50,38 @@ class QuitarCopiasDeUSGS(unittest.TestCase):
         collect.storage.save_day(DAY, [midnight])
         self.assertEqual(collect.remove_usgs_duplicates({DAY}), 1)
         self.assertEqual(collect.storage.load_day("2026-10-21"), [])
+
+
+class QuitarCodigosAntiguosDeUSGS(unittest.TestCase):
+    """02-12-2026, Adak: quedaron guardados el codigo provisorio (aka...) y el definitivo (us...)."""
+
+    def setUp(self):
+        collect.storage.save_day(DAY, [])
+
+    tearDown = setUp
+
+    def feature(self, id="us1", ids=",us1,aka1,"):
+        return {"id": id, "properties": {"ids": ids, "time": 1792670400000}}
+
+    def run_dedup(self, features, *events):
+        collect.storage.save_day(DAY, list(events))
+        removed = collect.remove_usgs_aliases(features)
+        return removed, [e["id"] for e in collect.storage.load_day(DAY)]
+
+    def test_se_borra_el_codigo_antiguo(self):
+        self.assertEqual(self.run_dedup([self.feature()], usgs(), usgs(id="aka1")), (1, ["us1"]))
+
+    def test_no_se_borra_si_el_vigente_no_esta_guardado(self):
+        self.assertEqual(self.run_dedup([self.feature()], usgs(id="aka1")), (0, ["aka1"]))
+
+    def test_se_borra_si_el_vigente_esta_enlazado_a_un_sismo_del_csn(self):
+        main = event(usgs_url="https://usgs.test/us1")
+        self.assertEqual(self.run_dedup([self.feature()], main, usgs(id="aka1")), (1, ["csn:1"]))
+
+    def test_sismos_sin_codigos_en_comun_se_respetan(self):
+        removed, kept = self.run_dedup([self.feature(ids=",us1,")], usgs(), usgs(id="us2"))
+        self.assertEqual((removed, len(kept)), (0, 2))
+
+    def test_un_codigo_que_sigue_vigente_no_se_borra(self):
+        features = [self.feature(), self.feature(id="aka1", ids=",aka1,")]
+        self.assertEqual(self.run_dedup(features, usgs(), usgs(id="aka1"))[0], 0)
