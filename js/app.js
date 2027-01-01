@@ -1201,9 +1201,12 @@
   // --- Tabla "Sismos por dia" ---
   const renderDayTable = async (dateStr) => {
     dayTableBody.innerHTML = '<tr><td colspan="3">Cargando...</td></tr>';
-    const dayEvents = (await SismosApp.loadDay(dateStr)).filter(hasSenapredReport);
+    // Los de Chile con reporte de SENAPRED, mas los internacionales (USGS) desde la misma magnitud que marca el mapa.
+    const dayEvents = (await SismosApp.loadDay(dateStr)).filter(
+      (event) => hasSenapredReport(event) || (event.source === "usgs" && (event.magnitude ?? 0) >= UNVERIFIED_MARKER_MIN_MAGNITUDE)
+    );
     if (dayEvents.length === 0) {
-      dayTableBody.innerHTML = '<tr><td colspan="3">Sin sismos con reporte de SENAPRED ese dia.</td></tr>';
+      dayTableBody.innerHTML = '<tr><td colspan="3">Sin sismos con reporte de SENAPRED ni internacionales de magnitud 5,0 o más ese día.</td></tr>';
       return;
     }
     dayTableBody.innerHTML = dayEvents
@@ -1216,7 +1219,7 @@
           minute: "2-digit",
           hourCycle: "h23", // 24 horas, sin a. m./p. m. (medianoche = 00:05, no 24:05)
         });
-        return `<tr data-idx="${idx}"><td>${hora}</td><td>${event.place || "-"}</td><td><span class="mag-badge">${event.magnitude ?? "-"}</span></td></tr>`;
+        return `<tr data-idx="${idx}"><td>${hora}</td><td>${_escapeHtmlDetail(event.place || "-")}</td><td><span class="mag-badge">${_escapeHtmlDetail(event.magnitude ?? "-")}</span></td></tr>`;
       })
       .join("");
 
