@@ -1623,5 +1623,49 @@
     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400574.html",
     "relevant": false,
     "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2027/01/400579.html",
+    "source": "csn",
+    "time": "2027-01-01T19:55:16+00:00",
+    "updated": "2027-01-01T19:55:16+00:00",
+    "lat": -36.53,
+    "lon": -71.73,
+    "depth_km": 75.0,
+    "magnitude": 4.6,
+    "mag_type": "MLv",
+    "place": "16 km al O de San Fabián, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [
+      {
+        "lat": -36.6066,
+        "lon": -72.1034,
+        "intensity": 4,
+        "responses": null,
+        "comuna": "Chillán",
+        "region": "Ñuble"
+      },
+      {
+        "lat": -36.4855033,
+        "lon": -72.2086236,
+        "intensity": 3,
+        "responses": null,
+        "comuna": "San Nicolás",
+        "region": "Ñuble"
+      }
+    ],
+    "intensity_source": "csn",
+    "senapred_url": "https://senapred.cl/evento/sismo-de-menor-intensidad-en-la-region-de-uble-2027-01-01-17-00-26",
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400579.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400579.html",
+    "relevant": false,
+    "keywords_matched": [],
+    "senapred_match_time": "2027-01-01T17:00:26-03:00"
   }
 ]
