@@ -615,6 +615,44 @@ def apply_usgs_to_chile(events, usgs_items):
             event["usgs_url"] = nearby[0]["url"]
 
 
+def remove_usgs_aliases(features):
+    """
+    USGS a veces publica un sismo con un codigo provisorio (ej. "aka2026xvghiw") y despues lo une a otro
+    ("us6000uf01"). El provisorio ya estaba guardado y el mismo sismo salia dos veces. USGS lista en
+    properties.ids todos los codigos de cada sismo: se borran los guardados que son un codigo antiguo, solo
+    si el vigente esta guardado (o enlazado a un sismo del CSN), para no perder el sismo.
+    Devuelve cuantas copias borro.
+    """
+    current = {f["id"] for f in features}
+    aliases = {}
+    days = set()
+    for feature in features:
+        props = feature.get("properties") or {}
+        old_ids = [i for i in (props.get("ids") or "").split(",") if i and i not in current]
+        if not old_ids or props.get("time") is None:
+            continue
+        aliases.update(dict.fromkeys(old_ids, feature["id"]))
+        day = datetime.fromtimestamp(props["time"] / 1000, tz=timezone.utc).date()
+        days.update((day + timedelta(days=offset)).isoformat() for offset in (-1, 0, 1))
+
+    stored = {d: storage.load_day(d) for d in sorted(days)}
+    known = set()
+    for events in stored.values():
+        for event in events:
+            if event.get("source") == "usgs":
+                known.add(event["id"])
+            elif event.get("usgs_url"):
+                known.add(event["usgs_url"].rsplit("/", 1)[-1])
+
+    removed = 0
+    for date_str, events in stored.items():
+        kept = [e for e in events if not (e.get("source") == "usgs" and aliases.get(e["id"]) in known)]
+        if len(kept) != len(events):
+            removed += len(events) - len(kept)
+            storage.save_day(date_str, kept)
+    return removed
+
+
 def remove_usgs_duplicates(dates):
     """
     USGS nombra los sismos de frontera por el pais vecino ("... Argentina"), asi que pasan el filtro
@@ -823,6 +861,9 @@ def main():
 
     storage.upsert_events(events)
     try:
+        aliases = remove_usgs_aliases(raw_events)
+        if aliases:
+            print(f"Se quitaron {aliases} copia(s) guardadas con un codigo antiguo de USGS.")
         duplicates = remove_usgs_duplicates({e["time"][:10] for e in events})
         if duplicates:
             print(f"Se quitaron {duplicates} copia(s) de USGS de sismos que ya informa el CSN.")
