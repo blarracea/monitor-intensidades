@@ -615,6 +615,57 @@ def apply_usgs_to_chile(events, usgs_items):
             event["usgs_url"] = nearby[0]["url"]
 
 
+def remove_usgs_duplicates(dates):
+    """
+    USGS nombra los sismos de frontera por el pais vecino ("... Argentina"), asi que pasan el filtro
+    is_chile_event aunque el CSN tambien los informe, y salian dos veces (auditoria 31-12-2026: 42 casos).
+    Borra de lo guardado la copia de USGS y deja la del CSN, con el enlace a USGS. Se mira lo guardado y no
+    solo la corrida: el sismo del CSN puede haber salido ya de su portada, o haber llegado despues.
+    `dates` son los dias a revisar (YYYY-MM-DD). Devuelve cuantas copias borro.
+    """
+    days = set()
+    for date_str in dates:
+        day = datetime.fromisoformat(date_str).date()
+        days.update((day + timedelta(days=offset)).isoformat() for offset in (-1, 0, 1))
+    stored = {d: storage.load_day(d) for d in sorted(days)}
+    copies = [
+        e for events in stored.values() for e in events
+        if e.get("source") == "usgs" and e.get("lat") is not None and e.get("lon") is not None
+    ]
+
+    removed = set()
+    changed = set()
+    for date_str, events in stored.items():
+        for event in events:
+            if event.get("source") != "csn" or event.get("lat") is None or event.get("lon") is None:
+                continue
+            event_time = datetime.fromisoformat(event["time"])
+            matches = []
+            for copy in copies:
+                seconds = abs((event_time - datetime.fromisoformat(copy["time"])).total_seconds())
+                if (
+                    copy["id"] not in removed
+                    # Si ya tiene enlace a USGS, solo esa es su copia: otro sismo cercano (una replica) se respeta.
+                    and (not event.get("usgs_url") or copy.get("url") == event["usgs_url"])
+                    and seconds <= USGS_CHILE_MATCH_MAX_SECONDS
+                    and _haversine_km(event["lat"], event["lon"], copy["lat"], copy["lon"]) <= USGS_CHILE_MATCH_MAX_DISTANCE_KM
+                ):
+                    matches.append((seconds, copy["id"], copy))
+            if not matches:
+                continue
+            _, copy_id, copy = min(matches, key=lambda m: m[:2])
+            removed.add(copy_id)
+            if not event.get("usgs_url"):
+                event["usgs_url"] = copy.get("url")
+                changed.add(date_str)
+
+    for date_str, events in stored.items():
+        kept = [e for e in events if e["id"] not in removed]
+        if len(kept) != len(events) or date_str in changed:
+            storage.save_day(date_str, kept)
+    return len(removed)
+
+
 def enrich_with_gfz(events):
     """Agrega gfz_url a los sismos que GFZ (GEOFON) tambien registro (cruce por hora y epicentro)."""
     if not events:
@@ -771,6 +822,12 @@ def main():
             print(f"Aviso: {extra_source.__name__} fallo ({exc}).")
 
     storage.upsert_events(events)
+    try:
+        duplicates = remove_usgs_duplicates({e["time"][:10] for e in events})
+        if duplicates:
+            print(f"Se quitaron {duplicates} copia(s) de USGS de sismos que ya informa el CSN.")
+    except Exception as exc:
+        print(f"Aviso: no se pudieron quitar duplicados de USGS ({exc}).")
     storage.update_index()
     collect_social_mentions()
     collect_live_mentions()
