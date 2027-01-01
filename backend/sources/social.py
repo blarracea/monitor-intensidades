@@ -39,6 +39,12 @@ REQUEST_TIMEOUT = 20
 # ("Infobae" e "infobae.com" aparecieron los dos).
 BLOCKED_SOURCE_MARKERS = ("infobae",)
 
+# Noticias puntuales que no deben volver a entrar (Google News las sigue entregando un tiempo).
+BLOCKED_LINKS = {
+    # FM Plus, 30-12-2026: el medio elimino la pagina.
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUmhTaFVLQUh0YW9nTmpQSzF1QVlRb3hGbnV3c0VkQlNRRDlQUklqLTk0UWZnZW5jZk9SM190X1NjTmlEYlJPVUxVWTd3MEZob2FzcWJXM1FqSTk0dEQ1cHBQQmdSWmJzYkkwSmFvczBsVmZOWUlza1plUTFrRUNRWlVKRl9MT0pPQ0V2UGVLd2tNd2s?oc=5",
+}
+
 # Medios chilenos: cualquier dominio .cl, mas estos que usan .com. El titulo
 # de una noticia suele no decir "Chile" ("Temblor sacude el norte del pais"),
 # asi que el dominio del medio es la mejor senal de que es contenido chileno.
@@ -91,7 +97,7 @@ def _fetch_query(query):
         title = (item.findtext("title") or "").strip()
         link = (item.findtext("link") or "").strip()
         description = (item.findtext("description") or "").strip()
-        if not title or not link:
+        if not title or not link or link in BLOCKED_LINKS:
             continue
 
         source_el = item.find("source")

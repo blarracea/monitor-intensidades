@@ -37,6 +37,7 @@ data/live_mentions.json, para el panel "Redes en vivo" del dashboard.
 """
 import math
 import os
+import re
 from datetime import datetime, timedelta, timezone
 
 import comuna_coords
@@ -171,6 +172,30 @@ def build_event_record(feature, dyfi_points):
     }
 
 
+# El CSN nombra cada sismo por la localidad mas cercana y no dice el pais. Estas quedan fuera de Chile.
+FOREIGN_CSN_LOCALITIES = {
+    **dict.fromkeys(["Arequipa", "Cusco", "Ilo", "Moquegua", "Tacna"], "Perú"),
+    **dict.fromkeys(["Potosí", "Tarija", "Uyuni"], "Bolivia"),
+    **dict.fromkeys(
+        [
+            "Bariloche", "Calingasta", "Jujuy", "Jáchal", "La Rioja", "Malargüe", "Mendoza", "Neuquén",
+            "Río Gallegos", "Salta", "San Antonio de los Cobres", "San Juan", "San Martín de Los Andes",
+            "Susques", "Tinogasta", "Ushuaia",
+        ],
+        "Argentina",
+    ),
+}
+
+
+def with_country(place):
+    """Agrega el pais a la referencia del CSN ("61 km al O de San Antonio de los Cobres" -> ", Argentina")."""
+    country = FOREIGN_CSN_LOCALITIES.get(keywords.place_search_term(place))
+    if country:
+        return f"{place}, {country}"
+    # Palabra completa: "Pichilemu" contiene "chile" y quedaba sin pais.
+    return place if re.search(r"\bchile\b", place, re.IGNORECASE) else f"{place}, Chile"
+
+
 def is_chile_event(place):
     return "chile" in (place or "").lower()
 
@@ -262,8 +287,7 @@ def collect_chile_events():
             continue
 
         place = detail["place"] or item["place"] or "Chile"
-        if not is_chile_event(place):
-            place = f"{place}, Chile"  # el CSN no repite el pais en su propio texto
+        place = with_country(place)
 
         event = {
             "id": f"csn:{item['csn_url']}",
@@ -381,7 +405,8 @@ def enrich_with_senapred_archive(events):
     por cercania de tiempo (SENAPRED no da lat/lon en su listado) y por la
     magnitud que la propia pagina del reporte menciona, como cross-check.
     """
-    pending = [e for e in events if is_chile_event(e["place"]) and e["intensity_source"] != "csn"]
+    # Por fuente y no por el nombre: un sismo del CSN referido a una ciudad argentina tambien se puede sentir en Chile.
+    pending = [e for e in events if e["source"] == "csn" and e["intensity_source"] != "csn"]
     if not pending:
         return
 

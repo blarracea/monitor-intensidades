@@ -58,7 +58,7 @@ class ArchivoSenapred(unittest.TestCase):
 
     def test_sismos_fuera_de_chile_ni_consultan(self):
         with mock.patch.object(collect.csn, "fetch_senapred_seismic_events") as fetch:
-            collect.enrich_with_senapred_archive([event(place="Honshu, Japan")])
+            collect.enrich_with_senapred_archive([event(source="usgs", place="Honshu, Japan")])
         fetch.assert_not_called()
 
     def test_si_senapred_esta_caido_no_revienta(self):

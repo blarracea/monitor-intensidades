@@ -173,6 +173,10 @@ def get_coords(comuna_name):
     return coords
 
 
+# Lugares extranjeros que contienen el nombre de uno chileno: no deben marcarse como el chileno.
+FOREIGN_LOOKALIKES = ("san antonio de los cobres", "san martin de los andes", "santiago del estero")
+
+
 def find_known_place(text):
     """
     Busca si el texto (titulo/descripcion de una noticia o mencion) nombra
@@ -182,6 +186,8 @@ def find_known_place(text):
     (nombre_normalizado, (lat, lon)) o (None, None) si no hay match.
     """
     normalized_text = _normalize(text)
+    for name in FOREIGN_LOOKALIKES:
+        normalized_text = normalized_text.replace(name, " ")
     for key, coords in SEED_COORDS.items():
         if re.search(r"\b" + re.escape(key) + r"\b", normalized_text):
             return key, coords
