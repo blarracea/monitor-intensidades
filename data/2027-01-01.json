@@ -1453,7 +1453,7 @@
     "id": "aka2027abheul",
     "source": "usgs",
     "time": "2027-01-01T16:35:07.313000+00:00",
-    "updated": "2027-01-01T19:50:23.986000+00:00",
+    "updated": "2027-01-01T22:04:26.607000+00:00",
     "lat": 61.138,
     "lon": -150.442,
     "depth_km": 21.9,
@@ -1462,7 +1462,7 @@
     "place": "27 km NNE of Point Possession, Alaska",
     "cdi": 2.2,
     "mmi": null,
-    "felt_reports": 3,
+    "felt_reports": 4,
     "tsunami_flag": false,
     "dyfi_points": [
       {
@@ -1472,14 +1472,20 @@
         "responses": 1
       },
       {
-        "lat": 61.1940625,
-        "lon": -149.74446,
+        "lat": 61.203402499999996,
+        "lon": -149.726655,
         "intensity": 2,
         "responses": 1
       },
       {
         "lat": 61.095045,
         "lon": -149.75443,
+        "intensity": 2,
+        "responses": 1
+      },
+      {
+        "lat": 61.1940625,
+        "lon": -149.74446,
         "intensity": 2,
         "responses": 1
       }
@@ -1921,6 +1927,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400598.html",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2027/01/400599.html",
+    "source": "csn",
+    "time": "2027-01-01T21:54:37+00:00",
+    "updated": "2027-01-01T21:54:37+00:00",
+    "lat": -21.64,
+    "lon": -68.61,
+    "depth_km": 133.0,
+    "magnitude": 2.6,
+    "mag_type": "MLv",
+    "place": "59 km al SO de Ollagüe, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400599.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400599.html",
     "relevant": false,
     "keywords_matched": []
   }
