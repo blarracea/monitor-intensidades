@@ -1022,7 +1022,7 @@
     "id": "ci41383023",
     "source": "usgs",
     "time": "2027-01-02T13:47:50.570000+00:00",
-    "updated": "2027-01-02T13:58:36.520000+00:00",
+    "updated": "2027-01-02T14:08:49.202000+00:00",
     "lat": 33.40767,
     "lon": -116.65817,
     "depth_km": 5.39,
@@ -1031,9 +1031,15 @@
     "place": "14 km N of Warner Springs, CA",
     "cdi": 3.4,
     "mmi": null,
-    "felt_reports": 2,
+    "felt_reports": 4,
     "tsunami_flag": false,
     "dyfi_points": [
+      {
+        "lat": 33.479675,
+        "lon": -116.7255275,
+        "intensity": 3.4,
+        "responses": 1
+      },
       {
         "lat": 33.344355,
         "lon": -116.71520749999999,
@@ -1041,10 +1047,10 @@
         "responses": 1
       },
       {
-        "lat": 33.479675,
-        "lon": -116.7255275,
-        "intensity": 3.4,
-        "responses": 1
+        "lat": 33.34438,
+        "lon": -116.7259525,
+        "intensity": 2,
+        "responses": 2
       }
     ],
     "intensity_source": "usgs_dyfi",
@@ -1080,6 +1086,32 @@
     "gfz_url": null,
     "ptwc_url": null,
     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400698.html",
+    "relevant": false,
+    "keywords_matched": []
+  },
+  {
+    "id": "csn:https://www.sismologia.cl/sismicidad/informes/2027/01/400701.html",
+    "source": "csn",
+    "time": "2027-01-02T14:02:19+00:00",
+    "updated": "2027-01-02T14:02:19+00:00",
+    "lat": -20.0,
+    "lon": -69.81,
+    "depth_km": 16.0,
+    "magnitude": 2.5,
+    "mag_type": "MLv",
+    "place": "29 km al N de Pozo Almonte, Chile",
+    "cdi": null,
+    "mmi": null,
+    "felt_reports": null,
+    "tsunami_flag": false,
+    "dyfi_points": [],
+    "intensity_source": null,
+    "senapred_url": null,
+    "csn_informe_url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400701.html",
+    "usgs_url": null,
+    "gfz_url": null,
+    "ptwc_url": null,
+    "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400701.html",
     "relevant": false,
     "keywords_matched": []
   }
